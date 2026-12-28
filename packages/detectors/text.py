@@ -7,12 +7,12 @@ message asks for; the policy engine alone turns that into a concern level.
 import re
 from dataclasses import dataclass
 
-from . import language, url
+from . import language, url, wording
 from .normalize import fold, fold_with_offsets
 from .redact import redact
 from .types import Check, Finding, Output
 
-VERSION = "text-3"
+VERSION = "text-4"
 GAP = r"[^.!?\n۔؟]"  # stay inside one sentence
 
 _LIMIT_DEFAULT = "A wording match, not proof. Genuine messages sometimes use similar words."
@@ -305,6 +305,12 @@ def detect_text(text: str, source: str = "text") -> Output:
             if match:
                 add("ADVANCE_FEE", "high", *match.span())
                 break
+
+    if tag in language.SUPPORTED | {"mixed"} and (span := wording.model().find(folded.text)):
+        a, b = folded.span(*span)
+        output.findings.append(Finding(
+            wording.CODE, "medium", "model_inference", redact(text[a:b]), source, wording.model().version,
+            wording.LIMIT, (a, b), wording.CODE))
 
     links = url.extract(text)
     words = re.findall(r"[^\W\d_]{2,}", folded.text)

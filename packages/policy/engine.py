@@ -7,7 +7,7 @@ from dataclasses import dataclass, replace
 
 from packages.detectors.types import Check, Finding
 
-VERSION = "policy-2"
+VERSION = "policy-3"
 
 STRONG = {"CREDENTIAL_REQUEST", "ADVANCE_FEE", "UNUSUAL_PAYMENT", "REMOTE_ACCESS", "EXTORTION",
           "URL_USERINFO", "URL_BRAND_LOOKALIKE", "URL_BRAND_IN_SUBDOMAIN", "URL_MIXED_SCRIPT"}
@@ -16,6 +16,8 @@ CONTEXT = {"URGENCY", "THREAT", "IMPERSONATION", "NEW_NUMBER", "PRIZE", "UNREALI
            "URL_MALFORMED_HOST"}
 WEAK_ASK = {"PAYMENT_REQUEST", "LINK_LURE"}
 MEDIUM_URL = {"URL_BRAND_SIMILAR", "URL_IP_ADDRESS", "URL_APP_DOWNLOAD", "URL_MALFORMED_HOST"}
+# The wording model may raise caution by itself but never corroborates or reaches "high".
+MODEL = {"SCAM_LIKE_WORDING"}
 _RANK = {"high": 0, "medium": 1, "low": 2, "info": 3}
 MAX_FINDINGS = 40
 
@@ -48,7 +50,7 @@ def decide(findings: list[Finding], checks: list[Check]) -> Decision:
     context_count = len({"URL" if c.startswith("URL_") else c for c in context})
     if (strong_count and context_count) or strong_count >= 2 or (weak and context_count >= 2) or "EXTORTION" in codes:
         concern = "high"
-    elif strong_count or context_count >= 2 or (weak and context_count) or codes & MEDIUM_URL:
+    elif strong_count or context_count >= 2 or (weak and context_count) or codes & (MEDIUM_URL | MODEL):
         concern = "elevated"
     elif (checks and all(c.state == "completed" for c in checks if c.mandatory)
           and any(c.mandatory for c in checks) and "CONTEXT_GAP" not in codes):

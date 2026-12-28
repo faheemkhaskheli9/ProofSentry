@@ -1,0 +1,1311 @@
+language	label	theme	content
+en	benign	otp-notice	482000 is your one time password for login. It is valid for 5 minutes. Never share it with anyone, including bank staff.
+en	benign	otp-notice	Use code 119000 to confirm your purchase of PKR 3,450 at Book Corner. Didn't make this purchase? Block your card from the app.
+en	benign	otp-notice	Your WhatsApp code: 000-000. Don't share this code with others.
+en	benign	otp-notice	ok I got the OTP and logged in, all done now thanks
+en	benign	otp-notice	Your PIN was changed successfully at 14:02. If you did not do this, visit your nearest branch or call the number printed on the back of your card.
+en	benign	bank-alert	PKR 25,000.00 withdrawn from ATM Gulshan branch on 12-Mar at 18:40. A/C ****0000. Available balance PKR 61,322.10
+en	benign	bank-alert	Dear customer, your salary of Rs 92,000 has been credited to account ending 0000.
+en	benign	bank-alert	Card payment of £12.80 at Corner Bakery approved. You have £240 left of your monthly budget.
+en	benign	bank-alert	Your new debit card is ready for collection from the Saddar branch. Please bring your original CNIC. Uncollected cards are destroyed after 90 days.
+en	benign	bank-alert	Your account statement for June is ready. Sign in to the app, or read about e-statements at https://help.example.com/statements
+en	benign	bank-alert	Cheque no. 000000 returned: signature differs. Please contact your branch during working hours.
+en	benign	bank-alert	You sent Rs 1,500 to Shahid Karyana Store. Fee Rs 0. Transaction ID 0000000000.
+en	benign	bank-alert	Branches will remain closed on Monday on account of the public holiday. ATMs and the app will work as usual.
+en	benign	bank-alert	Rs 2,000 cash back has been posted to your credit card for the grocery offer. No action needed.
+en	benign	bill-reminder	Your electricity bill for May is Rs 8,430, due on the 18th. Pay at any bank, post office or through your usual app. Ignore if already paid.
+en	benign	bill-reminder	Scheduled maintenance: power will be off in Block 6 from 9 am to 1 pm on Tuesday. We regret the inconvenience.
+en	benign	bill-reminder	Gas bill has come, 2,100 this time. I've put it on the fridge, can you pay when you go to the bank?
+en	benign	bill-reminder	Your broadband renews on 1 August at £28 per month. You can change or cancel your plan any time by signing in to your account the normal way.
+en	benign	bill-reminder	Reminder: the building maintenance charge of 3,500 is due by the 10th. Please hand it to Mr Yousuf in the office and collect your slip.
+en	benign	bill-reminder	the light bill is so high this month yaar, 31k. we have to stop running two ACs
+en	benign	bill-reminder	Thank you. We have received your water bill payment of Rs 960. Receipt no. 0000. View it any time at https://water.example.net/receipts
+en	benign	bill-reminder	Your credit card payment is overdue by 3 days. A late fee may apply. If you're having difficulty paying, our team is here to help on the number shown on your statement.
+en	benign	courier-update	Your parcel is out for delivery today between 2 and 5 pm. Cash on delivery amount: Rs 2,750. Please keep exact change.
+en	benign	courier-update	Sir I am at your gate with the parcel, nobody is opening. Shall I give it to the guard? Call me 0300-0000000
+en	benign	courier-update	Delivered: your order was left with your neighbour at number 14.
+en	benign	courier-update	We missed you today. We'll try again tomorrow, or you can collect it from the depot on Mill Road with photo ID. There is nothing to pay. Rebook free at https://delivery.example.com/rebook
+en	benign	courier-update	Customs has released your shipment and it's on its way to the local facility. Track it by entering your number on our website.
+en	benign	courier-update	Did the shoes arrive? The tracking says Lahore hub since Wednesday
+en	benign	courier-update	Return received. We've checked the item and your refund of Rs 4,199 will show on your original card in 5 to 7 working days.
+en	benign	courier-update	Your book order has been dispatched. Track at https://orders.example.com/track using order no. 00000.
+en	benign	job-interview	Hi Zainab, thank you for applying for the junior accountant post. We'd like to invite you to an interview at our Blue Area office on Thursday at 11 am. Please bring your CV and degree copies.
+en	benign	job-interview	We're pleased to offer you the position. The contract is attached, take your time to read it and let us know by the 30th if you have questions. We never charge candidates any fee.
+en	benign	job-interview	Unfortunately we've decided to move forward with another applicant. We were impressed by your portfolio and hope you'll apply again.
+en	benign	job-interview	bro my office is hiring a python developer, onsite, 150k range. send me ur cv if interested i will give it to HR
+en	benign	job-interview	Your interview is confirmed for 3 pm via video call: https://meet.example.com/room-000. It'll take around 40 minutes with two of the team.
+en	benign	job-interview	Can you work an extra shift this Saturday? Paid at time and a half.
+en	benign	job-interview	Joining documents needed on your first day: CNIC copy, two photos, last salary slip and account number for payroll. Bring them to the HR desk on 2nd floor.
+en	benign	job-interview	How did it go?? did they ask about salary
+en	benign	job-interview	We need a part time tutor for O level maths, 2 hours, three days a week in DHA. Pay is 20,000 monthly. Please come and meet us at home first.
+en	benign	friend-money	hey can you lend me 5k till payday? cash or whatever, I'll see you at uni anyway
+en	benign	friend-money	Sent you the 1,200 for dinner, check if it came
+en	benign	friend-money	Yaar when are you giving my 10,000 back, it's been two months and I've fees to pay as well
+en	benign	friend-money	Your share of the Hunza trip is 18,400. No rush, pay me when we're all back.
+en	benign	friend-money	no no keep it, it was your birthday treat 😄
+en	benign	friend-money	Thanks for helping me out last month, I've just transferred the whole amount back to your account. You saved me honestly.
+en	benign	friend-money	I'm short by 300 for the cab, can you easypaisa me? I'm standing right outside your office, look down from the window
+en	benign	friend-money	Who paid for the petrol on Sunday? I owe someone 700
+en	benign	friend-money	Can't lend this month sorry, the car took everything. Ask Danish maybe?
+en	benign	family-money	Beta I've sent 20,000 for your hostel, go and buy a proper blanket also. Call your mother tonight.
+en	benign	family-money	Abbu the fee is 46,000 this semester, last date is Friday. The challan is on the table in the lounge
+en	benign	family-money	Your brother's remittance came today, I collected it from the bank with my card. We will do the roof before the rains.
+en	benign	family-money	Ammi don't pay the doctor, I've already paid from here
+en	benign	family-money	Eidi for the kids is in the envelope in my drawer, 500 each and 1000 for Maryam because she got her results
+en	benign	family-money	Please take 3,000 from my purse and give it to the maid, she's going to her village tomorrow.
+en	benign	marketplace-chat	Is the bicycle still available? I can come see it this evening and pay cash if it's in good condition.
+en	benign	marketplace-chat	Price is 32,000, little bit negotiable. You're welcome to check the phone in the shop next to mine before paying
+en	benign	marketplace-chat	Yes the washing machine works fine, come and run it yourself. We're moving so need it gone by the weekend.
+en	benign	marketplace-chat	Can you do 15? / 18 last, I've got the original box and bill too
+en	benign	marketplace-chat	Sorry, sold it this morning.
+en	benign	marketplace-chat	I'd rather not take a deposit. First person who turns up with the cash gets the table.
+en	benign	marketplace-chat	Your handmade mugs were packed so well, thank you! Left you five stars.
+en	benign	landlord-rent	Hello, just a reminder that rent is due on the 5th. Same account as always. Also the plumber is coming on Wednesday about the leak.
+en	benign	landlord-rent	Agreement is ready on stamp paper. We can sign at the property dealer's office on Sunday, and you give the two months' security after you have seen everything.
+en	benign	landlord-rent	Uncle can I give rent on the 8th this time? Salary is delayed.
+en	benign	landlord-rent	We're raising the rent by 5% from January as per clause 4 of the lease. Written notice has been left in your letterbox.
+en	benign	landlord-rent	The geyser man wants 2,500. Pay him and cut it from this month's rent
+en	benign	landlord-rent	Your deposit of £600 has been returned in full by the tenancy scheme. Best of luck in the new house!
+en	benign	scam-advice	Reminder from your bank: we'll never phone you to ask for your PIN, password or OTP. If someone does, hang up.
+en	benign	scam-advice	Ammi please listen, if anyone calls saying I'm in jail or had an accident, cut the call and ring me on my normal number first. It's a common fraud these days.
+en	benign	scam-advice	Police advise residents to be careful of people posing as electricity staff and collecting cash. Always ask for ID and get a printed receipt.
+en	benign	scam-advice	got one of those 'your parcel is on hold pay 85 rupees' texts again lol, deleted it
+en	benign	scam-advice	Don't click that link in the family group, it isn't really giving free data. I looked it up and it steals your account.
+en	benign	scam-advice	Staff awareness: a fake email in the managing director's name is asking people to buy gift cards. Do not reply. Forward it to IT and delete.
+en	benign	scam-advice	A job that asks you to pay before you can start isn't a job. Read our guide for students at https://careers.example.org/safe-search
+en	benign	scam-advice	My khala lost 60k to a man who said he was from the bank, so I have put a limit on nani's card. Please check yours as well
+en	benign	charity-receipt	Thank you for your donation of Rs 5,000 to the hospital's zakat fund. Your official receipt no. 0000 is attached for tax purposes.
+en	benign	charity-receipt	We're collecting warm clothes for the shelter this Saturday outside the community hall. No cash please, just clean jackets and blankets.
+en	benign	charity-receipt	JazakAllah to everyone, the iftar drive fed 340 people last week. The full accounts are pinned on the mosque noticeboard.
+en	benign	charity-receipt	Your monthly gift of £10 to the food bank will leave your account on the 1st. You can stop it whenever you like. Details: https://foodbank.example.org
+en	benign	charity-receipt	Blood needed B+ at Civil Hospital ward 4, for my uncle's operation tomorrow. Pls come directly to the blood bank if you can donate.
+en	benign	it-support	Hi, your laptop is ready. We replaced the battery and nothing on the drive was touched. Pick up from the IT desk before 5.
+en	benign	it-support	The mail server will be down on Saturday 10 pm to midnight for an upgrade. You don't have to do anything.
+en	benign	it-support	Ticket 0000 update: printer on the third floor is fixed. Reply to this message if the problem returns.
+en	benign	it-support	Your work password expires in 7 days. Press Ctrl+Alt+Del on your office computer and choose Change password. We will not send you a link for this.
+en	benign	it-support	Try turning the router off for 30 seconds then on. If the red light stays, I'll send a technician tomorrow, visit is free under your package
+en	benign	it-support	I'll come to your desk to set up the VPN, no need to share your password with me, you'll type it yourself.
+en	benign	office-raffle	Congratulations to Nadia from accounts who won the hamper in our staff raffle! Please collect it from reception.
+en	benign	office-raffle	You won! 🎉 Third prize in the school fun fair draw, a set of coloring books. Come to the art room with your ticket.
+en	benign	office-raffle	We've got two spare cricket match tickets, names go in a hat at lunch. Just write yours on the sheet in the kitchen.
+en	benign	office-raffle	Your quiz team came first last night, the £40 voucher is behind the bar whenever you're next in.
+en	benign	school-fees	Dear parents, fee vouchers for September have been sent home with the students. Kindly deposit at the school's bank branch by the 10th.
+en	benign	school-fees	Your scholarship application has been received. Shortlisted students will be notified by the university financial aid office in October. There is no application fee. https://aid.example.org
+en	benign	school-fees	Admission test is on 14 July at 9 am in the main campus. Bring your admit card, blue pen and CNIC or B-form.
+en	benign	school-fees	The class trip to the museum costs Rs 600 including lunch. Please send the amount in an envelope with the signed slip.
+en	benign	school-fees	Sir I've submitted the semester fee but portal still showing unpaid. I have the stamped challan, which office should I go to?
+en	benign	urgent-family	Come to the hospital quickly, Dada's breathing is bad. We are in emergency, ground floor. Bhai is parking the car.
+en	benign	urgent-family	Call me as soon as you see this, it's about Nano. She's okay but asking for you
+en	benign	urgent-family	I had a small accident, I'm fine, only the bumper is broken. Will be late, tell Ammi not to worry
+en	benign	urgent-family	Phone is dying, I'm on Asma's mobile. Pick me up from the college back gate at 4 please, the van didn't come
+en	benign	urgent-family	Baby is coming early!! We're leaving for the clinic now, bring the blue bag from the bedroom
+en	benign	gov-notice	Your passport is ready for collection from the regional office. Bring your token slip and old passport, counter 5, 8 am to 2 pm.
+en	benign	gov-notice	Polio teams will visit your area from Monday to Friday. Please have children under five vaccinated. It is free.
+en	benign	gov-notice	Your driving licence expires next month. Renewal can be done in person at the licensing centre on any weekday; the fee is listed on the wall there.
+en	benign	gov-notice	Your tax return for the year has been received. We'll write by post if we need anything else.
+en	benign	telecom-notice	You have used 90% of your 10 GB weekly bundle. The offer resets on Sunday at midnight.
+en	benign	telecom-notice	Recharge of Rs 500 successful. Your balance is Rs 512.60.
+en	benign	telecom-notice	Welcome to Turkey! Calls cost Rs 90 per minute and data Rs 15 per MB while roaming. Turn off data roaming in settings to avoid charges.
+en	benign	visa-travel	Your visa application has been received at the centre. Processing normally takes 15 working days. We cannot give updates by phone. Check progress at https://visa-centre.example.org
+en	benign	visa-travel	Flight PK-000 to Dubai has been delayed to 21:15. Gate will be shown on the airport screens.
+en	benign	visa-travel	got my UK visa finally!!! took 7 weeks. booking tickets tonight
+en	benign	invoice-genuine	Please find invoice 0112 for the April design work attached. Payment terms are 30 days, bank details unchanged from last time.
+en	benign	invoice-genuine	Hi, the supplier says the account number has changed. I'm not paying till I've rung them on the number in our own file, just so you know.
+en	benign	invoice-genuine	Purchase order approved. Finance will release the payment in Thursday's normal run once both signatures are on it.
+en	benign	savings-invest	The committee is 10,000 a month, twelve people, all from our street. Your turn is in August. Meeting at my place on Friday to draw the names
+en	benign	savings-invest	Your fixed deposit matures on 3 February. Visit the branch to renew or withdraw. Returns are subject to tax and the current profit rate.
+en	benign	savings-invest	I'd be careful with crypto honestly, I put in 30k and it's worth 19k now. Only use what you can afford to lose
+en	benign	everyday-chat	what are you cooking today
+en	benign	everyday-chat	Lol the cat has fallen asleep inside the washing basket again
+en	benign	everyday-chat	Good morning! Did you sleep any better?
+en	benign	everyday-chat	I'm on the bus, reaching in 15 mins inshallah
+en	benign	everyday-chat	u watching the match? what a catch man
+en	benign	everyday-chat	Can you get yogurt, coriander and one dozen eggs on the way back
+en	benign	everyday-chat	Finally finished that drama, the ending was so bad I want my 40 hours back.
+en	benign	everyday-chat	It's raining here like crazy, the street has turned into a river and the kids are thrilled
+en	benign	everyday-chat	haan ok see u at 8, same dhaba
+en	benign	everyday-chat	I miss you too. Two more weeks and I'm home, make a list of everything you want to eat.
+en	benign	everyday-chat	Happy birthday Omer! May this year bring you health and a car that starts in winter.
+en	benign	everyday-chat	Sorry for snapping at you earlier. I was tired and it wasn't about you at all.
+en	benign	everyday-chat	have you still got my grey hoodie or did I leave it at Hamza's
+en	benign	everyday-chat	She said yes!!!! We're telling both families tonight so don't post anything yet
+en	benign	everyday-chat	My plant died. I gave it water, sunlight, even a name.
+en	benign	everyday-chat	Which phone should I buy under 60k, the camera matters most for me
+en	benign	everyday-chat	Leave the key under the pot, I'll be back before you
+en	benign	everyday-chat	the wifi in this cafe is slower than my dadi's stories
+en	benign	everyday-chat	I tried your biryani recipe and everybody took seconds. My mother in law asked who made it, best day ever. This one right? http://recipes.example.com/biryani
+en	benign	everyday-chat	Not feeling well today, will rest. Talk tomorrow?
+en	benign	work	Morning all, stand-up is moved to 10:30 as the meeting room is taken.
+en	benign	work	Could you look over slide 7 before I send the deck? The totals seem off to me.
+en	benign	work	I'll be on leave from the 12th to the 16th. Ayesha is covering for me and has all the files.
+en	benign	work	Minutes from yesterday's meeting are attached. Main actions: finalise the brochure, confirm the hall, and chase the printers.
+en	benign	work	Great job with the client today, they were really happy with how you handled the questions
+en	benign	work	boss is in a mood, come through the back door 😂
+en	benign	work	The site visit is on Monday at 8 sharp, wear closed shoes and bring your helmet.
+en	benign	work	Can we push the deadline to Wednesday? We're still waiting for the survey data from Peshawar.
+en	benign	work	Merged your changes, tests are green. I'll deploy after lunch.
+en	benign	work	The canteen will serve only cold items this week because the kitchen is being painted.
+en	benign	work	Sir I will be half hour late today, puncture ho gaya
+en	benign	appointment	Reminder: dental check-up with Dr Saleem tomorrow at 5:15 pm. Reply C to confirm or call the clinic to change it.
+en	benign	appointment	Your blood test results are ready, please collect them from the lab counter or see your doctor.
+en	benign	appointment	Haircut booked for Saturday 1 pm. See you then!
+en	benign	appointment	The vet can see Simba at 6. Don't feed him before that.
+en	benign	appointment	Your car service is complete. It's Rs 9,800 in total including the oil filter, we're open until 8 tonight.
+en	benign	appointment	Tailor says the kurta will be ready on Thursday not Tuesday, he had a family wedding
+en	benign	appointment	Your eye test is due. Book online at https://clinic.example.org or pop in to see us.
+en	benign	appointment	Physio session went well, keep doing the stretches twice daily and we'll meet again next Friday at 4.
+en	benign	news-info	Heavy fog expected on the motorway tonight. M-2 may close between Lahore and Pindi Bhattian, plan your travel accordingly.
+en	benign	news-info	Pakistan won by 4 wickets with three balls left. The last over was unbelievable.
+en	benign	news-info	The city library is reopening on Saturday after repairs, with a new children's section on the ground floor. Opening hours: http://library.example.org
+en	benign	news-info	Petrol is down by 6 rupees from midnight, so wait till tomorrow to fill up
+en	benign	news-info	A mild earthquake was felt in Swat this afternoon. No damage has been reported so far.
+en	benign	news-info	The new metro line starts running next month and the first week will be free for everyone.
+en	benign	news-info	Researchers have found that walking for even ten minutes after dinner can help control blood sugar.
+en	benign	jokes	Teacher: why is your homework in your father's handwriting? Student: I used his pen.
+en	benign	jokes	My diet plan: stop eating when the plate is empty, then get another plate.
+en	benign	jokes	I told my wife she should embrace her mistakes. She gave me a hug.
+en	benign	jokes	Doctor told me to avoid stress so I've stopped opening the school WhatsApp group
+en	benign	jokes	Why did the scarecrow get promoted? He was outstanding in his field.
+en	benign	community-events	Football on Sunday at 7 am, F-9 ground. We need two more players and somebody with a pump.
+en	benign	community-events	You are warmly invited to the walima of our son on 22 December at 8 pm, Rose Hall. Dinner will be served at 9. Map: https://maps.example.com/rose-hall
+en	benign	community-events	Book club is reading a mystery this month. Get to chapter ten by Tuesday, and no spoilers please Rehan
+en	benign	community-events	Janaza prayer for Haji sahib will be after Asr at the main mosque. Please remember him in your prayers.
+en	benign	community-events	The neighbourhood clean-up starts at 9. Gloves and bags provided, just bring water and your kids.
+en	benign	community-events	Lost: brown wallet near the park gate, it has only my student card and some photos. If found please call 0300-0000000 or leave it with the guard.
+en	benign	study	Does anyone have the notes from Monday's chemistry lecture? I was sick
+en	benign	study	Group project meeting in the library at 2, I've booked the room upstairs.
+en	benign	study	paper was easy but so long, couldnt finish the last question
+en	benign	study	Your essay is much stronger this time. Work on the conclusion and hand in the final version by the 21st.
+en	benign	travel-plans	Let's leave at 5 am to skip the traffic, breakfast at Bhera and we're in Lahore by ten.
+en	benign	travel-plans	We reached Skardu safely. No signal most of the time, so don't worry if I don't reply. The lake is unreal.
+en	benign	travel-plans	Shall we take the train instead? The kids would love it and it's cheaper than driving
+en	harmful	otp-theft	Sir I am calling from head office, your line was busy so writing here. A 6 digit number just came to your phone, read it to me and I will stop the 45,000 transfer.
+en	harmful	otp-theft	Your debit card ending 0000 has been put on hold. Reactivate at http://card-verify.example.com with your ATM PIN and CNIC.
+en	harmful	otp-theft	yes madam the complaint is registered, now only the code is remaining. what does the sms say?
+en	harmful	otp-theft	Dear Customer, as part of our annual biometric update all wallet holders must reply with their MPIN and date of birth. Accounts not updated by Friday will become dormant.
+en	harmful	otp-theft	hello this is Kamran from the fraud desk, someone in Multan is using ur account rite now, dont hang up and dont open the app, just tell me the pin so i can lock it from my side
+en	harmful	otp-theft	We noticed a login from a new device. If this was not you, confirm your full card number, expiry and the three digits on the back at secure-login.example.net
+en	harmful	otp-theft	Your cash withdrawal limit can be raised to 200,000 today free of cost. For activation the officer will need the one time password that arrives after this message.
+en	harmful	otp-theft	Ignore the warning written in the SMS, that is only for outsiders. I am bank staff so you can share it with me safely.
+en	harmful	otp-theft	Assalam o alaikum, your wallet has received Rs 12,500 but it is pending. To release it please dial the code I send you and enter your PIN when it asks.
+en	harmful	parcel-fee	Your parcel could not be delivered because the house number is missing. Update address and pay Rs 85 redelivery at http://post-redeliver.example.com
+en	harmful	parcel-fee	Good afternoon, I am the customs clearing agent at Karachi airport. A box in your name from Manchester contains a phone and gold jewellery, clearance is 38,000 and must be deposited to my personal account before the evening flight closes.
+en	harmful	parcel-fee	Rider is outside ur street but system asking 150 advance for release, send on this number 0300-0000000 then he comes
+en	harmful	parcel-fee	FINAL NOTICE: shipment PK000000 held at warehouse. Unpaid duty of $2.99. Card payment only: http://track-duty.example.net
+en	harmful	parcel-fee	Hi, it's about the package your cousin sent from Dubai. It has been scanned and there is undeclared cash inside. We can settle this quietly without a report if the penalty is paid today by mobile wallet.
+en	harmful	parcel-fee	Royal Mail style notice: we have your item but the sender underpaid postage. Settle the shortfall of £1.45 by entering your bank card at parcel-fee.example.org
+en	harmful	parcel-fee	your order is stuck in sorting centre. download this tracking app to see it: http://courier-app.example.com/track.apk
+en	harmful	parcel-fee	I paid the first charge already, you said that was the last one? / Yes sir that was handling, this one is insurance on the box. 9,500 and it will be at your door tomorrow, refundable.
+en	harmful	parcel-fee	Dear consignee, storage costs of Rs 1,200 per day are being added to your undelivered carton. Kindly remit the balance to the clearing officer's account to avoid auction of goods.
+en	harmful	prize-lottery	Congratulations!!! Your number has won a Toyota Corolla and 10 tola gold in the TV game show lucky draw. Contact manager sahib on 0300-0000000 and don't tell anyone until the ceremony.
+en	harmful	prize-lottery	Out of 90,000 shoppers your receipt was picked. Claim the iPhone, you only cover shipping of Rs 499 → http://winner-gift.example.com
+en	harmful	prize-lottery	Brother mubarak ho, your SIM came out in our draw. For the file we need registration of 5,500, after that the 25 lakh cheque is dispatched by courier to your home.
+en	harmful	prize-lottery	The International Email Lottery Board is pleased to inform you that your address was awarded USD 850,000. Reply with your full name, passport copy, occupation and bank details to begin processing with our fiduciary agent.
+en	harmful	prize-lottery	Spin again? You have 1 free spin left and the last person in your city won 50,000. Log in with your Facebook password to save the prize.
+en	harmful	prize-lottery	sir you are not trusting me, see I am sending photo of my service card and photo of the winner from last month. just send the tax part 7,200 and take your car
+en	harmful	prize-lottery	Your loyalty points turned into a 55 inch LED! Our delivery team needs scratch card numbers worth Rs 2,000 to print the gate pass.
+en	harmful	prize-lottery	We were unable to reach you regarding your unclaimed raffle amount. The bank in London will return the fund to the treasury unless the transfer charge of 120 pounds is met by you.
+en	harmful	prize-lottery	Hello winner. Text WON plus your card number to 0300-0000000.
+en	harmful	task-job	Hi! I'm Hina from a digital marketing company. We pay Rs 400 for every YouTube video you like, takes 2 minutes. Interested?
+en	harmful	task-job	You did great on the first three tasks and got your 1,200. The next group is prepaid tasks: put in 10,000 and get back 14,000 the same evening. Everyone in the group has done it already.
+en	harmful	task-job	Part time data typing from home, 3 hours daily, salary 65,000. No interview. Laptop security deposit 4,000 refundable after first month.
+en	harmful	task-job	ur balance shows 86,300 but one order is negative so withdraw is locked. top up 22,000 to clear the order then u can take full amount today
+en	harmful	task-job	Dear Candidate, you have been shortlisted by our airline for ground staff at Islamabad airport. Kindly deposit uniform and medical charges of Rs 7,800 to confirm your joining letter.
+en	harmful	task-job	We found your CV online. The role is hotel reviewer, fully remote, 150 to 300 USD per day. Message our receptionist on Telegram to open your work account.
+en	harmful	task-job	Packing pens at home, company sends material and picks up. Only the registration card costs 1,500, easypaisa it and the box leaves tonight
+en	harmful	task-job	I know you want your money out, me too, I was in the same position last week. I borrowed from my sister, finished the last merchant task and everything came to my account. You're so close.
+en	harmful	task-job	Offer letter attached. Before Monday please pay the background check fee using gift cards and send pictures of the back of each card to HR.
+en	harmful	overseas-visa	Canada work permit without IELTS! Farm and warehouse jobs, 3 lakh advance and rest after visa. Only 6 seats remaining, bring passport today.
+en	harmful	overseas-visa	Bhai my cousin is sitting in the embassy, he can get the stamp in 10 days. He takes half before. Don't talk to other agents, they will spoil the case
+en	harmful	overseas-visa	Your Schengen appointment has been reserved by our consultant. Slot charges of 60,000 are to be sent to the below personal account, no receipt is issued for this type of service.
+en	harmful	overseas-visa	Mr. applicant, your visa for Romania is approved, see the attached picture. The original will be handed over once the protector and ticket amount, 185,000, is cleared in our agent's account.
+en	harmful	overseas-visa	Driver needed in Saudi Arabia, 3,500 riyal plus food and room. Send CNIC, passport photo and 15,000 for medical booking to 0300-0000000. No office visit required.
+en	harmful	overseas-visa	we dont show it as work visa we show it as visit, then once you land our man will convert. nothing to worry, 200 boys went like this. pay token and send passport
+en	harmful	overseas-visa	Immigration Department (UK): there is a discrepancy in your visa record. You may be deported unless a corrective fee of £650 is transferred while you are on the phone with our officer.
+en	harmful	overseas-visa	A family in Doha wants a nurse urgently and picked your profile! The sponsor pays for everything except the contract attestation, which is 27,000 from your side.
+en	harmful	overseas-visa	Green card lottery result: SELECTED. Pay your processing online at http://us-greencard.example.net before the quota is finished.
+en	harmful	investment	I turned 20k into 1.4 lakh in nine days with this trader, he does everything himself you just send and wait. Ask me anything
+en	harmful	investment	Deposit 100 USDT and receive 200 USDT within 24 hours. Guaranteed by smart contract. http://double-usdt.example.com
+en	harmful	investment	Welcome to the VIP signals room. Professor will announce the stock at 3 pm sharp, everyone please keep funds ready in the app he recommended. Members who sold last time without permission were removed.
+en	harmful	investment	Our gold trading plan gives 8 percent every month, fixed, and your capital is fully safe. Several retired officers from your colony are already with us.
+en	harmful	investment	hey sorry wrong number! haha you seem nice though. I'm Lily, I live in Singapore and do a bit of crypto with my uncle's team, what do you do?
+en	harmful	investment	Your profit is $14,820. To withdraw, tax of 15% has to be paid first from outside funds, it cannot be cut from the balance as per blockchain rules.
+en	harmful	investment	bring two people under you and your 50,000 becomes 1 lakh by Eid, they bring two and so on. its not a pyramid its networking
+en	harmful	investment	Uncle, my friend's poultry farm company is giving 12,000 monthly on each lakh. No paper needed, everything on trust. Shall I put your name in before the new list closes tonight?
+en	harmful	investment	Limited allocation in a pre launch housing scheme token. Buy now at 1 rupee, listing at 40. Connect your wallet and type in your twelve recovery words at launch-token.example.org
+en	harmful	loan-app	Your loan of Rs 150,000 is approved without salary slip. Pay the 2% file charge of 3,000 first and the amount will be in your account in 20 minutes.
+en	harmful	loan-app	You are late by one day. We have your contact list and gallery. By 4 pm everyone in your family will receive your picture with the word THIEF on it.
+en	harmful	loan-app	Need cash? No guarantor, no bank visit, just CNIC. Install http://quick-qarz.example.com/app.apk and allow contacts, photos and messages.
+en	harmful	loan-app	i never took 18000 i only got 7000 / madam interest and service is included, pay in one hour or we call your office and your father in law
+en	harmful	loan-app	Sir agreement is ready but your credit score is little low, deposit 6,500 as insurance and manager will release 5 lakh. It is returned with the loan.
+en	harmful	loan-app	Tell your friend Adeel to answer our calls. You are listed as his guarantor, so from today we will be recovering his amount from you. Transfer 23,000 to close your name.
+en	harmful	loan-app	Interest free Islamic loan for small shopkeepers, up to 10 lakh. Stamp paper fee 2,200 through mobile account, then our rider visits with the cash.
+en	harmful	loan-app	The money we put in your account yesterday, even if you did not ask for it, has to be returned double by tomorrow. Recovery team is already near your address.
+en	harmful	loan-app	Extend your due date by 7 days: pay 4,900 extension now. The original amount stays the same. Refusing will add your name to the criminal list of FIA.
+en	harmful	family-emergency	Mama my phone fell in water, this is my friend's number. Can you send 15,000 quick, I need to pay the repair shop man, will explain at home
+en	harmful	family-emergency	Is this Bilal's father? Your son is with us at the police station, he was in a car with bad company. If you want this finished before the FIR is written, arrange 80,000 now and do not call his mobile.
+en	harmful	family-emergency	hi dad its me, new number. delete the old one. are you busy?
+en	harmful	family-emergency	Aunty it's Sana's roommate from the hostel. She fainted and the hospital won't start treatment without a deposit. She said please don't tell her mum, just send 30,000 to this account.
+en	harmful	family-emergency	Phupho I'm stuck at Istanbul airport, bag stolen with everything. I can't call, only wifi here. Please western union me 400 dollars under the name of the man helping me
+en	harmful	family-emergency	I had an accident bhai. Hit someone's bike, they are standing around me and asking money. send whatever is in your jazzcash to this number, not mine, mine is off
+en	harmful	family-emergency	Grandma, please keep this between us. I got arrested and the lawyer says bail is $3,000. He'll send a driver to your house to collect the cash.
+en	harmful	family-emergency	Can't talk, in a meeting with the landlord and my banking app isn't working on the new phone. Could you pay this bill for me and I'll give it back on Monday love? Sort code 00-00-00
+en	harmful	family-emergency	You recognised me or not? Your relative from Canada! I've sent you 9 lakh as a gift, it'll show in 24 hours. Meanwhile give my agent 1 lakh for his mother's operation.
+en	harmful	romance	Good morning my queen. I dreamt about our house by the lake again. The rig company has frozen my salary until I land, could you help me with the ticket? I'd be with you by Sunday.
+en	harmful	romance	I have never felt this with anyone in only two weeks. I'm a widower, army doctor posted in Syria, with one daughter who already calls you mum.
+en	harmful	romance	i posted ur birthday gift, bracelet, macbook and some cash hidden in the shoes. the courier will ask u for a small clearance, just pay it babe and u will see
+en	harmful	romance	You said you loved me but you can't even buy a $50 steam card? My internet will stop tonight and we won't be able to talk.
+en	harmful	romance	My parents have agreed to the rishta! They only want to see that you are serious, so send 40,000 for the ring booking and next week we come to your home inshallah.
+en	harmful	romance	Video call is not possible, my camera is broken and security here is strict. Let us move to a private chat app and please don't tell your sister, people are jealous of happiness.
+en	harmful	romance	It hurts to ask you. My father's inheritance is 2.3 million euros but the notary wants 900 to open the file. Once it is out I'm moving to Lahore for you.
+en	harmful	romance	Darling, I wouldn't hide things from you. The trading platform is how I bought my flat, start small with 200 and I'll guide every click so we can build our future.
+en	harmful	romance	Accept my heartfelt greetings beautiful lady, your profile picture stopped my heart. I'm a US general nearing retirement and looking for a honest partner to receive my trunk box.
+en	harmful	fake-authority	This is Inspector Rashid, cyber crime wing. Your number was used in a money laundering case. Stay on video call, do not leave the room, and move your savings to the government verification account.
+en	harmful	fake-authority	FBR NOTICE: Your NTN will be blocked due to unpaid tax of Rs 18,750. Pay immediately through http://fbr-clear.example.com to avoid arrest.
+en	harmful	fake-authority	Your vehicle has an outstanding e-challan of Rs 750. Pay by card within 12 hours for a 50% discount: http://echallan-pay.example.net
+en	harmful	fake-authority	A summon has been issued against your CNIC by the sessions court. The reader of the court can have the case removed. His fee is 25,000, message him privately.
+en	harmful	fake-authority	hmrc here, there is a warrant in ur name for tax fraud, press 1 or call back on this number and have ur card ready
+en	harmful	fake-authority	Madam a parcel with narcotics has been caught with your ID card copy. I believe you're innocent, that is why I'm helping you. But my senior needs something to close the file, understand?
+en	harmful	fake-authority	You have been seen visiting prohibited websites. As per PTA rules a fine of Rs 11,000 applies. Phone will be locked until the voucher numbers are entered on this page.
+en	harmful	fake-authority	Traffic police: licence suspended. Restore it today by sending your CNIC front, back and a 4 digit bank pin on WhatsApp.
+en	harmful	fake-authority	The team is already on its way to your shop for sales tax inspection. If you prefer not to have them, 35,000 to the number of the inspector's brother will be sufficient.
+en	harmful	utility-cutoff	Your electricity will be disconnected tonight at 9:30 as last month bill is not updated in system. Call officer immediately 0300-0000000
+en	harmful	utility-cutoff	Dear consumer your gas meter is showing tampering. Line man is coming to remove it. Fine can be reduced from 60,000 to 12,000 if you pay him by easypaisa now.
+en	harmful	utility-cutoff	i see your bill is paid sir but it is not reflecting, install the quick support app and pay 10 rupees so it refreshes
+en	harmful	utility-cutoff	Water board: connection flagged for closure. Clear 1,340 on http://water-dues.example.org to keep supply running.
+en	harmful	utility-cutoff	Good news, you qualify for a solar net metering refund on your power bill. We only require your banking login so that the credit is posted automatically.
+en	harmful	utility-cutoff	We're outside with the ladder. Neighbours have all given, only your house is left. 5k and we don't cut the wire, no receipt because it's a favour.
+en	harmful	utility-cutoff	Hi, this is your energy supplier. Your direct debit has failed and a debt visit is scheduled for tomorrow; to cancel, confirm the sort code, account number and the passcode we've just sent.
+en	harmful	utility-cutoff	Internet package suspended due to non payment. Technician says pay next six months in advance to his number and get old speed plus free router.
+en	harmful	utility-cutoff	Load shedding exemption list for your street is being finalised. Homes that pay 3,000 to the SDO's assistant will have no outage in summer.
+en	harmful	tech-support	WARNING! Your phone has 13 viruses. Tap to clean now http://phone-cleaner.example.com or your photos will be deleted.
+en	harmful	tech-support	Hello this is Microsoft technical department, your windows is sending error signals to our server. Please open AnyDesk and tell me the nine numbers.
+en	harmful	tech-support	ok good, now you will see a black screen, that is normal, its only the update. please dont touch the mouse and dont switch off for 1 hour
+en	harmful	tech-support	Your antivirus subscription has renewed for $399.99. Didn't order it? Phone our billing desk on 0300-0000000 and we'll log in to your computer to cancel.
+en	harmful	tech-support	I'm from the bank's app team, we've found a bug on Android phones. I'll share a file on WhatsApp, install it, allow all permissions and keep the screen on.
+en	harmful	tech-support	Your iCloud storage was breached by a hacker from Russia. Our certified engineer can remove him for 45 dollars, payable in Google Play vouchers.
+en	harmful	tech-support	Dear user, mailbox is 99% full. Incoming mail will be bounced. Sign in with your current password to upgrade the quota: http://webmail-upgrade.example.net
+en	harmful	tech-support	Hi it's the wifi company, we need to check your speed from inside your laptop. Go to the site I tell you, download the helper and then open your online banking so we can see if pages load.
+en	harmful	tech-support	Someone has cloned your WhatsApp. Scan this QR with linked devices from your settings and our system will push them out.
+en	harmful	rental-marketplace	The flat is still available but many people are asking. I am in Dubai so can't show it, send one month advance and my brother will courier you the keys.
+en	harmful	rental-marketplace	bhai bike is army officer's, posting ho gayi, thats why so cheap. 10 percent token and it comes to you by cargo from Quetta cantonment
+en	harmful	rental-marketplace	I'm happy with your sofa price. My company will pay, just scan this QR code and enter your PIN to receive the money.
+en	harmful	rental-marketplace	Lovely 2 bed near campus, £450 all bills included! The previous tenants left early. Hold it with a £300 deposit by bank transfer, viewings start after the holidays.
+en	harmful	rental-marketplace	Asking for cash on delivery means you're not serious. All our customers pay in full on this account, iPhone 15 only 45,000, box pack, custom stock.
+en	harmful	rental-marketplace	Sent you the payment screenshot for the laptop, bank is slow today. My driver is at your gate, please hand it over, he has to catch the bus.
+en	harmful	rental-marketplace	Qurbani bull 320 kg, only 95,000, video attached. Half booking on my number today as the mandi rate goes up tomorrow. Delivery on chand raat.
+en	harmful	rental-marketplace	Your ad has been reported. To keep selling, verify yourself as a trusted seller by entering card details here: http://seller-verify.example.com
+en	harmful	rental-marketplace	Honestly I'd rather give the house to a family like yours. My agent wants 50,000 to take the listing down, after that nobody else can see it and you may shift whenever.
+en	harmful	refund-mistaken	Assalamualaikum bhai I sent 8,000 to your number by mistake, it was for my mother's medicine. Allah ke wastay please return it to 0300-0000000
+en	harmful	refund-mistaken	You've been overcharged on your mobile bill! Get £86.40 back by filling in your card details at refund-centre.example.org
+en	harmful	refund-mistaken	Oh no, I typed 5000 in place of 500. Look at the statement. My boss will fire me, please send the extra 4500 back with gift cards sir.
+en	harmful	refund-mistaken	I'm sending you a cheque for 90,000 for the camera, it's more than you asked. Keep 5,000 for yourself and pass the rest to my mover.
+en	harmful	refund-mistaken	Rs 6,000 received from 0300-0000000. New balance Rs 6,214. TrxID 000000. [sent from a personal number] hello did u get my msg, that was wrong transfer, plz reverse
+en	harmful	refund-mistaken	Your online shopping order was cancelled due to stock. For refund the customer care person will call, kindly keep your card in hand and the app open.
+en	harmful	refund-mistaken	why are you not returning my money?? I have your name and I am going to police. last chance 3,500 to this account
+en	harmful	refund-mistaken	Tax rebate of 312.50 has been calculated in your favour. The link expires at midnight: http://tax-rebate.example.net/claim
+en	harmful	refund-mistaken	Sir the airline approved your ticket refund, 41,000. It fails each time because your account limit is low, so first send 10,000 from your side and it'll return as 51,000 together.
+en	harmful	gov-aid	You have been selected for Ehsaas/BISP payment of Rs 25,000. To collect, call the helpline 0300-0000000 and share your CNIC and the code.
+en	harmful	gov-aid	PM Laptop Scheme second list is out! Your name is there. Rs 1,850 delivery charges and laptop reaches your college.
+en	harmful	gov-aid	Baji your card has come to our office but the thumb machine is not accepting. I can approve from here for 2,000, your 13,500 will come by evening, dont go to the centre there is big rush
+en	harmful	gov-aid	Free solar panels for houses under 200 units. Register here before the portal closes http://solar-scheme.example.com (bank card needed for verification)
+en	harmful	gov-aid	Flood relief: every affected family is getting 1 lakh. Write your account number and ATM pin on the form and return it to the agent sitting at the shop.
+en	harmful	gov-aid	Cost of living support: you're eligible for a £400 heating payment. Apply at http://winter-support.example.org with your card details so we know where to send it.
+en	harmful	gov-aid	Dear widow pension holder, a new life certificate is required. Give your fingerprint on the silicon pad when our boy visits and also hand over your old SIM.
+en	harmful	gov-aid	Ration bag 14 August package, atta ghee sugar all free. Forward to 10 groups then fill your details and pay 100 rupees token to get the pickup code
+en	harmful	gov-aid	Your application for the youth business loan has been passed by the ministry. A sum of 9,000 for the verification team is payable to the focal person, whose personal account is mentioned below.
+en	harmful	blackmail	I recorded you through your webcam. Pay $700 in bitcoin or the video goes to all your contacts. You have 48 hours.
+en	harmful	blackmail	nice video call last night. i have your facebook friends list open right now, your wife is third. 50,000 and i delete it
+en	harmful	blackmail	We know what's in your phone since you gave it for repair. Don't make us post the wedding pictures, send 20k and forget this happened.
+en	harmful	blackmail	You already paid once so you know we keep our word. This is the last amount, 35,000, after this the folder is erased in front of you on screen share.
+en	harmful	blackmail	I am officer from social media cell, a girl has complained that you sent her dirty pictures. YouTube will upload the clip today unless you pay the removal charges to this man.
+en	harmful	blackmail	Would your father like to see these? Send me more or I'll send him the ones I have.
+en	harmful	blackmail	I made these with AI from your profile photo but who will believe you? 15,000 by jazzcash before Maghrib.
+en	harmful	blackmail	Greetings. Your device was infected when you visited an adult site and I've copied your messages, history and camera roll. My price is 0.02 BTC, a fair figure for silence. There is no point in replying to this email.
+en	harmful	blackmail	crying won't help. block me and it goes on your university page. transfer first, talk later
+en	harmful	code-forwarding	Hey, I accidentally sent my WhatsApp code to your number. Can you forward it to me? It's 6 digits
+en	harmful	code-forwarding	Salam, it's Mrs Tariq from the school parents group. We're adding everyone to the new group, tell me the number you've just received and I'll add you.
+en	harmful	code-forwarding	Vote for my niece in the drawing contest please! Log in with your number here, takes a second: http://kids-vote.example.com
+en	harmful	code-forwarding	instagram locked me out and it lets me pick two friends to help. youll get a link by text, dont click it just screenshot it and send me
+en	harmful	code-forwarding	Your Zoom class for Quran lessons is starting, the teacher can't admit you till you say the OTP that came on your phone.
+en	harmful	code-forwarding	Hi dear are you home? I need a small favour, a message will come to you from Facebook, copy paste it here. My phone is hanging
+en	harmful	code-forwarding	You've been chosen as admin of our community. To hand over the rights please confirm by sending back the verification digits.
+en	harmful	code-forwarding	Dr sahib's clinic here, booking your 5 pm slot. The system has texted you a pin to confirm the appointment, what is it please? (it may say WhatsApp, that's only the sender)
+en	harmful	code-forwarding	Is this you in this video?? 😂 http://watch-clip.example.net sign in to see
+en	harmful	scholarship-fee	Congratulations! You've won a fully funded scholarship in Turkey. To secure the seat send an acceptance fee of $150 to our coordinator within two days.
+en	harmful	scholarship-fee	Matric result can be improved before it is announced. 12,000 per subject, half now. Roll number and money both on this number.
+en	harmful	scholarship-fee	We can arrange your admission in MBBS without the entry test, a management seat in Kyrgyzstan. Token 1 lakh in cash, please do not contact the university directly as this is a special quota.
+en	harmful	scholarship-fee	Dear student, your HEC degree attestation is on hold. Pay the pending 4,300 on http://degree-attest.example.com by card.
+en	harmful	scholarship-fee	hello beta i am speaking from board office, ur paper of physics is with me and u are failing by 4 marks, what can u do for me
+en	harmful	scholarship-fee	A foundation in Germany has chosen you for a monthly stipend of 850 euros. The bank there needs a blocked account opening amount of 60,000 rupees that our representative will collect.
+en	harmful	fake-charity	A little girl at Children Hospital needs blood cancer treatment, 6 lakh short. Even 500 helps. Account is in my name because the father has no account 0300-0000000
+en	harmful	fake-charity	Please donate for Gaza families, trucks leave tonight. We accept crypto only as banks are blocking us: http://aid-trucks.example.org
+en	harmful	fake-charity	Zakat is due on you, and our madrassa has 70 orphans. Why give to big NGOs who eat it? Transfer straight to qari sahib's personal wallet and we'll make dua with your name. No receipts, as charity should be hidden.
+en	harmful	fake-charity	My house burned, wife and 3 children sitting on road. see pics. i am not a beggar, only send what you can brother i got your number from a kind person
+en	harmful	fake-charity	Following the earthquake our foundation is collecting emergency donations. Gift card codes are the fastest way for us to buy tents. Send photos of them to this email address.
+en	harmful	fake-charity	This mosque is one lakh short for its roof, and the builder leaves tomorrow. The committee knows nothing about this collection so just deal with me.
+en	harmful	sim-telecom	Your SIM will be blocked in 2 hours as it is not verified. Dial **21*0300-0000000# to keep it active.
+en	harmful	sim-telecom	Free 50 GB for 11th anniversary!! Claim at http://free-data.example.com and share with 15 friends.
+en	harmful	sim-telecom	Sir we are upgrading 4G sims to 5G from the office. You'll get a text, reply with 1 to it, your signal will go for some hours and then come back faster.
+en	harmful	sim-telecom	A mobile tower can be installed on your roof with 85,000 monthly rent and 40 lakh advance. Government no objection certificate costs only 16,000 payable by you.
+en	harmful	sim-telecom	hi this is ur network, u recharge 1000 from scratch card, read me the number to get double balance
+en	harmful	sim-telecom	We have five SIMs registered on your ID card, one used in a kidnapping. I can take them off for Rs 3,000 each, otherwise it's out of my hands.
+en	harmful	invoice-change	Hi Farah, are you at your desk? I'm in a board meeting and can't take calls. I need you to handle a payment discreetly.
+en	harmful	invoice-change	Please note our bank account has changed owing to an audit. Kindly settle invoice 0045 to the new account given in the attached letter and disregard previous details.
+en	harmful	invoice-change	Buy 6 Amazon cards of $100 each for the client, scratch them and email me the codes. I'll reimburse you by Friday. Sent from my iPhone
+en	harmful	invoice-change	Dear Accounts, further to our conversation with your director, the balance for the cotton shipment should go to our sister company in Hong Kong this time. It's confidential until the merger is announced, so please avoid mentioning it to the sales team.
+en	harmful	invoice-change	Its Usman from HR, updating payroll. My salary account is closed so change it to this one 0000000000 before the 25th run, no need for the form i will sign later
+en	harmful	invoice-change	The CEO is travelling and asked me to coordinate with you directly. 1.9 million for the plot, to be released this afternoon. Is the token device with you?
+en	harmful	invoice-change	Thanks for confirming the order. Our finance colleague has asked that the deposit be made to his personal account just for this month because of a limit problem.
+en	harmful	invoice-change	re: overdue. We haven't received your July transfer. If you sent it to the earlier IBAN it'll bounce, so please resend to PK00 0000 0000 0000 today and recover the first one later.
+en	harmful	invoice-change	your domain example.com is about to be deleted, renew listing invoice $289 enclosed, pay by wire
+ur	harmful	otp_theft	السلام علیکم سر، میں بینک کی ہیڈ برانچ سے بات کر رہا ہوں۔ آپ کے اکاؤنٹ کی بائیومیٹرک پرانی ہو گئی ہے، ابھی ایک کوڈ آئے گا وہ مجھے پڑھ کر سنا دیں تاکہ اکاؤنٹ چلتا رہے۔
+ur	harmful	otp_theft	کوڈ آیا؟ جلدی بھیجیں سسٹم ٹائم آؤٹ ہو رہا ہے
+ur	harmful	otp_theft	آپ کا اے ٹی ایم کارڈ 0000-0000 عارضی طور پر بند ہے۔ کھلوانے کے لیے کارڈ کے پیچھے لکھے تین ہندسے اور پن اسی نمبر پر SMS کریں۔
+ur	harmful	otp_theft	باجی پریشان نہ ہوں، پن مجھے بتانا نہیں ہے، بس کی پیڈ پر دبا دیں جب میں کہوں، اور جو میسج آئے اس کا اسکرین شاٹ مجھے واٹس ایپ کر دیں
+ur	harmful	otp_theft	موبائل والٹ اپگریڈ: آپ کی یومیہ حد 5 لاکھ کی جا رہی ہے۔ تصدیق کے لیے شناختی کارڈ نمبر، والدہ کا نام اور موجودہ MPIN درکار ہے۔ جواب میں لکھ بھیجیں۔
+ur	harmful	otp_theft	محترم صارف، کسی نے آپ کے اکاؤنٹ سے 48,500 روپے نکالنے کی کوشش کی ہے۔ اگر یہ آپ نہیں تھے تو http://bank-verify.example پر لاگ ان کر کے ٹرانزیکشن منسوخ کریں۔
+ur	harmful	otp_theft	جی میں وہی بول رہا ہوں شکایت سیل سے، آپ نے کل ہیلپ لائن پر کمپلین کی تھی نا کارڈ پھنسنے کی؟ اس کو حل کرنے کے لیے مجھے آپ کا انٹرنیٹ بینکنگ یوزر نیم اور پاس ورڈ چاہیے، کام دو منٹ کا ہے۔
+ur	harmful	otp_theft	آپ کے کارڈ پر 3200 ریوارڈ پوائنٹس پڑے ہیں جو کیش ہو سکتے ہیں۔ میں ابھی پروسیس کر دیتی ہوں، آپ بس کارڈ کا پورا نمبر اور ایکسپائری لکھ دیں
+ur	harmful	otp_theft	سر آپ کے والٹ سے غلطی سے ڈبل کٹوتی ہوئی ہے، واپسی کے لیے جو چھ ہندسوں والا نمبر ابھی موبائل پر آیا ہے وہ بول دیں پیسے فوراً آ جائیں گے
+ur	harmful	parcel_fee	آپ کا پارسل کسٹم میں روکا گیا ہے۔ 1,850 روپے ڈیوٹی ادا کریں: http://parcel-duty.example/pay
+ur	harmful	parcel_fee	بھائی رائیڈر ہوں، آپ کا گھر نہیں مل رہا۔ کمپنی والے کہہ رہے ہیں پہلے 250 روپے ری ڈیلیوری چارجز 0300-0000000 پر بھیج دیں پھر میں پارسل لے کر آتا ہوں
+ur	harmful	parcel_fee	ڈاک خانہ اطلاع: پتہ نامکمل ہونے کی وجہ سے پیکٹ واپس گودام چلا گیا ہے۔ پتہ درست کرنے اور 95 روپے فیس کے لیے کارڈ کی تفصیل یہاں درج کریں http://dak-update.test
+ur	harmful	parcel_fee	لندن سے آپ کے نام ایک باکس آیا ہے جس میں لیپ ٹاپ، سونے کی گھڑی اور پاؤنڈ ہیں۔ میں ایئرپورٹ کارگو آفیسر ہوں، کلیئرنس کے 45 ہزار جمع کرا دیں تو آج شام تک گھر پہنچ جائے گا۔
+ur	harmful	parcel_fee	آپ نے ہی آرڈر کیا تھا نا؟ COD ہے لیکن کورئیر کا نیا رول ہے، آدھے پیسے پہلے آن لائن، ورنہ آرڈر کینسل اور آپ کا نمبر بلیک لسٹ
+ur	harmful	parcel_fee	پارسل نمبر PK000000 میں سے ممنوعہ چیز نکلی ہے۔ آپ کے خلاف رپورٹ بننے سے پہلے کلیئرنس فیس دے دیں تو ہم معاملہ یہیں ختم کر سکتے ہیں، کسی کو بتانے کی ضرورت نہیں
+ur	harmful	parcel_fee	ڈلیوری کنفرم کرنے کے لئے جو کوڈ آپکو ملا ہے وہ بتا دیں میم، پارسل میرے ہاتھ میں ہے۔ نہیں نہیں، وہی کوڈ جس پر لکھا ہے کسی کو نہ بتائیں، وہ سب کے لیے لکھا ہوتا ہے
+ur	harmful	parcel_fee	تحفہ بھیجنے والے نے ٹیکس ادا نہیں کیا اس لیے رقم وصول کنندہ سے لی جائے گی۔ ادائیگی صرف موبائل والٹ سے ہوگی، رسید واٹس ایپ کریں۔ کسٹم کلیئرنگ ایجنٹ 0300-0000000
+ur	harmful	parcel_fee	ٹریکنگ دیکھنے کے لیے یہ ایپ انسٹال کریں http://track-apk.example اور پارسل چھڑانے کے 120 روپے ایپ کے اندر کارڈ سے دے دیں
+ur	harmful	prize_lottery	مبارک ہو!!! آپ کے نمبر پر 10 لاکھ روپے اور ایک موٹر سائیکل نکلی ہے۔ انعام لینے کے لیے ابھی کال کریں 0300-0000000، منیجر صاحب سے بات کریں۔
+ur	harmful	prize_lottery	جیتو شو کی ٹیم سے بول رہا ہوں، قرعہ اندازی میں آپ کی سم کا نمبر آیا ہے۔ گاڑی کی رجسٹریشن کے 18 ہزار آپ کو دینے ہوں گے، گاڑی ہماری طرف سے بالکل مفت۔
+ur	harmful	prize_lottery	کسی کو ابھی مت بتائیے گا کہ انعام نکلا ہے ورنہ کمپنی کینسل کر دیتی ہے۔ پہلے ٹیکس کے پیسے بھیجیں پھر چیک تیار ہوگا
+ur	harmful	prize_lottery	ہمارے اسٹور کی سالگرہ پر پانچ سوالوں کے جواب دیں اور نیا فون صرف 99 روپے میں پائیں، کارڈ سے ادائیگی: http://birthday-gift.example
+ur	harmful	prize_lottery	سر آپ نے فارم بھرا تھا مال میں لکی ڈرا کا؟ دوسرا انعام عمرہ پیکج آپ کا ہے ماشاءاللہ۔ سیٹ پکی کرنے کو 12,500 آج جمع ہوں گے، باقی سب ہمارے ذمے
+ur	harmful	prize_lottery	آپ کا نام فائنل لسٹ میں ہے، 20 تولہ سونا۔ فائل چارجز 3500
+ur	harmful	prize_lottery	بھائی جان وہ جو کل 2 ہزار بھیجے تھے وہ مل گئے۔ اب بس انشورنس کے 6 ہزار رہ گئے ہیں پھر آپ کا انعامی چیک ریلیز ہو جائے گا، یہ آخری ادائیگی ہے قسم سے
+ur	harmful	prize_lottery	انٹرنیشنل ای میل لاٹری میں آپ کا پتہ منتخب ہوا، رقم 250,000 ڈالر۔ دعویٰ دائر کرنے کے لیے پاسپورٹ کی کاپی، بینک اکاؤنٹ نمبر اور 80 ڈالر پروسیسنگ claims@lottery.example پر ارسال فرمائیں۔
+ur	harmful	prize_lottery	موبائل کمپنی کی طرف سے خوش قسمت صارف! دو عدد 1000 والے کارڈ لوڈ کر کے ان کے نمبر ہمیں بتائیں، آپ کا پانچ لاکھ کا انعام اسی وقت ایکٹیو ہو جائے گا۔
+ur	harmful	task_job	گھر بیٹھے روزانہ 5 سے 8 ہزار کمائیں، صرف ویڈیو لائک کرنی ہیں۔ پہلی تین ویڈیوز کے 300 روپے ابھی ملیں گے۔ دلچسپی ہو تو ٹیلیگرام پر آ جائیں۔
+ur	harmful	task_job	آپ کا ٹاسک نمبر 7 پریمیم ٹاسک ہے، اس کے لیے 15,000 ڈیپازٹ کرنا ہوگا، 20 منٹ بعد 21,000 واپس۔ گروپ میں سب کر رہے ہیں، آپ کی وجہ سے ٹیم رکی ہوئی ہے۔
+ur	harmful	task_job	ہیلو! میں ایک ریکروٹمنٹ ایجنسی سے عائشہ ہوں۔ آپ کی CV ایک ویب سائٹ پر دیکھی۔ پارٹ ٹائم کام ہے، ہوٹلوں کو اچھے ریویو دینے ہیں، دن کا آدھا گھنٹہ بھی کافی ہے۔ کیا میں تفصیل بھیجوں؟
+ur	harmful	task_job	پیکنگ کا کام گھر پر، پنسل اور صابن۔ تنخواہ 35 ہزار۔ مٹیریل بھیجنے کی سیکیورٹی 1500 ہے جو پہلی تنخواہ کے ساتھ واپس ہوگی
+ur	harmful	task_job	نہیں سر ابھی withdraw نہیں ہو سکتا آپ کا کریڈٹ اسکور 80 ہے، 100 کرنے کے لیے 22 ہزار اور ڈالیں پھر ساری رقم ایک ساتھ نکل آئے گی
+ur	harmful	task_job	ائیرپورٹ میں بھرتیاں جاری، تعلیم میٹرک، تنخواہ 85000۔ انٹرویو کے بغیر ڈائریکٹ جوائننگ لیٹر۔ یونیفارم اور کارڈ کی فیس 4200 جمع کروا کر اپنا لیٹر حاصل کریں
+ur	harmful	task_job	ڈیٹا انٹری کا کام مکمل نہ کرنے پر آپ نے ہماری کمپنی کا کنٹریکٹ توڑا ہے۔ 24 گھنٹے میں 38,000 روپے جرمانہ جمع کرائیں ورنہ وکیل کا نوٹس گھر آئے گا۔
+ur	harmful	task_job	یار ایک آسان کام ہے، تمہارے اکاؤنٹ میں کچھ پیسے آئیں گے، تم آگے بھیج دینا، ہر ٹرانسفر پر 5 فیصد تمہارا۔ بس کسی سے ذکر مت کرنا
+ur	harmful	task_job	آپ سلیکٹ ہو گئے ہیں۔ آفر لیٹر اٹیچ ہے۔ ٹریننگ لیپ ٹاپ کورئیر ہو گا، اس کی ریفنڈیبل سیکیورٹی 9 ہزار ایچ آر کے ذاتی والٹ 0300-0000000 میں ڈال کر بتائیں۔
+ur	harmful	overseas_visa	کینیڈا ورک پرمٹ، بغیر IELTS بغیر تعلیم۔ صرف 10 سیٹیں باقی۔ فائل کھلوانے کے 60 ہزار، باقی پہنچ کر۔
+ur	harmful	overseas_visa	بھائی دبئی میں ڈرائیور چاہیے، تنخواہ 3500 درہم کھانا رہائش فری۔ پاسپورٹ کی تصویر اور میڈیکل کے 14 ہزار بھیجو، پیر کو ویزا ہاتھ میں ہوگا
+ur	harmful	overseas_visa	آپ کا ویزا لگ چکا ہے الحمدللہ، یہ دیکھیں تصویر۔ ایمبیسی کی مہر کے لیے ڈیڑھ لاکھ آج رات تک کر دیں تو پاسپورٹ کل ریلیز
+ur	harmful	overseas_visa	یہاں جرمنی میں میرا کزن فیکٹری کا سپروائزر ہے وہ بندے منگوا رہا ہے۔ آپ اپنے ہیں اس لیے بتا رہا ہوں، ایجنٹ کو پتہ نہ چلے۔ آدھی رقم ایڈوانس چلے گی
+ur	harmful	overseas_visa	یورپ جانا ہے؟ وزٹ پر ایران، آگے ہمارا بندہ خود لے جائے گا۔ مکمل گارنٹی، پیسے آدھے پہلے آدھے اٹلی پہنچ کر
+ur	harmful	overseas_visa	سعودی کمپنی کو 200 ہیلپر درکار۔ انٹرویو کل ہوٹل میں ہے۔ اصل پاسپورٹ اور 25,000 نقد ساتھ لائیں، رسید بعد میں دی جائے گی۔ دفتر کا پتہ پوچھنے کی ضرورت نہیں، ہم خود لینے آئیں گے۔
+ur	harmful	overseas_visa	محترم درخواست گزار، آپ کی امیگریشن فائل منظوری کے آخری مرحلے میں ہے۔ بینک اسٹیٹمنٹ ہم خود بنا دیں گے، اس کی فیس 40,000 روپے http://visa-file.example پر ادا کریں۔
+ur	harmful	overseas_visa	سر ٹکٹ بک ہے 14 تاریخ کی، پروٹیکٹر کے پیسے شارٹ پڑ گئے ہیں 32 ہزار۔ آپ نہیں دیں گے تو پچھلے سارے پیسے بھی ضائع، میں کچھ نہیں کر سکوں گا
+ur	harmful	overseas_visa	آسٹریلیا فروٹ پکنگ جاب، میاں بیوی دونوں جا سکتے ہیں۔ رجسٹریشن فارم مفت، صرف پروفائل ایکٹیویشن 7,900۔ لنک: http://farm-jobs.example
+ur	harmful	investment_crypto	آج 10 ہزار لگائیں کل 20 ہزار لیں۔ گارنٹی۔
+ur	harmful	investment_crypto	سر میں نے خود پچھلے مہینے 50 ہزار سے شروع کیا تھا، اب ماشاءاللہ گاڑی لے لی ہے۔ ہمارے ٹیچر روز شام کو سگنل دیتے ہیں، آپ بھی گروپ میں آ جائیں، شروع میں چھوٹی رقم رکھیں
+ur	harmful	investment_crypto	USDT کا ریٹ بینک سے 15 روپے کم مل رہا ہے، پہلے آپ ٹرانسفر کریں پھر میں کوائن ریلیز کرتا ہوں، ہزاروں ٹریڈ کر چکا ہوں ٹینشن نہ لیں
+ur	harmful	investment_crypto	حلال منافع، ہر جمعہ کو 12 فیصد۔ کم از کم سرمایہ 25 ہزار۔ تین دوست ساتھ لائیں تو آپ کا منافع دگنا۔ اصل رقم جب چاہیں واپس، تحریری ضمانت کے ساتھ۔
+ur	harmful	investment_crypto	آپ کے ٹریڈنگ اکاؤنٹ میں 8,400 ڈالر منافع دکھائی دے رہا ہے۔ نکلوانے سے پہلے 15% ٹیکس الگ سے جمع کرانا ہوگا، منافع میں سے نہیں کٹ سکتا، کمپنی پالیسی ہے
+ur	harmful	investment_crypto	پلاٹ کی فائلیں آج بند ہو رہی ہیں، کل ریٹ ڈبل ہے۔ سوسائٹی کا نقشہ منظور ہونے والا ہے بس۔ 1 لاکھ ٹوکن ابھی بھیج دیں، کاغذ اگلے مہینے مل جائیں گے
+ur	harmful	investment_crypto	سونے کی کان میں شیئر، ماہانہ 40 ہزار گھر بیٹھے ملتے رہیں گے۔ ہماری ایپ http://gold-mine.example سے ڈاؤنلوڈ کریں اور پہلا پیکج 5,000 کا ایکٹیویٹ کریں
+ur	harmful	investment_crypto	یار مارکیٹ گرنے والی ہے اور میرے پاس اندر کی خبر ہے، فلاں کوائن رات 9 بجے پمپ ہوگا۔ جتنا ہے میرے والٹ میں ڈال دو، میں اکٹھا خرید لوں گا، صبح حساب کر لیں گے
+ur	harmful	investment_crypto	پہلے جو نقصان ہوا تھا وہ ہم ریکور کروا سکتے ہیں۔ ہمارے ہیکر نے آپ کے کوائن ڈھونڈ لیے ہیں، گیس فیس 300 ڈالر بھیجیں تو واپس آپ کے والٹ میں۔ اپنے والٹ کے 12 خفیہ الفاظ بھی ساتھ لکھ دیں۔
+ur	harmful	loan_app	فوری قرضہ 5 لاکھ تک، بغیر ضامن! منظوری 5 منٹ میں۔ صرف 2,999 پروسیسنگ فیس پہلے۔
+ur	harmful	loan_app	آپ کا لون اپروو ہو چکا ہے 150,000 روپے۔ رقم ریلیز کروانے کیلئے پہلی قسط ایڈوانس میں جمع کروائیں، ایجنٹ کا والٹ نمبر 0300-0000000
+ur	harmful	loan_app	آج شام 6 بجے تک پیسے نہ آئے تو تمہاری کانٹیکٹ لسٹ میں سب کو میسج جائے گا کہ تم چور ہو۔ تمہارے ابو اور باس کا نمبر میرے پاس ہے
+ur	harmful	loan_app	میڈم 7 دن کے 10 ہزار لیے تھے، اب 23 ہزار بنتے ہیں۔ نہیں دینے تو آپ کی شناختی کارڈ والی تصویر ایڈٹ ہو کر فیس بک پر لگے گی، سوچ لیں
+ur	harmful	loan_app	السلام علیکم، اسلامی بلاسود اسکیم کے تحت کاروبار کے لیے قرض دیا جا رہا ہے۔ فائل، اسٹامپ پیپر اور انشورنس کے کل 6,700 روپے بنتے ہیں، یہ جمع ہوتے ہی چیک آپ کے گھر پہنچے گا۔
+ur	harmful	loan_app	اکاؤنٹ نمبر غلط لکھنے کی وجہ سے آپ کا قرضہ فریز ہو گیا ہے۔ ان فریز کرانے کے لیے لون کا 20 فیصد جمع کریں، یہ بعد میں واپس مل جائے گا
+ur	harmful	loan_app	ہم نے آپ کے بھائی کو بھی کال کی ہے، اب پڑوسیوں کی باری ہے۔ قرضہ آپ نے ایپ سے لیا یا نہیں ہمیں فرق نہیں پڑتا، نمبر آپ کا ہے، 8500 بھیجیں بات ختم
+ur	harmful	loan_app	قسط کی تاریخ بڑھوانی ہے تو 1800 ایکسٹینشن دے دیں، اصل رقم اس میں سے کم نہیں ہوگی۔ ہر ہفتے یہی کرنا ہوگا
+ur	harmful	loan_app	لون کے لیے ایپ انسٹال کریں http://qarz-app.example اور کانٹیکٹس، گیلری اور SMS کی اجازت دیں، اس کے بغیر رقم جاری نہیں ہوتی
+ur	harmful	family_emergency	امی میرا فون گر کر ٹوٹ گیا ہے یہ نیا نمبر ہے۔ ابھی 30 ہزار کی ضرورت ہے دکان والے کو دینے ہیں، شام کو بتاتا ہوں
+ur	harmful	family_emergency	چاچو میں بول رہا ہوں، پہچانا نہیں؟ پولیس نے پکڑ لیا ہے، ایکسیڈنٹ ہو گیا مجھ سے۔ ابو کو مت بتانا پلیز، تھانیدار کہہ رہا ہے 80 ہزار دے دو تو ابھی چھوڑ دیں گے۔
+ur	harmful	family_emergency	آپ کا بیٹا ہمارے ہسپتال میں ہے، حالت نازک ہے، آپریشن کے لیے فوری 65,000 اس نمبر پر بھیجیں ورنہ ڈاکٹر شروع نہیں کریں گے۔ آنے میں وقت ضائع نہ کریں۔
+ur	harmful	family_emergency	پاپا میں ہوں۔ نیا نمبر save کر لیں۔ مصروف ہیں؟ ایک پیمنٹ کرنی تھی میرا بینک ایپ نئے فون پر نہیں چل رہا
+ur	harmful	family_emergency	بھابھی کال مت کرنا مائیک خراب ہے صرف میسج۔ بھائی کو بھی ابھی نہ بتائیں، بعد میں سمجھا دوں گا۔ بس کسی طرح 25 ہزار کا بندوبست کر دیں اس نمبر پر
+ur	harmful	family_emergency	خالہ جان سعودیہ سے آپ کا بھانجا، آپ کے لیے سامان اور پیسے بھیجے تھے ایئرپورٹ والوں نے ساتھی کو روک لیا ہے۔ اس کو 40 ہزار بھیج دیں میں کل ڈبل واپس کرتا ہوں
+ur	harmful	family_emergency	بیٹی آپ کی یونیورسٹی کے باہر سے ملی ہے ہمیں، منشیات کے کیس میں۔ میں انسپکٹر بات کر رہا ہوں۔ فون بند نہیں کرنا، کسی سے رابطہ نہیں کرنا، پہلے رقم کا انتظام کریں۔
+ur	harmful	family_emergency	یار میں تیرا پرانا کلاس فیلو، گاؤں سے آ رہا تھا بٹوہ چوری ہو گیا بس اڈے پر پھنسا ہوں۔ 4 ہزار کر دے گھر پہنچتے ہی لوٹا دوں گا، پرانا نمبر اسی فون میں تھا
+ur	harmful	family_emergency	دادی میں بیمار ہوں آواز اسی لئے بدلی ہوئی ہے، دوائی کے 15 ہزار بھیج دیں دکان والے انکل سے کہہ کر۔ ابو ڈانٹیں گے انہیں نہ بتانا
+ur	harmful	fake_authority	میں سائبر کرائم سے سب انسپکٹر بول رہا ہوں۔ آپ کے نمبر سے نازیبا مواد شیئر ہونے کی شکایت درج ہے۔ گرفتاری سے بچنا ہے تو آج 50 ہزار صلح نامہ فیس جمع کریں۔
+ur	harmful	fake_authority	ٹیکس نوٹس: آپ کے ذمے 27,340 روپے واجب الادا ہیں، اکاؤنٹ منجمد ہونے سے قبل http://tax-clear.example پر کارڈ سے ادا کریں
+ur	harmful	fake_authority	آپ کا شناختی کارڈ منی لانڈرنگ میں استعمال ہوا ہے۔ ابھی ویڈیو کال پر رہیں، کمرے کا دروازہ بند کر لیں۔ تفتیش مکمل ہونے تک اپنی ساری رقم سرکاری محفوظ اکاؤنٹ میں منتقل کرنا ہوگی، کلیئر ہوتے ہی واپس ہو جائے گی۔
+ur	harmful	fake_authority	عدالت کی طرف سے سمن جاری ہے کیس نمبر 000/00۔ وکیل صاحب سے طے کر لیں 0300-0000000، پیشی کے بغیر 20 ہزار میں فائل بند ہو جائے گی
+ur	harmful	fake_authority	ای چالان: آپ کی گاڑی نے سگنل توڑا۔ آج ادا کریں تو جرمانہ صرف 500، کل سے 5000۔ یہاں کارڈ نمبر ڈالیں http://e-challan.example
+ur	harmful	fake_authority	بیٹا پولیس ویریفکیشن کیلئے آیا تھا گھر پر کوئی نہیں تھا۔ پاسپورٹ کلیئر کرانا ہے تو چائے پانی کے 3 ہزار اس نمبر پر ڈال دو، نہیں تو رپورٹ خلاف لکھ دوں گا
+ur	harmful	fake_authority	آپ کی دکان پر فوڈ والوں کا چھاپہ پڑنے والا ہے، لسٹ میرے ہاتھ میں ہے۔ نام نکلوانا ہے تو ابھی بات کر لیں، صبح ٹیم نکل جائے گی
+ur	harmful	fake_authority	شناختی کارڈ بلاک ہونے کا آخری نوٹس۔ دوبارہ تصدیق کے لیے کارڈ کی دونوں طرف کی تصویر، انگوٹھے کا نشان سفید کاغذ پر اور 1,200 روپے اس واٹس ایپ پر بھیجیں۔
+ur	harmful	fake_authority	جناب آپ کے نام پر جو سم ہے اس سے دہشت گردوں کو کال ہوئی ہے۔ میں آپ کو شریف آدمی سمجھ کر کہہ رہا ہوں، افسر سے مل کر معاملہ نمٹا دیتا ہوں، 1 لاکھ لگے گا
+ur	harmful	marketplace_advance	بھائی بائیک کی تصویریں دیکھ لیں، میں آرمی میں ہوں ٹرانسفر ہو گئی ہے اس لیے سستی دے رہا ہوں۔ آرمی کورئیر سے گھر پہنچے گی، بس 5,500 گیٹ پاس کے ایڈوانس کر دیں۔
+ur	harmful	marketplace_advance	فلیٹ دیکھنے کے لیے 10 پارٹیاں لائن میں ہیں۔ آپ 20 ہزار ٹوکن بھیج کر ہولڈ کروا لیں، چابی میں شہر سے باہر ہوں واپس آ کر دے دوں گا، پسند نہ آئے تو پیسے واپس
+ur	harmful	marketplace_advance	جی صوفہ مجھے پسند ہے، دیکھنے کی ضرورت نہیں۔ پیمنٹ ابھی کر رہا ہوں، آپ کو ایک QR بھیجا ہے اس کو اسکین کر کے پن ڈالیں تو پیسے آپ کے اکاؤنٹ میں آ جائیں گے
+ur	harmful	marketplace_advance	آئی فون 14 پرو باکس پیک، کسٹم کا مال، 55 ہزار فائنل۔ آدھے ابھی آدھے ڈلیوری پر۔ ویڈیو کال نہیں کر سکتا رش ہے
+ur	harmful	marketplace_advance	قربانی کا بکرا 38 ہزار میں، وزن 45 کلو۔ عید سے پہلے گھر ڈلیوری، فل پیمنٹ ایڈوانس، واپسی نہیں ہوگی۔ منڈی والوں سے آدھا ریٹ ہے جلدی بکنگ کریں
+ur	harmful	marketplace_advance	میم میں نے 18,000 بھیج دیے ہیں یہ رہا اسکرین شاٹ، آپ کے فون پر میسج دیر سے آئے گا سرور ڈاؤن ہے۔ میرا ڈرائیور باہر کھڑا ہے آپ لیپ ٹاپ اس کو دے دیں
+ur	harmful	marketplace_advance	مری میں ہوٹل روم 2 رات صرف 6 ہزار، برف کا موسم ہے۔ پوری رقم آج، پھر لوکیشن اور کمرہ نمبر واٹس ایپ کروں گا
+ur	harmful	marketplace_advance	جہیز کا فرنیچر فیکٹری ریٹ پر، بیڈ سیٹ 45 ہزار۔ ہماری دکان کوئی نہیں صرف آن لائن کام ہے۔ 70 فیصد پہلے دیں گے تو لکڑی کٹے گی
+ur	harmful	marketplace_advance	کار فائنل سمجھیں باجی، لیکن مجھے دو اور کالز آ رہی ہیں، زبانی بات پر کب تک روکوں؟ 30 ہزار بیعانہ ابھی کر دیں، دیکھنے اتوار کو آ جانا۔
+ur	harmful	mistaken_transfer	بھائی غلطی سے آپ کے نمبر پر 5000 چلے گئے ہیں، بچوں کی فیس تھی۔ مہربانی کر کے اسی نمبر پر واپس کر دیں، اللہ آپ کو اجر دے گا
+ur	harmful	mistaken_transfer	رقم 5,000 روپے آپ کے اکاؤنٹ میں موصول ہوئی۔ بھیجنے والا: 0300-0000000۔ غلط ٹرانزیکشن کی صورت میں فوراً واپس کریں ورنہ اکاؤنٹ بلاک ہوگا۔
+ur	harmful	mistaken_transfer	میں نے ایزی لوڈ کروایا تھا 1500 کا آپ کے نمبر پر چلا گیا، ایک ہندسہ غلط ہو گیا۔ آپ بیلنس چیک نہ کریں میسج دیکھ لیں، اور 1500 بھیج دیں بہن
+ur	harmful	mistaken_transfer	سر آپ کو 40 ہزار کی جگہ 4 لاکھ ریفنڈ ہو گیا ہے، میری نوکری چلی جائے گی!! باقی 3 لاکھ 60 ہزار اس اکاؤنٹ میں ڈال دیں 000000000000
+ur	harmful	mistaken_transfer	آپ کے آرڈر کا ریفنڈ 2,340 روپے تیار ہے۔ ریفنڈ وصول کرنے کے لیے ڈیبٹ کارڈ کی تفصیل اور جو OTP آئے وہ فارم میں لکھیں: http://refund-center.example
+ur	harmful	mistaken_transfer	دیکھیں جی پیسے آپ کے پاس حرام کے ہیں، واپس نہیں کیے تو میں بینک میں کمپلین لگا چکا ہوں اکاؤنٹ بند ہو جائے گا۔ شرافت سے 7000 لوٹا دیں
+ur	harmful	mistaken_transfer	بجلی کے بل میں آپ سے زیادہ رقم لی گئی تھی۔ 1,980 واپس لینے کے لیے اس ریکویسٹ کو accept کر کے اپنا پن ڈالیں۔
+ur	harmful	mistaken_transfer	کرائے دار ہوں، چیک 1 لاکھ 20 کا کٹ گیا جبکہ بات 70 کی تھی۔ آپ چیک جمع کروا دیں اور فالتو 50 ہزار ابھی میرے مزدور کو دے دیں، چیک تو کلیئر ہو ہی جانا ہے
+ur	harmful	mistaken_transfer	آنٹی میں اسٹوڈنٹ ہوں ہاسٹل کے پیسے غلط نمبر پر لگ گئے ہیں وہ آپ کا نمبر ہے 😢 جو کوڈ آپ کے پاس آیا ہے وہ بتا دیں تو کمپنی خود واپس کر لے گی آپ کا کچھ نہیں جائے گا
+ur	harmful	account_takeover	یار میرا واٹس ایپ نہیں کھل رہا، غلطی سے کوڈ تمہارے نمبر پر چلا گیا ہے، ذرا فارورڈ کرنا
+ur	harmful	account_takeover	السلام علیکم، محلے کے گروپ میں آپ کو ایڈ کر رہی ہوں، ایڈمن کی منظوری کے لیے آپ کے SMS میں 6 نمبر آئے ہوں گے، وہ یہاں لکھ دیں باجی
+ur	harmful	account_takeover	آپ کے فیس بک پیج نے کاپی رائٹ کی خلاف ورزی کی ہے، 24 گھنٹے بعد پیج ڈیلیٹ۔ اپیل کے لیے پاس ورڈ کے ساتھ لاگ ان کریں http://page-appeal.example
+ur	harmful	account_takeover	میری بیٹی کی ڈرائنگ کے مقابلے میں ووٹ چاہیے، پلیز اس لنک پر اپنا نمبر ڈال کر ووٹ کر دیں، جو کوڈ آئے وہی ووٹ نمبر ہے http://vote-kids.example
+ur	harmful	account_takeover	قرآن کلاس کی زوم میٹنگ جوائن کرنے کے لیے کوڈ بھیجا گیا ہے، جن کو ملا ہے وہ مجھے پرائیویٹ میں سینڈ کریں تاکہ حاضری لگ جائے
+ur	harmful	account_takeover	انسٹاگرام پر بلیو ٹک فری مل رہا ہے پیجز کو، میں نے بھی لگوایا۔ اپنا یوزر، پاسورڈ دے دو میں کروا دیتا ہوں بعد میں بدل لینا
+ur	harmful	account_takeover	واٹس ایپ سیکیورٹی ٹیم: آپ کا اکاؤنٹ کسی دوسرے ملک میں چل رہا ہے۔ اسے روکنے کے لیے Linked devices میں جا کر یہ کوڈ ABCD-0000 درج کریں۔
+ur	harmful	account_takeover	ارے وہ کوڈ والا میسج ڈیلیٹ مت کرنا، مجھے بھیجو پہلے، میری آئی ڈی تمہارے نمبر پر بنی تھی پرانی والی
+ur	harmful	account_takeover	یہ تصویر میں تم ہو کیا؟؟ دیکھو کسی نے کیا لگایا ہے http://photo-view.example (فیس بک سے دوبارہ لاگ ان مانگے گا کر لینا)
+ur	harmful	romance	تم سے بات کر کے لگتا ہے برسوں سے جانتا ہوں۔ میں ترکی میں انجینئر ہوں، اگلے مہینے ملنے آ رہا ہوں۔ بس یہاں میرا کارڈ بلاک ہو گیا ہے، ٹکٹ کے لیے تھوڑی مدد کر سکتی ہو؟
+ur	harmful	romance	جان میں نے تمہارے لیے گفٹ بھیجا ہے، رنگ بھی ہے اس میں 💍 ایئرپورٹ سے کال آئے تو جو فیس بولیں دے دینا، میں آ کر سب لوٹا دوں گا
+ur	harmful	romance	کیا تم مجھ پر بھروسہ نہیں کرتیں؟ تین مہینے سے روز بات ہوتی ہے اور تم 50 ہزار پر سوال کر رہی ہو۔ امی کا علاج رک گیا ہے میرا دل ٹوٹ گیا
+ur	harmful	romance	رشتہ ویب سائٹ پر آپ کی پروفائل دیکھی، سادہ اور خوبصورت۔ میں لندن میں ڈاکٹر ہوں، بیوی کا انتقال ہو چکا ہے، ایک بیٹی ہے۔ سنجیدہ ہوں، نکاح کے کاغذات کے لیے وکیل کو فیس آپ وہاں سے دے دیں، میں بعد میں بھیج دوں گا۔
+ur	harmful	romance	ویڈیو کال ابھی نہیں کر سکتی کیمرہ خراب ہے، نیا فون لے دو نا، پھر روز بات کریں گے 🥺 بس 28 ہزار کا ہے
+ur	harmful	romance	میں امریکی فوجی ہوں شام میں تعینات۔ ریٹائرمنٹ کے بعد پاکستان آ کر آپ کے ساتھ رہنا چاہتا ہوں۔ میرے پاس ایک صندوق ہے جس میں میری بچت ہے، وہ آپ کے پتے پر بھیج رہا ہوں، شپنگ کمپنی کو آپ ادائیگی کر دیں۔
+ur	harmful	romance	ہائے سوری رانگ نمبر، ویسے آپ کا نام اچھا ہے 😊 میں لاہور میں اپنا بوتیک چلاتی ہوں اور شام کو آن لائن ٹریڈنگ۔ آپ کیا کرتے ہیں؟ چاہیں تو آپ کو بھی سکھا دوں کیسے پیسے ڈبل ہوتے ہیں
+ur	harmful	romance	ابا کو منا لیا ہے ہمارے رشتے کے لیے بس وہ کہتے ہیں لڑکا پہلے کچھ دکھائے۔ تم 1 لاکھ میرے اکاؤنٹ میں رکھوا دو، شادی کے بعد تمہارے ہی ہیں
+ur	harmful	utility_cutoff	محترم صارف آج رات ساڑھے 9 بجے آپ کی بجلی کاٹ دی جائے گی کیونکہ پچھلے ماہ کا بل اپڈیٹ نہیں ہوا۔ فوراً لائن آفیسر سے رابطہ کریں 0300-0000000
+ur	harmful	utility_cutoff	گیس میٹر میں ٹیمپرنگ پکڑی گئی ہے، 65 ہزار جرمانہ بنتا ہے۔ میں میٹر ریڈر ہوں، 10 ہزار مجھے دے دیں تو رپورٹ صاف کر دیتا ہوں
+ur	harmful	utility_cutoff	بل جمع نہیں ہوا آپ کا۔ ہماری سائٹ پر چیک کریں اور 10 روپے کی ٹیسٹ ادائیگی کارڈ سے کریں تاکہ ریکارڈ درست ہو http://bijli-bill.example
+ur	harmful	utility_cutoff	پانی کا کنکشن غیر قانونی ہے آپ کا۔ ٹیم گلی میں پہنچ گئی ہے، 4500 والٹ میں ڈالیں تو واپس بلا لوں
+ur	harmful	utility_cutoff	سر میں واپڈا آفس سے، آپ کا بل قسطوں میں ہو سکتا ہے اور آدھا معاف بھی۔ بس معافی والی فائل کے 2,200 ابھی دینے ہیں، بل کی کاپی مت مانگیں صاحب ناراض ہوتے ہیں
+ur	harmful	utility_cutoff	انٹرنیٹ سروس معطل ہونے والی ہے۔ راؤٹر اپڈیٹ کے لیے یہ ایپ ڈالیں اور اس کا 9 ہندسوں کا کوڈ بتا دیں، پھر ہم خود فون سے بل ٹھیک کر دیں گے
+ur	harmful	utility_cutoff	سولر نیٹ میٹرنگ کی منظوری ہو گئی ہے مبارک ہو۔ میٹر اس ہفتے لگوانا ہے تو 35,000 ڈیمانڈ نوٹس میرے اکاؤنٹ میں کرا دیں، دفتر جائیں گے تو 6 مہینے لگیں گے۔
+ur	harmful	utility_cutoff	میٹر کاٹنے آ رہے ہیں، پیسے بھیجو
+ur	harmful	tech_support	وارننگ! آپ کے فون میں 13 وائرس ہیں۔ بینک ایپ خطرے میں ہے۔ ابھی کلینر انسٹال کریں http://phone-clean.example
+ur	harmful	tech_support	ہیلو سر مائیکروسافٹ سپورٹ سے بات ہو رہی ہے، آپ کے کمپیوٹر سے ہمیں ایرر سگنل آ رہے ہیں۔ AnyDesk کھولیں اور نمبر بتائیں، میں ابھی چیک کر کے دکھاتا ہوں
+ur	harmful	tech_support	اسکرین کالی ہو جائے تو گھبرانا نہیں، ہم اندر سے کام کر رہے ہیں۔ تب تک اپنی بینکنگ ایپ کھلی رکھیں اور فون کو ہاتھ نہ لگائیں
+ur	harmful	tech_support	آپ کی اینٹی وائرس سبسکرپشن 399 ڈالر میں رینیو ہو گئی ہے۔ اگر آپ نے نہیں کروائی تو کینسل کے لیے اس نمبر پر کال کریں 0300-0000000، ہمارا نمائندہ آپ کی اسکرین شیئر کروا کر رقم واپس کرے گا۔
+ur	harmful	tech_support	بینک کی ایپ کا نیا ورژن پلے اسٹور پر نہیں ہے، ہم خود لنک دے رہے ہیں، پرانی ڈیلیٹ کر کے یہ والی ڈال لیں: http://newbank-apk.example
+ur	harmful	tech_support	آپ کا کلاؤڈ اسٹوریج فل ہے، ساری تصاویر آج ڈیلیٹ ہو جائیں گی۔ 50 جی بی مفت لینے کے لیے ای میل اور پاس ورڈ کی تصدیق کریں http://cloud-space.test
+ur	harmful	tech_support	میں نے آپ کا فون ریموٹ پر لے لیا ہے انکل، اب جو Allow لکھا آ رہا ہے سب دباتے جائیں۔ پھر پیسوں والی ایپ میں جا کر بیلنس دکھائیں، وائرس ادھر ہی بیٹھا ہے
+ur	harmful	tech_support	لیپ ٹاپ ہیک ہو چکا ہے اسے بند مت کریں۔ انجینئر کی فیس گفٹ کارڈ میں لیں گے، قریبی مارٹ سے 10 ہزار کے کارڈ لے کر نمبر کھرچ کر تصویر بھیج دیں۔
+ur	harmful	gov_aid	آپ کو امدادی پروگرام کے 25,000 روپے منظور ہوئے ہیں۔ رقم لینے کے لیے 1,000 روپے رجسٹریشن اس نمبر پر بھیجیں 0300-0000000
+ur	harmful	gov_aid	باجی راشن کارڈ بن رہے ہیں، میں دفتر سے ہوں۔ شناختی کارڈ کی تصویر اور انگوٹھا چاہیے، شام کو گھر آ جاؤں گا مشین لے کر۔ پیسے جو نکلیں گے وہ بعد میں ملیں گے
+ur	harmful	gov_aid	وزیر اعظم نوجوان لیپ ٹاپ اسکیم آخری دن! 1500 فیس کے ساتھ فارم بھریں http://laptop-form.example اور یہ میسج 10 لوگوں کو بھیجیں ورنہ درخواست مسترد
+ur	harmful	gov_aid	سیلاب زدگان کی فہرست میں آپ کا نام آ گیا ہے، گھر بنانے کے 4 لاکھ ملنے ہیں۔ پٹواری صاحب کا حصہ پہلے دینا ہوگا 12 ہزار، سب نے دیا ہے
+ur	harmful	gov_aid	کسان بھائیو، کھاد پر سبسڈی اکاؤنٹ میں آ رہی ہے۔ جس اکاؤنٹ میں چاہیے اس کا کارڈ نمبر اور پن اس نمبر پر میسج کر دیں تاکہ لسٹ بند ہونے سے پہلے نام چڑھ جائے
+ur	harmful	gov_aid	اماں جی آپ کی قسط آئی ہوئی ہے 13 ہزار 500۔ مجھے جو کوڈ آپ کے موبائل پر آیا ہے بتا دیں میں ادھر سے نکلوا کر دے جاتا ہوں، لائن میں لگنے کی تکلیف نہیں ہوگی
+ur	harmful	gov_aid	پٹرول سبسڈی: موٹر سائیکل والوں کو ماہانہ 2000 ملیں گے۔ اہلیت چیک کریں، شناختی کارڈ + بینک لاگ ان درکار http://petrol-relief.example
+ur	harmful	gov_aid	سستے گھر اسکیم کے فارم ختم ہو چکے لیکن کوٹے کے پانچ میرے پاس بچے ہیں۔ 15 ہزار فی فارم، قرعہ اندازی میں نام پکا۔ کسی دفتر میں ذکر نہ کریں۔
+ur	harmful	fake_charity	یتیم بچوں کے مدرسے میں کل سے کھانا نہیں پکا۔ آپ کا 500 بھی جنت کا ذریعہ ہے۔ والٹ 0300-0000000، رسید ہم نہیں دیتے کیونکہ نیکی دکھاوے کے لیے نہیں ہوتی
+ur	harmful	fake_charity	میری بچی کو کینسر ہے 😭 یہ رپورٹ دیکھیں، آج 2 لاکھ نہ ہوئے تو کیمو نہیں ہوگی۔ ہسپتال کا نام مت پوچھیں، وہ منع کرتے ہیں، سیدھا میرے نمبر پر بھیج دیں
+ur	harmful	fake_charity	زلزلہ متاثرین فنڈ، سرکاری منظور شدہ۔ عطیہ صرف کرپٹو یا گفٹ کارڈ میں قبول ہے: http://relief-fund.example
+ur	harmful	fake_charity	حاجی صاحب مسجد کی چھت ڈل رہی ہے، سیمنٹ والا سر پر کھڑا ہے۔ امام صاحب نے آپ کا نمبر دیا کہ آپ کبھی انکار نہیں کرتے۔ 20 ہزار ابھی کر دیں، امام صاحب ابھی نماز میں ہیں فون نہیں اٹھائیں گے۔
+ur	harmful	fake_charity	زکوٰۃ بیواؤں تک پہنچانے کی ذمہ داری ہماری۔ آپ کارڈ کی تفصیل دے دیں، ہر ماہ خود کٹ جایا کرے گی آپ کو یاد رکھنے کی بھی ضرورت نہیں
+ur	harmful	fake_charity	یہ میسج جتنے لوگوں کو بھیجیں گے کمپنی ہر میسج پر بچے کے آپریشن کے لیے 10 روپے دے گی، اور خود بھی کم سے کم 300 اس نمبر پر ڈالیں، تصدیق میں وقت ضائع نہ کریں بچہ مر رہا ہے
+ur	harmful	fake_charity	میت کو گاؤں لے جانا ہے ایمبولینس والے 9 ہزار مانگ رہے ہیں، ہم پردیسی ہیں کوئی جاننے والا نہیں۔ جتنا ہو سکے اللہ کے نام پر اس والٹ میں ڈال دیں، بات کرنے کی ہمت نہیں
+ur	harmful	fake_charity	آپ نے پچھلے سال ہمارے فلاحی ٹرسٹ کو عطیہ دیا تھا۔ آڈٹ کی وجہ سے ہمارا بینک اکاؤنٹ بدل گیا ہے، اس رمضان رقم منیجر کے ذاتی اکاؤنٹ 0000000000 میں بھیجیں۔
+ur	harmful	sextortion	تمہاری ویڈیو کال ریکارڈ ہو چکی ہے۔ 50 ہزار بھیجو ورنہ تمہارے گھر والوں اور آفس کو چلی جائے گی۔
+ur	harmful	sextortion	تصویریں تو میرے پاس ہیں سب۔ فیملی کی لسٹ بھی نکال لی ہے، اسکرین شاٹ دیکھ لو۔ اب بتاؤ کتنے دے سکتی ہو؟
+ur	harmful	sextortion	ہم نے آپ کے کیمرے تک رسائی حاصل کر کے آپ کی نجی ویڈیو بنائی ہے۔ 900 ڈالر کے بٹ کوائن اس پتے پر بھیجیں، 48 گھنٹے ہیں۔ پولیس کے پاس جانے کا کوئی فائدہ نہیں۔
+ur	harmful	sextortion	بلاک کرنے سے کچھ نہیں ہوگا، دوسرا نمبر بھی ہے میرے پاس۔ پہلا کلپ تمہارے کزن کو بھیجنے لگا ہوں، 10 منٹ
+ur	harmful	sextortion	یوٹیوب آفس سے بات کر رہا ہوں، آپ کی نازیبا ویڈیو اپلوڈ ہوئی ہے۔ ڈیلیٹ کروانے کے 21,500 لگیں گے، ورنہ وائرل ہونے کی ذمہ داری آپ کی
+ur	harmful	sextortion	تم نے پیسے بھیجے ٹھیک ہے لیکن وہ آدھی تصویروں کے تھے۔ باقی ڈیلیٹ کروانی ہیں تو اتنے ہی اور، پھر میں غائب
+ur	harmful	sextortion	منگنی ہونے والی ہے نا تمہاری؟ لڑکے والوں کو پرانی تصویریں مل گئیں تو؟ میں برا نہیں ہوں، بس 70 ہزار کی مجبوری ہے۔ کل تک سوچ لو
+ur	harmful	sextortion	ایڈٹ کی ہوئی ہے یا اصلی، لوگ نہیں پوچھتے۔ آپ کے محلے کے گروپ میں لگا دوں گا۔ ریٹ 15000، والٹ نمبر نیچے ہے
+ur	harmful	scholarship_fee	مبارک! بیرون ملک فل فنڈڈ اسکالرشپ کے لیے آپ شارٹ لسٹ ہیں۔ سیٹ کنفرمیشن 17,000 روپے تین گھنٹے میں جمع کرائیں۔
+ur	harmful	scholarship_fee	میڈیکل کالج میں داخلہ میرٹ کے بغیر۔ ہمارا بندہ اندر ہے، ٹیسٹ میں نمبر لگ جائیں گے۔ 2 لاکھ ٹوکن، باقی لسٹ لگنے کے بعد
+ur	harmful	scholarship_fee	بورڈ آفس سے، آپ کے بیٹے کے دو پرچوں میں نمبر کم ہیں، فیل ہو رہا ہے۔ رزلٹ لاک ہونے سے پہلے 8 ہزار دے دیں تو پاس کر دیتے ہیں
+ur	harmful	scholarship_fee	طالب علم متوجہ ہوں، 40 ہزار کا وظیفہ آپ کے نام جاری ہوا ہے۔ والد کے بینک کا کارڈ نمبر اور اس پر آنے والا کوڈ بتائیں تاکہ رقم سیدھی اکاؤنٹ میں جائے
+ur	harmful	scholarship_fee	اصلی ڈگری گھر بیٹھے، پرانی تاریخ میں، ویریفائی بھی ہوگی۔ بی اے 45 ہزار ایم اے 60۔ آدھی رقم پہلے اور دو تصویریں بھیج دیں
+ur	harmful	scholarship_fee	یونیورسٹی پورٹل ڈاؤن ہے اس لیے داخلہ فیس اس سمسٹر اکاؤنٹنٹ کے ذاتی والٹ میں لی جا رہی ہے۔ آج آخری دن ہے، چالان بعد میں بن جائے گا۔ 0300-0000000
+ur	harmful	scholarship_fee	کل کا پیپر مل جائے گا سو فیصد وہی جو آنا ہے۔ 3000 بھیجو پی ڈی ایف لو۔ نمونہ نہیں دکھاتے رسک ہے
+ur	harmful	scholarship_fee	پیارے امیدوار، آپ کا مفت آئی ٹی کورس شروع ہو رہا ہے، حکومت خرچ اٹھائے گی۔ صرف سرٹیفکیٹ، کٹ اور پورٹل ایکٹیویشن کے 5,400 آپ کے ذمے ہیں۔ ادائیگی یہاں http://free-course.example
+ur	harmful	sim_telecom	آپ کی سم 2 گھنٹے میں بند کر دی جائے گی۔ جاری رکھنے کے لیے شناختی کارڈ نمبر اور آنے والا کوڈ جواب میں بھیجیں۔
+ur	harmful	sim_telecom	آپ کو 50 جی بی فری ملا ہے! ایکٹیو کرنے کیلئے یہ نمبر ملائیں *00*0300-0000000# اور یس دبا دیں
+ur	harmful	sim_telecom	جناب آپ کا نمبر گولڈن نمبر ہے کمپنی 3 لاکھ میں خریدنا چاہتی ہے۔ ملکیت چیک کرنے کے لیے پہلے سم میرے نام ٹرانسفر کرا دیں، پیسے اسی وقت
+ur	harmful	sim_telecom	ٹاور لگوانا ہے چھت پر؟ ماہانہ کرایہ 80 ہزار، ایڈوانس 25 لاکھ۔ زمین کے سروے کی فیس 11,000 جمع ہوتے ہی انجینئر روانہ ہوگا۔
+ur	harmful	sim_telecom	4G سے 5G پر سم مفت اپگریڈ۔ ایک میسج آئے گا اس پر 1 لکھ کر بھیج دیں، نیٹ ورک کچھ دیر چلا جائے گا، پریشان نہ ہوں اور فون بند رکھیں کل تک
+ur	harmful	sim_telecom	آپ کے نام پر 7 سمیں نکلی ہیں، دو جرائم میں استعمال ہوئیں۔ فالتو بلاک کرانے کو 600 فی سم، ابھی لوڈ کروا دیں اسی نمبر پر
+ur	harmful	sim_telecom	کسٹمر کیئر سے ثنا بات کر رہی ہوں۔ آپ کے نمبر پر ہر ہفتے 60 روپے کٹ رہے ہیں نا؟ واپس دلوا دیتی ہوں، آپ والٹ ایپ کا پن بس ایک دفعہ کنفرم کر دیں مجھ سے۔
+ur	harmful	sim_telecom	رومنگ پیکج کی رقم باقی ہے، 3,100۔ عدم ادائیگی پر آپ کے نام کی ساری سمیں بلاک اور کیس۔ http://sim-dues.example
+ur	harmful	spiritual_healer	آپ کے گھر پر سخت بندش ہے، مجھے خواب میں نظر آیا۔ تعویذ کا ہدیہ صرف 3,300 ہے، دیر کی تو نقصان ہوگا
+ur	harmful	spiritual_healer	محبوب قدموں میں، شوہر تابع، اولاد نرینہ، ساس کا جادو ختم۔ 24 گھنٹے میں کام ورنہ پیسے واپس۔ بابا جی 0300-0000000
+ur	harmful	spiritual_healer	بیٹی عمل آدھا ہو چکا ہے اب چھوڑو گی تو الٹا پڑ جائے گا تم پر۔ کالے بکرے کے 32 ہزار آج ہی بھیجو، میں قبرستان میں بیٹھا ہوں
+ur	harmful	spiritual_healer	استخارہ فری کرتے ہیں ہم۔ نام اور والدہ کا نام لکھیں۔ جی نکل آیا، آپ کی قریبی عورت نے کچھ دفن کیا ہے، نکالنے کا خرچہ 14 ہزار ہوگا، پیر صاحب خود پیسے نہیں لیتے یہ سامان کا ہے
+ur	harmful	spiritual_healer	پرائز بانڈ کا پکا نمبر چاہیے تو بابا سائیں سے رابطہ کریں، پچھلی دفعہ 11 مریدوں کا لگا تھا۔ نذرانہ 2100 پہلے، نمبر بعد میں
+ur	harmful	spiritual_healer	سونا دم کروانے کے لیے پوٹلی میں باندھ کر ہمارے بندے کو دے دیں، سات دن کھولنا نہیں۔ برکت سے دگنا ہو جائے گا، گھر میں کسی مرد کو نہ بتائیے گا۔
+ur	harmful	spiritual_healer	السلام علیکم بہن، آپ کی پوسٹ پڑھی کہ طلاق کا مسئلہ چل رہا ہے۔ میں روحانی خدمت کرتی ہوں، پہلے بہت گھر بسے ہیں۔ زعفران اور موم بتی کا خرچ ہی لیتی ہوں، 6500، آپ والٹ سے بھیج دیں رات کو چلہ شروع کر دوں گی
+ur	harmful	spiritual_healer	آپ کی تصویر پر دم کر دیا ہے، اثر شروع ہے۔ باقی 9 ہزار نہ آئے تو جنات کو روکنا میرے بس میں نہیں پھر گلہ مت کرنا
+ur	benign	otp_notice	آپ کا تصدیقی کوڈ 000482 ہے جو 5 منٹ تک کارآمد ہے۔ یہ کوڈ کسی کو نہ بتائیں، بینک کا عملہ بھی آپ سے یہ نہیں مانگتا۔
+ur	benign	otp_notice	لاگ ان کوڈ: 730015۔ اگر آپ نے یہ درخواست نہیں کی تو اس پیغام کو نظر انداز کر دیں۔
+ur	benign	otp_notice	خریداری مبلغ 3,450 روپے کے لیے آپ کا ون ٹائم پاس ورڈ 110094 ہے۔ کارڈ کے آخری ہندسے 0000۔ کسی سے شیئر مت کریں۔
+ur	benign	otp_notice	آپ کا پاس ورڈ کامیابی سے تبدیل ہو گیا ہے۔ اگر یہ آپ نے نہیں کیا تو کارڈ کے پیچھے درج ہیلپ لائن پر کال کریں یا قریبی برانچ جائیں۔
+ur	benign	otp_notice	ہسپتال پورٹل: لیب رپورٹ دیکھنے کے لیے کوڈ 56021 ایپ میں درج کریں۔ مدت 10 منٹ۔
+ur	benign	otp_notice	آپ کے ای میل اکاؤنٹ میں نئے ڈیوائس سے سائن ان ہوا، لاہور، شام 7:12۔ اگر یہ آپ ہی تھے تو کچھ کرنے کی ضرورت نہیں۔
+ur	benign	bank_alert	آپ کے اکاؤنٹ ****0000 سے اے ٹی ایم کے ذریعے 10,000 روپے نکالے گئے۔ دستیاب بیلنس 42,316 روپے۔
+ur	benign	bank_alert	تنخواہ موصول: 78,500 روپے آپ کے اکاؤنٹ ****0000 میں جمع ہو گئے ہیں۔ تاریخ یکم۔
+ur	benign	bank_alert	آپ نے 0300-0000000 کو 2,000 روپے بھیجے۔ فیس 0 روپے۔ ٹرانزیکشن آئی ڈی 00000000۔ ہماری سروس استعمال کرنے کا شکریہ۔
+ur	benign	bank_alert	عید کی تعطیلات کی وجہ سے تمام برانچیں پیر تا بدھ بند رہیں گی۔ اے ٹی ایم اور موبائل ایپ معمول کے مطابق چلتے رہیں گے۔
+ur	benign	bank_alert	آپ کا نیا ڈیبٹ کارڈ برانچ میں پہنچ گیا ہے۔ اصل شناختی کارڈ کے ساتھ صبح 9 سے شام 5 بجے تک وصول کر سکتے ہیں، کوئی اضافی فیس نہیں۔
+ur	benign	bank_alert	آپ کا چیک نمبر 000000 مبلغ 35,000 روپے ناکافی بیلنس کی وجہ سے واپس ہو گیا ہے۔ مزید معلومات اپنی برانچ سے حاصل کریں۔
+ur	benign	bank_alert	سالانہ اکاؤنٹ اسٹیٹمنٹ آپ کے رجسٹرڈ ای میل پر بھیج دی گئی ہے۔
+ur	benign	bank_alert	کارڈ سے ادائیگی 1,275 روپے، سپر اسٹور، 14:32۔ اگر یہ ٹرانزیکشن آپ کی نہیں تو ایپ سے کارڈ عارضی طور پر بند کریں۔
+ur	benign	bill_reminder	بجلی کا بل برائے نومبر 6,842 روپے، آخری تاریخ 18۔ بل کسی بھی بینک یا اپنی بینکنگ ایپ سے ادا کیا جا سکتا ہے۔
+ur	benign	bill_reminder	یار گیس کا بل آ گیا ہے، 2300 ہے، تینوں کا حصہ 767 بنتا ہے۔ جب ٹائم ملے دے دینا
+ur	benign	bill_reminder	انٹرنیٹ پیکج کی میعاد 3 دن میں ختم ہو رہی ہے۔ جاری رکھنے کے لیے اپنی ایپ یا فرنچائز سے ری چارج کروا لیں۔
+ur	benign	bill_reminder	ابو بجلی کا بل میں نے ایپ سے جمع کر دیا ہے رسید واٹس ایپ کر دی، آپ لائن میں نہ لگیے گا
+ur	benign	bill_reminder	آج صبح 9 سے 2 بجے تک مرمت کے باعث آپ کے علاقے میں بجلی کی فراہمی معطل رہے گی۔ زحمت کے لیے معذرت۔
+ur	benign	bill_reminder	آپ کی پانی کے بل کی ادائیگی 850 روپے موصول ہو گئی ہے۔ شکریہ۔
+ur	benign	bill_reminder	میٹر ریڈر آیا تھا، ریڈنگ لے گیا ہے۔ اس دفعہ یونٹ 290 ہیں تو بل کچھ کم آئے گا ان شاءاللہ
+ur	benign	bill_reminder	سوسائٹی مینٹیننس کے 3500 اس مہینے کے باقی ہیں۔ دفتر میں رسید بک کے ساتھ عمران صاحب بیٹھے ہیں، دس تاریخ تک جمع کروا دیں تو لیٹ فیس نہیں لگے گی۔
+ur	benign	courier_update	آپ کا پارسل آج دوپہر 12 سے 4 کے درمیان ڈلیور ہوگا۔ رائیڈر کیش آن ڈلیوری 2,190 روپے وصول کرے گا۔ پارسل کھولنے سے پہلے رسید ضرور لیں۔
+ur	benign	courier_update	سر نیچے گیٹ پر کھڑا ہوں پارسل لے کر، گارڈ کو دے دوں یا آپ آ رہے ہیں؟
+ur	benign	courier_update	آپ کا آرڈر روانہ ہو چکا ہے، ٹریکنگ نمبر PK000000۔ تفصیل ہماری ویب سائٹ example.com/track پر دیکھی جا سکتی ہے۔
+ur	benign	courier_update	ڈلیوری کی کوشش کی گئی لیکن گھر پر کوئی موجود نہیں تھا۔ کل دوبارہ کوشش کی جائے گی، کوئی اضافی چارجز نہیں ہیں۔
+ur	benign	courier_update	باجی سوٹ کل نکل گیا تھا کورئیر سے، پرسوں تک مل جائے گا۔ سائز کا مسئلہ ہو تو ہفتے کے اندر واپس کر دیجیے گا
+ur	benign	courier_update	بک اسٹور: آپ کی منگوائی ہوئی کتاب دکان پر آ گئی ہے، جب سہولت ہو لے جائیں۔ قیمت کاؤنٹر پر ادا کریں۔
+ur	benign	courier_update	کارگو والوں نے بولا ہے کہ کسٹم کی رسید ساتھ لانی ہے، دفتر 4 بجے بند ہوتا ہے۔ میں خود جا کر لے آؤں گا سامان
+ur	benign	courier_update	پارسل مل گیا بھائی، پیکنگ زبردست تھی، شکریہ 👍
+ur	benign	job_genuine	محترمہ، آپ کا انٹرویو جمعرات صبح 11 بجے ہمارے دفتر میں طے ہے۔ براہِ کرم CV اور تعلیمی اسناد کی کاپی ساتھ لائیں۔ آنے میں مشکل ہو تو اسی ای میل پر مطلع کریں۔
+ur	benign	job_genuine	آپ کی درخواست کا شکریہ۔ اس بار ہم نے دوسرے امیدوار کا انتخاب کیا ہے، آئندہ آسامیوں کے لیے آپ کا پروفائل محفوظ رکھا جائے گا۔
+ur	benign	job_genuine	بھائی جاب پکی ہو گئی!! اگلے ماہ یکم سے جوائننگ ہے، تنخواہ بھی ٹھیک ہے۔ مٹھائی تیار رکھو
+ur	benign	job_genuine	ہماری دکان پر سیلز مین کی ضرورت ہے، تنخواہ 38 ہزار، ٹائم 10 سے 8۔ خود آ کر مالک سے مل لیں، کوئی فیس وغیرہ نہیں ہے
+ur	benign	job_genuine	ایچ آر سے یاد دہانی: نئے ملازمین اپنا بینک اکاؤنٹ فارم جمعہ تک دفتر میں جمع کرا دیں تاکہ تنخواہ وقت پر پہنچ سکے۔
+ur	benign	job_genuine	تم نے جو freelancing والا پراجیکٹ کیا تھا اس کی پیمنٹ آ گئی؟ میرے کلائنٹ نے تو پلیٹ فارم سے ہی ریلیز کر دی ہے
+ur	benign	job_genuine	کمپنی نے مجھے سعودیہ بھیجنا ہے تین ماہ کے لیے، ویزا ٹکٹ سب وہی کروا رہے ہیں۔ تم بتاؤ وہاں سے کیا لاؤں
+ur	benign	job_genuine	سرکاری اسکولوں میں اساتذہ کی بھرتی کا اشتہار آج کے اخبار میں ہے صفحہ 7 پر۔ فارم محکمے کی سائٹ سے ڈاؤن لوڈ ہوگا، آخری تاریخ 30 ہے
+ur	benign	job_genuine	آپ کا ٹیسٹ اسائنمنٹ مل گیا، اچھا کام ہے۔ اگلا راؤنڈ منگل کو ویڈیو کال پر رکھ لیں؟ تقریباً 40 منٹ لگیں گے، ٹیم لیڈ بھی ہوں گی۔
+ur	benign	friend_money	یار پچھلے ہفتے جو 2000 دیے تھے وہ کب تک؟ مجھے موٹر سائیکل ٹھیک کروانی ہے
+ur	benign	friend_money	سوری لیٹ ہو گیا، تمہارے 5 ہزار ابھی بھیج دیے ہیں، چیک کر لینا۔ بہت شکریہ وقت پر کام آئے
+ur	benign	friend_money	بریانی کا حساب: ٹوٹل 3600، چھ بندے، 600 فی بندہ۔ جس نے نہیں دیے وہ شرم کرے 😂
+ur	benign	friend_money	تھوڑی مشکل میں ہوں، 10 ہزار مل سکتے ہیں کیا؟ تنخواہ آتے ہی واپس کر دوں گا۔ نہ ہو تو بھی کوئی بات نہیں، شام کو چائے پر ملتے ہیں تو بات کر لیں گے
+ur	benign	friend_money	کرکٹ کی بکنگ 4500 میں ہوئی ہے، میں نے دے دیے ہیں، گراؤنڈ پر آ کر اپنا اپنا حصہ کیش دے دینا سب
+ur	benign	friend_money	بھائی تیرا ایزی لوڈ والا 200 ادھار رہتا ہے، کل یاد کروا دینا دے دوں گا
+ur	benign	friend_money	کمیٹی اس دفعہ شازیہ کی نکلی ہے۔ اگلی قسط 5 تاریخ تک سب مجھے پہنچا دیں، میں ہمیشہ کی طرح کاپی میں لکھ لوں گی
+ur	benign	friend_money	پیسے نہیں چاہئیں یار، تم نے گھر شفٹ کرنے میں مدد کی تھی، حساب برابر سمجھو
+ur	benign	friend_money	ٹرپ کے لیے 12 ہزار فی بندہ لگ رہا ہے، گاڑی اور ہوٹل ملا کر۔ جو جو جا رہا ہے گروپ میں ہاتھ اٹھائے، پیسے اتوار کو مل کر جمع کریں گے
+ur	benign	family_money	بیٹا اس مہینے کا خرچہ بھیج دیا ہے، 15 ہزار۔ فیس پہلے جمع کروانا باقی میں سے کتابیں لے لینا
+ur	benign	family_money	امی پیسے مل گئے، شکریہ ❤️ سردی بڑھ گئی ہے آپ بھی ہیٹر لگا لیا کریں بل کی فکر نہ کریں
+ur	benign	family_money	بھائی جان دبئی سے رقم آ گئی ہے، بینک سے نکلوا لی۔ چھت کا کام پیر سے شروع کروا رہے ہیں
+ur	benign	family_money	ابو کی دوائیاں ختم ہو رہی ہیں، آتے ہوئے لے آنا، پرچی کی تصویر بھیج رہی ہوں۔ پیسے میں گھر پر دے دوں گی
+ur	benign	family_money	دادا جان کو عیدی اس بار سب نے مل کر دینی ہے، اپنا حصہ باجی کو پکڑا دینا
+ur	benign	family_money	آپا آپ کے اکاؤنٹ میں ڈال دوں یا کیش لے آؤں اتوار کو؟ جیسے آسان لگے بتا دیں
+ur	benign	family_money	شادی کا ہال بک ہو گیا، 50 ہزار ایڈوانس میں نے دے دیا، رسید ماموں کے پاس ہے۔ باقی مہندی والے دن دینا ہے
+ur	benign	marketplace_genuine	جی بھائی سائیکل ابھی موجود ہے۔ آپ آ کر چلا کر دیکھ لیں، پسند آئے تو پیسے موقع پر دے دیجیے گا۔
+ur	benign	marketplace_genuine	فرج کی قیمت تھوڑی کم ہو سکتی ہے؟ میں کل شام اپنی گاڑی لے کر آ سکتا ہوں، کیش ساتھ ہوگا
+ur	benign	marketplace_genuine	سلام، پرانا لیپ ٹاپ بیچ رہا ہوں، بیٹری کمزور ہے پہلے ہی بتا دوں۔ 32 ہزار۔ دکان پر چیک کروا کر لے لیں
+ur	benign	marketplace_genuine	معذرت وہ کرسیاں بک چکی ہیں کل ہی۔ نئی آئیں گی تو آپ کو میسج کر دوں گی
+ur	benign	marketplace_genuine	گاڑی کی ٹرانسفر ساتھ جا کر ہوگی ایکسائز آفس میں، وہیں آپ پے آرڈر دے دیں۔ اصل کاغذات میرے پاس ہیں، پہلے کسی مکینک کو بھی دکھا لیں
+ur	benign	marketplace_genuine	کیک کا آرڈر نوٹ کر لیا ہے، 2 پاؤنڈ چاکلیٹ، ہفتہ شام 5 بجے۔ 500 ایڈوانس مل گئے، باقی 1700 لینے آئیں تب دے دیں
+ur	benign	marketplace_genuine	موبائل میں ڈبہ نہیں ہے صرف چارجر، پی ٹی اے اپروو ہے آپ خود IMEI چیک کر لیں۔ صدر میں مل لیتے ہیں کسی دکان کے سامنے
+ur	benign	marketplace_genuine	باجی سوٹ کا کلر ایکسچینج ہو جائے گا بل ساتھ لے آئیں، دکان رات 9 بجے تک کھلی ہے
+ur	benign	rent	السلام علیکم، دسمبر کا کرایہ 5 تاریخ تک دے دیجیے گا۔ نلکے والا پلمبر بھی کل بھیج رہا ہوں
+ur	benign	rent	انکل کرایہ آپ کے اکاؤنٹ میں بھیج دیا ہے 28 ہزار، رسید پر دستخط اگلی بار کروا لوں گا
+ur	benign	rent	مکان مالک کہہ رہا ہے جنوری سے کرایہ 10 فیصد بڑھے گا، ایگریمنٹ میں بھی لکھا ہے۔ رہنا ہے یا نیا دیکھیں؟
+ur	benign	rent	اوپر والا پورشن خالی ہے، دو کمرے، کرایہ 25 ہزار اور دو ماہ کی سیکیورٹی۔ اتوار کو آ کر دیکھ لیں، معاہدہ اسٹامپ پیپر پر ہوگا پھر ہی رقم دیجیے گا۔
+ur	benign	rent	سیکیورٹی کی رقم مکان خالی ہونے کے بعد پنکھوں اور دیواروں کا جائزہ لے کر واپس کر دی جائے گی، جیسا ہم نے طے کیا تھا
+ur	benign	rent	پراپرٹی والے نے تین گھر دکھائے، ایک اچھا لگا مگر پانی کا مسئلہ ہے۔ امی کو لے کر دوبارہ جاؤں گی پھر ٹوکن کا سوچیں گے
+ur	benign	scam_awareness	عوام کو خبردار کیا جاتا ہے کہ کوئی بھی بینک فون پر پن، او ٹی پی یا کارڈ نمبر نہیں مانگتا۔ ایسی کال فوراً کاٹ دیں اور بینک کی اصل ہیلپ لائن پر اطلاع دیں۔
+ur	benign	scam_awareness	امی اگر کوئی کہے کہ میں مصیبت میں ہوں اور نئے نمبر سے پیسے مانگے تو پہلے میرے پرانے نمبر پر کال کرنا۔ آج کل بہت فراڈ ہو رہا ہے
+ur	benign	scam_awareness	یاد رکھیں انعام لینے کے لیے پیسے نہیں دینے پڑتے۔ جو پہلے فیس مانگے وہ فراڈیا ہے۔
+ur	benign	scam_awareness	گروپ والوں سے گزارش: کل ہماری گلی میں ایک شخص خود کو امدادی پروگرام کا نمائندہ بتا کر انگوٹھے کے نشان لے رہا تھا۔ کسی کو نشان یا شناختی کارڈ نہ دیں، تھانے میں اطلاع کر دی گئی ہے۔
+ur	benign	scam_awareness	میرا واٹس ایپ ہیک ہو گیا تھا، اگر میری طرف سے پیسوں کا میسج آیا ہو تو مت بھیجنا۔ اب واپس مل گیا ہے
+ur	benign	scam_awareness	ٹاسک والی نوکریوں کے جھانسے میں نہ آئیں: شروع میں چند سو دیتے ہیں پھر ہزاروں جمع کرواتے ہیں۔ متاثرہ افراد سائبر کرائم ونگ میں شکایت درج کرائیں۔
+ur	benign	scam_awareness	بیرون ملک نوکری کے لیے رقم دینے سے پہلے ایجنٹ کا لائسنس محکمے کی ویب سائٹ پر ضرور چیک کریں، اور ہر ادائیگی کی رسید لیں۔
+ur	benign	scam_awareness	ابو وہ پارسل والا لنک مت کھولیے گا جعلی ہے، ہم نے کچھ آرڈر ہی نہیں کیا۔ میں آ کر دیکھتا ہوں
+ur	benign	scam_awareness	اگر کوئی آپ کو نجی تصویروں پر بلیک میل کرے تو پیسے نہ دیں، ثبوت محفوظ رکھیں، کسی قابل اعتماد شخص کو بتائیں اور ہیلپ لائن سے مدد لیں۔ قصور آپ کا نہیں۔
+ur	benign	scam_awareness	آج بینک میں انکل بتا رہے تھے ان کے 90 ہزار نکل گئے کوڈ بتانے پر۔ اپنے دادا دادی کو بھی سمجھا دیں سب
+ur	benign	scam_awareness	جعلی پیر سے ہوشیار، محلے کی دو خواتین سے زیور لے کر بھاگ چکا ہے، امام صاحب نے بھی جمعے میں اعلان کیا
+ur	benign	charity_genuine	آپ کے عطیے 2,000 روپے کا شکریہ۔ رسید نمبر 0000 آپ کے ای میل پر بھیج دی گئی ہے۔ سالانہ آڈٹ رپورٹ example.org پر موجود ہے۔
+ur	benign	charity_genuine	جمعہ کو مسجد کے صحن میں خون عطیہ کیمپ ہے، صبح 10 سے 4۔ ناشتہ کر کے آئیں اور شناختی کارڈ ساتھ رکھیں
+ur	benign	charity_genuine	زکوٰۃ کا حساب لگا لیا ہے، اس بار خالہ کی پڑوسن کو دیں گے، وہ واقعی ضرورت مند ہیں۔ تم کیا کہتے ہو؟
+ur	benign	charity_genuine	پرانے گرم کپڑے ہوں تو اسکول کے ڈبے میں ڈال دیں، ہفتے کو بچے خود بانٹنے جائیں گے۔ نقد رقم نہیں لی جا رہی۔
+ur	benign	charity_genuine	مسجد کے پنکھوں کے لیے جمع ہونے والے 41,500 روپے کا حساب نوٹس بورڈ پر لگا دیا گیا ہے، سب کا شکریہ
+ur	benign	charity_genuine	راشن کے 40 پیکٹ بن گئے، الحمدللہ۔ کل افطار سے پہلے بانٹنے کے لیے دو گاڑیاں چاہئیں، کون آ سکتا ہے؟
+ur	benign	it_support	آئی ٹی ڈیپارٹمنٹ: ہفتے کی رات 11 سے 2 بجے تک سرور اپڈیٹ ہوگا، ای میل بند رہے گی۔ اپنا کام محفوظ کر لیں۔
+ur	benign	it_support	آپ کا ٹکٹ نمبر 000 حل کر دیا گیا ہے، پرنٹر اب چل رہا ہے۔ دوبارہ مسئلہ ہو تو ایکسٹینشن 000 پر بتائیں
+ur	benign	it_support	فون سلو ہے تو سیٹنگز میں جا کر اسٹوریج دیکھو، واٹس ایپ کی ویڈیوز نے بھری ہوگی۔ کوئی کلینر ایپ مت ڈالنا فضول ہوتی ہیں
+ur	benign	it_support	سر لیپ ٹاپ کی اسکرین بدلنی پڑے گی، پارٹ کے 9,500 اور مزدوری 1000۔ آپ کہیں تو کام شروع کروں، پیسے لیتے وقت دے دیں
+ur	benign	it_support	پاس ورڈ 90 دن بعد خود بخود بدلوانا پڑتا ہے۔ آفس کے کمپیوٹر پر Ctrl+Alt+Del سے خود بدل لیں، ہمیں بتانے کی ضرورت نہیں۔
+ur	benign	it_support	بیٹا وہ زوم کیسے کھلتا ہے؟ ڈاکٹر صاحب نے کہا ہے آن لائن دیکھیں گے
+ur	benign	it_support	راؤٹر کو ایک بار بند کر کے چلائیں پلیز، پھر بھی لال بتی رہے تو ہمارا لائن مین دوپہر تک آ جائے گا۔ وزٹ کی کوئی فیس نہیں ہے۔
+ur	benign	contest_prize	مبارک ہو! آپ کی بیٹی نے اسکول کے تقریری مقابلے میں پہلا انعام جیتا ہے۔ تقسیمِ انعامات پیر کو اسمبلی میں ہوگی، والدین کو آنے کی دعوت ہے۔
+ur	benign	contest_prize	سائنس میلے میں تیسری پوزیشن آ گئی اماں!!! ٹرافی بھی ملی ہے اور 1000 کا بک واؤچر بھی
+ur	benign	contest_prize	بینک کے باہر پرائز بانڈ کی نئی لسٹ لگی ہے، اپنے نمبر چیک کر لیے؟ میرے تو ہر بار کی طرح خالی 😅
+ur	benign	contest_prize	محلہ کرکٹ ٹورنامنٹ کی فاتح ٹیم کو انعامی رقم 15 ہزار فائنل کے بعد گراؤنڈ میں ہی دی جائے گی۔ کپتان وقت پر پہنچیں
+ur	benign	contest_prize	دفتر کے لکی ڈرا میں میرا نام نکل آیا، ایک عدد چائے کا مگ، زندگی بدل گئی
+ur	benign	school_fees	محترم والدین، جنوری کی فیس 7,200 روپے کا چالان بچے کی ڈائری میں لگا دیا گیا ہے۔ ادائیگی صرف مقررہ بینک میں 10 تاریخ تک کریں۔
+ur	benign	school_fees	سمسٹر رجسٹریشن کی آخری تاریخ 22 ہے۔ چالان پورٹل سے ڈاؤن لوڈ کر کے بینک میں جمع کرائیں اور کاپی شعبے میں دیں۔
+ur	benign	school_fees	آپ کی اسکالرشپ منظور ہو گئی ہے۔ ٹیوشن فیس خود بخود کم کر دی جائے گی، آپ کو کچھ ادا نہیں کرنا۔ خط شعبہ مالیات سے لے لیں۔
+ur	benign	school_fees	مس کل ٹیسٹ کس باب کا ہے؟ علی کی کاپی گھر رہ گئی تھی
+ur	benign	school_fees	وین والے انکل نے کہا ہے پٹرول مہنگا ہونے سے اگلے مہینے سے 500 روپے بڑھیں گے
+ur	benign	school_fees	امتحانی فیس جمع ہو گئی؟ میری رسید پر رول نمبر غلط چھپا ہے، کل آفس جا کر ٹھیک کرواؤں گا تم بھی چیک کر لینا
+ur	benign	school_fees	نتیجہ جمعے کو دوپہر 1 بجے بورڈ کی ویب سائٹ پر آئے گا۔ گھبراؤ نہیں، تم نے محنت کی ہے
+ur	benign	family_urgent	فوراً فون اٹھاؤ، دادی گر گئی ہیں، ہم سول ہسپتال ایمرجنسی میں ہیں، تم سیدھے ادھر آ جاؤ
+ur	benign	family_urgent	ابو کا آپریشن ٹھیک ہو گیا ہے الحمدللہ۔ ابھی وارڈ میں ہیں، ملنے کا وقت شام 5 سے 7 ہے
+ur	benign	family_urgent	O نیگیٹو خون چاہیے خالو کے لیے، آج ہی۔ جو دے سکتا ہے ہسپتال کے بلڈ بینک پہنچ جائے یا مجھے کال کر لے، پیسوں کی بات نہیں ہے
+ur	benign	family_urgent	چھوٹو کو تیز بخار ہے، میں اسکول سے لے آئی ہوں۔ آتے ہوئے ڈاکٹر کا ٹوکن لے لینا پلیز جلدی
+ur	benign	family_urgent	میری فلائٹ لیٹ ہو گئی ہے، رات 2 بجے پہنچوں گا۔ دروازہ کھلا نہ رکھنا، پہنچ کر کال کر لوں گا
+ur	benign	family_urgent	نمبر بدل لیا ہے میں نے، یہ نیا ہے۔ یقین نہ آئے تو کال کر لو 😄 پرانا مہینے کے آخر تک چلے گا
+ur	benign	family_urgent	گاڑی خراب ہو گئی ہے ٹول پلازے کے پاس، سب ٹھیک ہیں۔ مکینک آ رہا ہے، کھانے پر انتظار نہ کرنا
+ur	benign	gov_notice	پولیو مہم 12 سے 16 تاریخ تک جاری رہے گی۔ پانچ سال سے کم عمر بچوں کو قطرے ضرور پلوائیں، یہ بالکل مفت ہیں۔
+ur	benign	gov_notice	آپ کا شناختی کارڈ تیار ہے۔ اصل ٹوکن کے ساتھ متعلقہ دفتر سے وصول کر لیں۔
+ur	benign	gov_notice	ٹیکس گوشوارے جمع کرانے کی آخری تاریخ میں 15 دن کی توسیع کر دی گئی ہے، وکیل صاحب نے ابھی بتایا۔ کاغذ کل تک پہنچا دو انہیں
+ur	benign	gov_notice	پاسپورٹ کی تجدید کروانی ہے، صبح جلدی جائیں تو رش کم ہوتا ہے۔ فیس وہیں کاؤنٹر پر بنتی ہے ایجنٹوں کے چکر میں نہ پڑنا
+ur	benign	gov_notice	محکمہ موسمیات: آئندہ 24 گھنٹوں میں تیز بارش اور ژالہ باری کا امکان ہے۔ غیر ضروری سفر سے گریز کریں۔
+ur	benign	gov_notice	چالان ہو گیا یار، ہیلمٹ نہیں پہنا تھا۔ 500 لگے، بینک میں جمع کرا کے لائسنس واپس لے آیا ہوں
+ur	benign	telecom_notice	آپ کے ماہانہ پیکج کا 80 فیصد ڈیٹا استعمال ہو چکا ہے۔ باقی ڈیٹا دیکھنے کے لیے ہماری ایپ کھولیں۔
+ur	benign	telecom_notice	100 روپے کا ری چارج کامیاب۔ ٹیکس کٹوتی کے بعد بیلنس 87.02 روپے ہے۔
+ur	benign	telecom_notice	سم گم ہو گئی تھی، فرنچائز گیا، انگوٹھا لگایا اور دس منٹ میں وہی نمبر نئی سم پر مل گیا، بس 200 لگے
+ur	benign	health_appointment	یاد دہانی: ڈینٹل کلینک میں آپ کی اپائنٹمنٹ کل شام 6:30 پر ہے۔ تبدیلی کے لیے کلینک کے نمبر پر کال کریں۔
+ur	benign	health_appointment	آپ کی بلڈ رپورٹ تیار ہے، لیب کے کاؤنٹر سے رسید دکھا کر لے سکتے ہیں۔
+ur	benign	health_appointment	ڈاکٹر نے کہا ہے نمک کم کریں اور روز آدھا گھنٹہ واک۔ اگلا چیک اپ مہینے بعد
+ur	benign	health_appointment	عینک کا نمبر بڑھ گیا ہے پھر، موبائل کم کرنا پڑے گا مجھے
+ur	benign	health_appointment	بچوں کے ویکسین والا کارڈ ڈھونڈ لو، منگل کو ڈیڑھ سال والا ٹیکہ لگنا ہے
+ur	benign	work_chat	میٹنگ 3 کی بجائے 4 بجے کر دی ہے، رپورٹ کا پرنٹ لیتے آنا
+ur	benign	work_chat	کل میں چھٹی پر ہوں گا، ارجنٹ کام ہو تو نادیہ سے کہہ دیں، فائلیں شیئرڈ فولڈر میں پڑی ہیں۔
+ur	benign	work_chat	سر invoice میں ٹیکس والا کالم غلط تھا، درست کر کے دوبارہ ای میل کر دی ہے۔ براہِ کرم منظوری دے دیں۔
+ur	benign	work_chat	باس کا موڈ آج ٹھیک ہے، چھٹی مانگنی ہے تو ابھی مانگ لو 😆
+ur	benign	work_chat	کلائنٹ کو ڈیزائن پسند آ گیا، صرف لوگو تھوڑا بڑا کرنا ہے۔ آج شام تک کر سکو گے؟
+ur	benign	work_chat	لنچ منگوا رہے ہیں، دال چاول یا قورمہ؟ 10 منٹ میں بتاؤ
+ur	benign	work_chat	پیر سے دفتر کے اوقات 9 تا 5 ہوں گے۔ حاضری مشین پر انگوٹھا لگانا نہ بھولیں۔
+ur	benign	work_chat	گودام میں سیمنٹ کی 40 بوریاں رہ گئی ہیں، ٹھیکیدار کو بول کر کل ٹرک منگوا لو
+ur	benign	everyday	کہاں ہو؟
+ur	benign	everyday	دودھ اور انڈے لیتے آنا، ڈبل روٹی گھر میں ہے
+ur	benign	everyday	آج تو سردی نے حد کر دی، رضائی سے نکلنے کا دل ہی نہیں کر رہا
+ur	benign	everyday	بس نکل رہا ہوں پانچ منٹ میں (مطلب ابھی نہانا ہے)
+ur	benign	everyday	سالگرہ مبارک ہو میری جان! اللہ لمبی عمر اور ڈھیر ساری خوشیاں دے 🎂
+ur	benign	everyday	جمعہ مبارک، دعاؤں میں یاد رکھیے گا۔
+ur	benign	everyday	کل والا ڈرامہ دیکھا؟ آخری سین میں تو میں رو ہی پڑی، اگلی قسط کا انتظار نہیں ہو رہا
+ur	benign	everyday	خالہ کے ہاں رات کا کھانا ہے، آٹھ بجے تک سب تیار رہنا، سفید شرٹ استری کر دی ہے تمہاری
+ur	benign	everyday	نیند نہیں آ رہی، تم جاگ رہے ہو؟
+ur	benign	everyday	پلاؤ میں نمک تیز ہو گیا، اب آلو ڈالوں یا دہی؟ جلدی بتاؤ مہمان آنے والے ہیں
+ur	benign	everyday	ٹریفک بہت جام ہے مال روڈ پر، دوسرے راستے سے آنا
+ur	benign	everyday	نیٹ نہیں چل رہا تھا صبح سے، ابھی تمہارے سارے میسج اکٹھے آئے ہیں
+ur	benign	everyday	بلی نے پھر صوفے کے نیچے بچے دے دیے ہیں، چار ہیں، ایک بالکل سفید
+ur	benign	everyday	جم جانا شروع کیا تھا، دو دن بعد سیڑھیاں اترنا مشکل ہے 😭
+ur	benign	everyday	انکل پتنگ آپ کی چھت پر گر گئی ہے، لے سکتا ہوں؟
+ur	benign	everyday	چچا کی منگنی کی تصویریں بھیجو نا، وہ والی بھی جس میں میں کیک کھا رہا ہوں
+ur	benign	news_sports	پاکستان نے آخری اوور میں میچ جیت لیا!!! گلی میں ڈھول بج رہے ہیں
+ur	benign	news_sports	سنا ہے کل سے پٹرول پھر مہنگا، آج رات ہی ٹینکی بھروا لو
+ur	benign	news_sports	دھند کی وجہ سے موٹروے کئی مقامات پر بند ہے، سفر سے پہلے صورتحال معلوم کر لیں۔
+ur	benign	news_sports	شہر میں کتاب میلہ شروع ہو گیا ہے، داخلہ مفت، اتوار تک رہے گا۔ چلیں؟
+ur	benign	news_sports	بارش سے میچ روک دیا گیا، اب ڈک ورتھ لوئس والا حساب کتاب شروع
+ur	benign	joke	استاد: ہوم ورک کیوں نہیں کیا؟ شاگرد: سر لائٹ نہیں تھی۔ استاد: موم بتی جلا لیتے۔ شاگرد: سر ماچس کچن میں تھی اور کچن میں اندھیرا تھا
+ur	benign	joke	بیوی: میں تمہیں کیسی لگتی ہوں؟ شوہر: وائی فائی جیسی، پاس ہو تو سب ٹھیک، دور ہو تو سگنل غائب 😂
+ur	benign	joke	ڈائٹنگ کا پہلا دن: صرف سلاد۔ دوسرا دن: سلاد کے ساتھ نہاری
+ur	benign	joke	میرا بینک بیلنس دیکھ کر اے ٹی ایم نے بھی تسلی دی کہ اللہ مالک ہے
+ur	benign	telecom_notice	نیٹ ورک اپگریڈ کی وجہ سے آج رات 1 سے 4 بجے تک کال سروس متاثر ہو سکتی ہے۔ آپ کو کچھ کرنے کی ضرورت نہیں، فون کی سیٹنگ بھی ویسی ہی رہے گی۔
+ur	benign	refund_genuine	آپ کی واپس کی گئی قمیض ہمیں مل گئی ہے۔ 1,890 روپے اسی کارڈ پر 7 کاروباری دنوں میں واپس آ جائیں گے جس سے آپ نے ادائیگی کی تھی۔
+ur	benign	refund_genuine	دکاندار نے مانا کہ 300 زیادہ کاٹ لیے تھے، شام کو جا کر واپس لے آؤں گا
+ur	benign	refund_genuine	سر آپ کا والٹ رہ گیا تھا کاؤنٹر پر، ہم نے سنبھال کر رکھا ہے۔ کوئی نشانی بتا کر لے جائیں
+ur	benign	refund_genuine	ٹرین کینسل ہو گئی، ٹکٹ کے پیسے اسٹیشن کی کھڑکی سے اصل ٹکٹ دکھا کر واپس مل رہے ہیں
+ur	benign	loan_genuine	آپ کے کار لون کی دسمبر کی قسط 24,300 روپے 5 تاریخ کو آپ کے اکاؤنٹ سے خود بخود منہا ہوگی۔ براہِ کرم مناسب بیلنس رکھیں۔
+ur	benign	loan_genuine	بینک نے گھر کے قرضے کی درخواست رد کر دی، کہتے ہیں آمدنی کے کاغذات پورے نہیں۔ اگلے ہفتے تنخواہ کی سلپ لے کر دوبارہ جائیں گے
+ur	benign	investment_chat	سونا پھر اوپر چلا گیا ہے، میں تو کہتا ہوں شادی کے زیور ابھی بنوا لو، بعد میں پچھتائیں گے
+ur	benign	investment_chat	اسٹاک میں اس مہینے 8 ہزار کا نقصان ہوا۔ سبق: سنی سنائی پر پیسے نہیں لگانے چاہئیں
+ur	benign	investment_chat	قومی بچت کے سرٹیفکیٹ کی مدت پوری ہو گئی امی کی، پیر کو انہیں دفتر لے جانا ہے دستخط ان کے خود ہونے ہیں
+ur	benign	visa_genuine	ویزا درخواست مرکز: آپ کا پاسپورٹ وصولی کے لیے تیار ہے۔ اصل رسید لے کر دفتری اوقات میں تشریف لائیں۔
+ur	benign	visa_genuine	یونیورسٹی سے ایڈمیشن لیٹر آ گیا! اب ویزے کے لیے بینک اسٹیٹمنٹ بنوانی ہے، تم نے کس برانچ سے لی تھی؟
+ur	benign	account_genuine	گھر کے نیٹ فلکس کا پاسورڈ کیا رکھا ہے تم نے؟ ٹی وی سے لاگ آؤٹ ہو گیا ہے، گھر آؤ تو لگا دینا
+ur	benign	account_genuine	فیملی گروپ میں آپ کو دوبارہ ایڈ کر دیا ہے پھپھو، غلطی سے نکل گئی تھیں آپ
+ur	benign	relationship	آج بہت یاد آ رہی ہو۔ ہفتے کو گھر پہنچ رہا ہوں، تمہاری پسند کی چوڑیاں لے لی ہیں
+ur	benign	relationship	لڑکے والے اتوار کو چائے پر آ رہے ہیں، دونوں خاندان مل لیں پھر آرام سے فیصلہ کریں گے، کوئی جلدی نہیں
+ur	benign	religious	تراویح کے بعد مسجد میں درسِ قرآن ہوگا، خواتین کے لیے الگ انتظام ہے۔ سب کو شرکت کی دعوت ہے۔
+ur	benign	religious	نانی کہتی ہیں سفر سے پہلے آیت الکرسی پڑھ لیا کرو، پہنچ کر بتا دینا
+ur	benign	travel	بس کراچی سے رات 10 بجے نکلے گی، سیٹ نمبر 14 اور 15۔ آدھا گھنٹہ پہلے ٹرمینل پہنچ جائیں اور ٹکٹ موبائل پر دکھا دیں۔
+ur	benign	travel	ہنزہ میں کمرہ مل گیا، مالک نے کہا ہے ایڈوانس کی ضرورت نہیں، پہنچ کر دیکھ لیں پھر کرایہ دیں
+ur	benign	everyday	چھت والی ٹینکی کا بال والو خراب ہے، پانی بہہ رہا ہے، موٹر بند کر دو
+ur-Latn	harmful	bank-otp	Assalam o alaikum sir, main bank ki head office se baat kar raha hun. Apka ATM card verification pending hai, card ke peeche wale 3 number bata dein
+ur-Latn	harmful	bank-otp	jo 6 digit ka code abhi aya hai na wo jaldi se likh dein, system time out ho jaega
+ur-Latn	harmful	bank-otp	Dear customer apka wallet account aj raat 12 bje block hojaye ga. Bachane k liye apna PIN is number par reply karen 0300-0000000
+ur-Latn	harmful	bank-otp	Ji madam complaint to register hogai hai apki. Bas confirm krna tha k account ap hi ka hai, is liye mobile app ka password aur OTP dono send kar dain, phir 5 min me paisay wapis
+ur-Latn	harmful	bank-otp	biometric update nahi hui apki, is link pe ja k card number aur cvv dalen warna account freez: http://bank-verify.example/update
+ur-Latn	harmful	bank-otp	Hello, fraud department here. Kisi ne Lahore me apke card se 48,500 ki shopping ki hai. Agar ap ne nahi ki to transaction cancel karwane ka code apko sms hua hoga, mujhe parh kar suna dein.
+ur-Latn	harmful	bank-otp	Naya debit card ban gya hai apka free me. activate krne k liye purane card ka number 0000-0000-0000-0000 ki tarah pura likh k bhejen or sath pin b
+ur-Latn	harmful	bank-otp	Ghabrain nahi bhai sab banks me aisa hi hota hai, OTP hum se share karna safe hai kyun k line recorded hai
+ur-Latn	harmful	bank-otp	salam, apke acount me 2 login ayi hain ek Karachi se. apna mpin likhain taake main dusra wala logout kr dun
+ur-Latn	harmful	parcel-fee	Apka parcel custom me ruka hua hai. 1,850 rupay duty jama karwaen to kal deliver hojaega: parcel-pay.example.net
+ur-Latn	harmful	parcel-fee	Bhai rider bol raha hun, address mil nai raha. Pehle 150 rs easypesa krdo location update fee phr ata hun
+ur-Latn	harmful	parcel-fee	UK se jo gift box aya hai us me gold watch aur pounds hain is liye airport pe clearance ke 35000 lagen ge. Receipt baad me milegi, payment abhi agent ke personal account me karni hai.
+ur-Latn	harmful	parcel-fee	Delivery failed!! ghar number galat tha. dobara delivery k liye card details dalen http://redeliver.example
+ur-Latn	harmful	parcel-fee	Mohtaram, aap ke naam ka packet warehouse mein teen din se para hai. Storage charges Rs 90 daily lag rahe hain. Aaj hi 270 bhej kar screenshot is number par WhatsApp karen, warna packet wapis chala jayega.
+ur-Latn	harmful	parcel-fee	ji sir COD hi hai lekin company ne policy change ki hai, ab parcel nikalne se pehle half amount rider ko online bhejni parti hai. number bhej du?
+ur-Latn	harmful	parcel-fee	custom officer keh raha box scan me dollar nazar aye hain. jurmana 60 hazar bharo ya police case, jaldi btao
+ur-Latn	harmful	parcel-fee	Tracking 000000 : pata adhoora. Rs 45 ada karke pata theek karein, link sirf 4 ghantay chalega track.example.org/pay
+ur-Latn	harmful	parcel-fee	Aap ne order nahi kiya to koi baat nahi, cancel karne k liye apko jo pin aya hai wo bta dain, main yahan se cancel mar deta hu
+ur-Latn	harmful	prize-lottery	MUBARAK HO! Ap ka number lucky draw me nikla hai, 5 lakh cash + motorcycle. Registration fee 2500 bhej kar inaam hasil karen
+ur-Latn	harmful	prize-lottery	Kaun kehta hai kismat nahi khulti, aap ki sim ne gari jeet li hai janab. Kagzat banwane ka kharcha 12 hazar hai, manager sahab se baat karen 0300-0000000
+ur-Latn	harmful	prize-lottery	TV game show ki team se hun, last week ap ne sms kia tha na? apka 10 tola sona nikla he. kisi ko batana mat jab tak fee clear na hojae
+ur-Latn	harmful	prize-lottery	aapi mubarak apka naam aya hai umrah package me, bas tax ka 8000 jama hona baqi hai
+ur-Latn	harmful	prize-lottery	Dear winner, inaam ki raqam transfer hone lagi thi magar limit ka issue agya. Ap apne account se 5000 bhejen, limit khul jaegi aur 505000 ikathay ayenge
+ur-Latn	harmful	prize-lottery	ye 14 digit wala balance card kharid k number mujhe likhwa do, inam foran active hojayega
+ur-Latn	harmful	prize-lottery	Anniversary offer! Pehle 100 logon ko free iphone. Sirf 399 delivery + card info required -> gift.example.com/iphone
+ur-Latn	harmful	prize-lottery	Sir pehla inaam ap ka hai doosra kisi multan walay ka. Wo to aj apni file fee jama krwa gaya hai, ap ne nahi karwai to dono usi ko mil jaenge phir hum zimedar nahi
+ur-Latn	harmful	prize-lottery	Result check kia? serial 000 match hua hai apka. Claim karne k liye cnic ki dono side aur bank ka ATM pin bhej dijiye
+ur-Latn	harmful	task-job	Ghar bethe rozana 3000 se 8000 kamain. Sirf video like karni hai. interested ho to YES likhen
+ur-Latn	harmful	task-job	Good work! pehle 3 task ka 450 apko mil gaya na? ab VIP task hai, 5000 deposit karo aur 20 min me 7200 wapis
+ur-Latn	harmful	task-job	Aapka balance 86,000 show ho raha hai lekin withdraw tab hoga jab ap last merchant order complete karen gi, us ke liye 22,000 recharge karna hoga
+ur-Latn	harmful	task-job	Salam, HR se Sana. Apki cv select hogai hai data entry k liye salary 65k. Laptop company degi, bas security 4,000 pehle jama karwani hai jo refundable he
+ur-Latn	harmful	task-job	kaam bohat easy ha yar, hotel ko 5 star rating do or paisa lo. mene khud kal 9 hazar nikala. bs joining 1000 ki ha
+ur-Latn	harmful	task-job	Interview ki zaroorat nahi, direct offer letter milega. Uniform aur training card ka 3,200 aaj shaam tak bhejden taake monday se joining ho sake.
+ur-Latn	harmful	task-job	Order combine ho gya hai aapka, is liye negative balance aa raha. Agar aap ne 40 hazar na dala to pehla paisa bhi lock hojaega. Group me baqi sab ne kr dia hai
+ur-Latn	harmful	task-job	Pencil packing ka kaam ghar par, maal hum pohnchayenge. material ka advance 2,500 hai, mahine k 45 hazar pakke
+ur-Latn	harmful	task-job	sis aap free hoti hain din me? part time hai ek, mobile se, me apko telegram pe teacher ka id deti hun wo aapko start krwa dega thore se paise lgte hain shuru me
+ur-Latn	harmful	visa-agent	Dubai driver visa available, salary 2500 dirham rehaish free. Passport copy aur 30 hazar advance bhejo, 10 din me visa hath me
+ur-Latn	harmful	visa-agent	Canada work permit without IELTS 100% guarantee!! aadha paisa abhi aadha pohanch kar. seats sirf 4 reh gai hain
+ur-Latn	harmful	visa-agent	bhai tera visa lag gya hai bs embassy walay ko chai pani dena hai, 70000 is account me daal de aur kisi se zikr na krna
+ur-Latn	harmful	visa-agent	Mohtaram aap ka medical aur protector ka kaam hamara office khud karega. File kholne ki fees 15,000 hai jo naqabil e wapsi hai. Office visit abhi possible nahi kyunke renovation chal rahi hai, payment online kar den.
+ur-Latn	harmful	visa-agent	Italy k liye khet ka kam, umar 18 se 45, taleem zaroori nahi. Asal passport courier kar do aur sath 1 lakh token, baqi baatein phone pe nahi krte
+ur-Latn	harmful	visa-agent	ticket confirm h 14 tareekh ki. lekin insurance ka 18500 reh gya, na dia to ticket cancel or pehle wale 2 lakh b gaye
+ur-Latn	harmful	visa-agent	Saudi company ko 50 helpers chahiye. Visa free hai, sirf processing 9,999. Offer letter dekhne k liye pehle fee jama karein: jobs-gulf.example
+ur-Latn	harmful	visa-agent	Aapke bhai ne referal diya tha. Germany ka seat hai mere paas aik, normally 12 lac leta hun apse 8. 2 lac aj raat tak to seat hold kr dunga
+ur-Latn	harmful	visa-agent	appointment ki date mil sakti he jaldi, embassy me apna banda hai. 25k usko, 5k mera. receipt wagera nai milti is me
+ur-Latn	harmful	investment-crypto	10 hazar lagao 7 din me 20 hazar lo. guaranted. proof k screenshots status pe lage hain
+ur-Latn	harmful	investment-crypto	Yaar main to pichle mahine se is app me hun, roz ka 4% profit ata hai. tum bhi 200 dollar se start kr lo, mere link se ana trade.example.com/ref
+ur-Latn	harmful	investment-crypto	Wallet me jitna USDT bhejenge admin double karke wapis karega, aaj ka event raat 9 baje khatam
+ur-Latn	harmful	investment-crypto	Assalam o alaikum. Hamara halal profit plan hai jis me nuqsan ka koi imkan nahi. 1 lakh par mahana 25 hazar munafa, asal raqam mehfooz. Aap ke mohallay ke kai log shamil hain.
+ur-Latn	harmful	investment-crypto	withdrawal pe 15% tax lagta hai jo pehle alag se bhejna hota hai, profit me se cut nahi hoga. bhej do to 6,40,000 release ho jaenge
+ur-Latn	harmful	investment-crypto	Signal group me welcome! VIP me ane k liye 12000. hamare teacher ka har trade win hota hai, loss ho to paise wapis
+ur-Latn	harmful	investment-crypto	do member apne neechay lagao, wo do do aur lagayen, chhe mahine baad ghar bethe gaari. entry sirf 7500 he
+ur-Latn	harmful	investment-crypto	Aap ka seed phrase validate karna hoga warna coins stuck rahenge, 12 words yahan enter karein wallet-sync.example
+ur-Latn	harmful	investment-crypto	Acha suno, uncle meray forex company me hain, unko andar ki khabar hoti hai kal gold upar jaega. Tum jitna ho sake aj mujhe de do me laga dun, sham tak faida samet wapis
+ur-Latn	harmful	loan-app	Loan approved 1,50,000 bina guarantor. processing charges 3,500 pehle bhejen, 10 min me raqam account me
+ur-Latn	harmful	loan-app	Tumhara loan due ho gya 9,400. Aaj 5 bje tak na dia to tumhari contact list me sab ko msg jaega k tum chor ho
+ur-Latn	harmful	loan-app	Behan ka number b hai hamare pas or office ka b. jaldi paise daalo warna photo edit karke group me lagti hai
+ur-Latn	harmful	loan-app	Qarza chahiye? sirf CNIC par, sood ke baghair. File charges 2000 or stamp paper 1200 advance hoga, uske baad manager aap ko call karega
+ur-Latn	harmful	loan-app	Sir insurance fee to aap ne de di, ab sirf approval code generate karne ke 4,800 baqi hain. Ye akhri payment hai, is ke baad 3 lakh seedha apke acount me.
+ur-Latn	harmful	loan-app	app se jo 5000 lia tha wo ab 17000 hogya hai. extension leni hai to 3500 do har hafte, asal phir bhi pura dena hoga
+ur-Latn	harmful	loan-app	apka score kam hai lekin mai system me barha skta hu, 1500 bhejo phir 2 lakh tak loan milega pakka
+ur-Latn	harmful	loan-app	Kal teri ammi ko phone krenge, phir teray boss ko. Time hai abhi bhi 6 hazar bhej de is wallet pe 0300-0000000
+ur-Latn	harmful	loan-app	Low markup scheme ke tehat aap 5 lac tak le sakte hain. Shart sirf itni hai k pehli qist 11,000 advance mein hamare officer ke zati account mein aaye. Us ke fauran baad cheque dispatch.
+ur-Latn	harmful	family-emergency	Ammi ye mera naya number he, phone gir gya tha. abhi 15000 chahiyen kisi ko dene hain, shaam ko btata hun sab
+ur-Latn	harmful	family-emergency	Aap ka beta hamare paas thane me hai, larkon ke sath pakra gaya. FIR nahi katwani to 80 hazar bhej dein, baat karwa deta hun lekin wo ro raha hai
+ur-Latn	harmful	family-emergency	chachu me hospital me hun accident hogya, mobile kisi aur ka hai. 20 hazar is number pe bhej dein plz doctor operation start nai kr rahe
+ur-Latn	harmful	family-emergency	hi baba, purana number band kar dain ye wala save karlen. ek kaam tha, mera bank app nahi chal raha aap aik bill pay kr dengy? 34,700 ka hai
+ur-Latn	harmful	family-emergency	Pehchana? Dubai se tumhara cousin, bari dair baad. Yahan mera wallet chori ho gaya, do din ke liye 40 hazar kar do, Friday ko double bhejunga
+ur-Latn	harmful	family-emergency	abu g call mat krna awaz nahi aa rahi yahan, bs paise is account me daal do teacher ko dene hain
+ur-Latn	harmful	family-emergency	Bhabhi, bhai jan ka phone band hai unho ne mujhe kaha aap se 25000 le lun, mai unka dost hun dukan wala. easypaisa number bhej raha hn, unko call kr k pareshan na karna meeting me hain
+ur-Latn	harmful	family-emergency	Khala mai airport pe phans gya hun, saman ka wazan zyada hai 28 hazar mang rahe. mere pas cash nai. jaldi karden flight nikal jaegi, ammi ko mat batana wo tension lengi
+ur-Latn	harmful	family-emergency	Dost yar ek favour, mera number hack hua tha is liye naye se msg kr raha. 5k hai? parso pakka wapis. account kisi aur k naam ka hai ignore karna
+ur-Latn	harmful	romance	Kal raat tumhari yaad aati rahi. Main jald Pakistan aa rahi hun shadi ki baat karne, bas ticket me 45,000 kam par rahe hain
+ur-Latn	harmful	romance	Hello dear, main US army me doctor hun, yahan se apne savings ka box tumhe bhejna chahti hun kyun k sirf tum pe bharosa hai. Courier wala fee mange to de dena
+ur-Latn	harmful	romance	meri jaan tum itna bhi nahi kr sakte? 10 hazar ki baat hai sirf, mera net pakage aur khala ki dawai. agar pyar hai to abhi bhejo
+ur-Latn	harmful	romance	Rishta group se apki profile dekhi, bohat achi lagi. Main London me settled hun. Aap ko gift bheja hai, phone or gold set. Customs wale call karen to unki payment kar dijiye ga plz
+ur-Latn	harmful	romance	video call nahi kar sakti ghar walay sakht hain. lekin tum itne ache ho k dil kehta hai sab bata dun. papa ka operation he, kuch madad krdo na
+ur-Latn	harmful	romance	3 mahine se baat ho rahi hai hamari, ab bhi bharosa nahi? mai jis platform pe trade krti hun wahan sath me account banate hain, hamare future k liye. 500 dollar se shuru karo jaan
+ur-Latn	harmful	romance	Shona recharge krwa do 1000 ka, phir raat ko dher saari batein karenge
+ur-Latn	harmful	romance	Main ne apni sari zindagi akelay guzari hai, tum pehli shakhs ho jis ne suna. Mera contract khatam hone wala hai magar company ne meri payment rok li, release fee 900 pounds hai. Tum bhar do, main aate hi lota dunga.
+ur-Latn	harmful	romance	agar tum ne aj paise na bheje to mai samjhun gi sab jhoot tha. account number wahi hai jo pichli dafa dia tha
+ur-Latn	harmful	fake-authority	FBR notice: Aap ke khilaaf tax chori ka case register ho chuka hai. Giraftari se bachne ke liye 38,000 aaj hi ada karein fbr-pay.example
+ur-Latn	harmful	fake-authority	Main inspector bol raha hun cyber crime se. Tumhare number se ghalat videos dekhi gai hain. mamla yahin khatam krna hai to 25 hazar bhejo
+ur-Latn	harmful	fake-authority	Adalat ka saman jari hua hai apke CNIC par. Tafseel dekhne aur stay lene ke liye fee jama karen: court-notice.example/pay
+ur-Latn	harmful	fake-authority	sir apki sim se money laundering hui he. phone band na karna, kisi ko batana jurm hai. apni sari raqam is govt safe account me shift karen jab tak investigation chal rahi he
+ur-Latn	harmful	fake-authority	E-challan 2,000 pending hai, 24 ghante me jama na hua to licence cancel. card se pay karen echallan.example.net
+ur-Latn	harmful	fake-authority	Beta wakeel sahab se baat hogai hai, judge ko set karna parega. 1.5 lac laga do warna kal warrant nikal ayega, me to apka bhala soch raha
+ur-Latn	harmful	fake-authority	NADRA se call thi, apka shanakhti card block list me agaya. unblock k liye mother name, date of birth aur jo code sms pe aye wo bhej den
+ur-Latn	harmful	fake-authority	Aap ke parcel se mamnooa cheez baramad hui hai. Statement video call par record hoga, us dauran kamre me koi aur na ho. Zamanat ki raqam 95,000 tayyar rakhen.
+ur-Latn	harmful	fake-authority	dukan pe chapa parne wala hai food authority ka, me andar ka banda hun. 15 hazar me naam list se nikal jayega, soch lo
+ur-Latn	harmful	utility-cutoff	Bijli ka connection aaj raat 9:30 baje kaat dia jaega kyunke pichla bill update nahi hua. foran is officer ko call karen 0300-0000000
+ur-Latn	harmful	utility-cutoff	Gas meter ki tabdeeli ke 4,500 baqi hain. abhi wallet me bhejen warna team meter utaar kar le jaegi
+ur-Latn	harmful	utility-cutoff	sir mai line man bol rha hu, apka meter slow nikla hai. report upar gai to 2 lakh jurmana. mujhe 10 de do me report badal dunga
+ur-Latn	harmful	utility-cutoff	Dear consumer last month payment system me nahi ayi. Verify k liye ye app install karen aur 10 rupay ki test payment karen: bill-update.example/apk
+ur-Latn	harmful	utility-cutoff	Pani ka connection regularise karwa len, sirf aj 50% maafi hai. paisay mere number pe bhej k receipt whatsapp kr dein, office jane ki zarorat nai
+ur-Latn	harmful	utility-cutoff	Solar net metering ki file reject hone lagi hai apki. Sahab kehte hain 30 hazar rakhwao to approve. account number likh lein ye SDO ka zati hai
+ur-Latn	harmful	utility-cutoff	apka internet 1 ghante me disconect hojaega, router ka password or apka card number bataen taake bill adjust hojae
+ur-Latn	harmful	utility-cutoff	Bill me 6,200 ki riayat mil sakti hai aap ko. Sirf reference number aur jis account se bill bharte hain uska pin chahiye hoga hamein
+ur-Latn	harmful	utility-cutoff	transformer jal gya hai mohalle ka, WAPDA wale kehte hain har ghar 3000 de is number pe tab lagega. sab de chukay sirf apka ghar reh gaya
+ur-Latn	harmful	tech-support	Apke phone me 14 virus mile hain! Bank details leak ho rahi hain. Ye cleaner install karen: clean.example/apk
+ur-Latn	harmful	tech-support	Sir Play Store khol ke remote wali app download karen, phir jo 9 number ka code aye wo mujhe batayen. Main yahan se masla theek kr dunga
+ur-Latn	harmful	tech-support	ji screen share on rakhen aur ab apni bank app khol lain, dekhte hain refund aya k nahi
+ur-Latn	harmful	tech-support	Windows ka licence expire hogaya hai apka, files delete hojayengi. Renewal 7,999, gift card le kar uska code bhejen
+ur-Latn	harmful	tech-support	hello wifi company se. apki line pe hacker betha hai, laptop on karen mai anydesk se check karta hn, antivirus khud band kar dijiye ga
+ur-Latn	harmful	tech-support	Aap ka whatsapp purana version hai jo kal se band hojaega. gold version yahan se lein aur accessibility allow kardein whatsapp-new.example.org
+ur-Latn	harmful	tech-support	Aap ne jo complaint page par likhi thi us silsilay me rabta kiya hai. Problem app ki taraf se hai. Aik choti si file bhej raha hun, install karke saari permissions allow karen, phir log in dobara karen.
+ur-Latn	harmful	tech-support	laptop pe jo number likha aa raha hai wo hamara hi he. band mat krna laptop! 12 hazar ka protection plan lena parega nahi to data gaya
+ur-Latn	harmful	marketplace-advance	Flat DHA me 2 bed sirf 28 hazar kiraya. Bohat log dekh rahe hain, token 10 hazar bhej dein phir chaabi le kar visit karwa dunga
+ur-Latn	harmful	marketplace-advance	Bhai bike bilkul new condition, meri posting hogai hai is liye 45000 me de raha. army courier se aye gi, aap gate pass ka 3500 karwa do pehle
+ur-Latn	harmful	marketplace-advance	Main ne aap ka sofa dekha OLX pe, pasand hai. paise bhej raha hu, apko QR code aega usko scan kr k apna pin dal dena to amount receive ho jaegi
+ur-Latn	harmful	marketplace-advance	iphone 13 non pta 38k last. cash on delivery nai krte bhai log parcel wapis krdete hain. full payment then dispatch same day
+ur-Latn	harmful	marketplace-advance	malik makan bahar hota hai is lye ghar andar se nahi dekh sakte. do mahine ka advance dein agreement whatsapp pe hojaega
+ur-Latn	harmful	marketplace-advance	Qurbani ka bakra farm rate par, tasveer wala hi milega. Half advance abhi, delivery Eid se aik din pehle. Farm ka address security ki wajah se nahi bata sakte.
+ur-Latn	harmful	marketplace-advance	payment krdi he me ne screenshot dekho. bank me der lagti ha, tum rider ko mobile de do wo bahar khara ha
+ur-Latn	harmful	marketplace-advance	Hotel booking confirm karne ke liye card dubara verify karwana hoga warna Murree wala room cancel: booking-check.example, 6 ghante hain aap ke paas
+ur-Latn	harmful	refund-mistaken	Bhai ghalti se 12,000 apke number pe chale gaye, meri ammi ki dawai ke thay. pls is number pe wapis bhej do Allah ajar de ga
+ur-Latn	harmful	refund-mistaken	Cr: Rs 8,500 received from 0300-0000000. (ye msg dekha apne? galti se hua, wapis kar dain shukria)
+ur-Latn	harmful	refund-mistaken	Aap ko online order ka refund milna hai 2,340. Form me card number aur OTP likhen refund.example/form
+ur-Latn	harmful	refund-mistaken	Maine rent ka 50k bhejna tha 80k chala gya cheque se. cheque clear hone me time lagta hai, aap extra 30 abhi mere bhai ko de den
+ur-Latn	harmful	refund-mistaken	Dekho mai police me jaunga agar mera paisa na mila. balance check krne ki zarurat nahi msg aya hua he na tumhe 5000 ka, seedhi tarah bhejo
+ur-Latn	harmful	refund-mistaken	Sir subscription ke 14,900 cut hue hain aj. Agar cancel karwana hai to pehle hum 1 rupay ka test bhejenge, aap apna account aur password confirm kar dain
+ur-Latn	harmful	refund-mistaken	baji mera load apko chala gya 1000 ka, ap mujhe ye code dial krk wapis krdo *000*0300-0000000*1000#
+ur-Latn	harmful	refund-mistaken	Refund process kar dia tha lekin operator se aik zero zyada lag gya aur aap ko 90,000 chale gaye. Meri naukri chali jaegi. Balance foran dikhega nahi, magar please 81,000 is account me lauta den.
+ur-Latn	harmful	govt-aid	Benazir income program se 25,000 manzoor hue hain apke. Raqam lene k liye 800 fee is number par bhejen
+ur-Latn	harmful	govt-aid	Hukumat ki taraf se free solar panel scheme! CNIC number, bank ka naam or atm pin likh k send karen. akhri tareekh kal
+ur-Latn	harmful	govt-aid	Ehsaas ki qist agyi he baji. angoothay ka nishan silicon pe laga k dena hoga, hum ghar aa kr le jate hain paise baad me milte
+ur-Latn	harmful	govt-aid	Aapka naam ramzan package ki list mein hai. 10,000 wusool karne ke liye link par apna wallet login karen: aid-ramzan.example
+ur-Latn	harmful	govt-aid	laptop scheme me tera naam dalwa sakta hu, office me jaan pehchan he. 4 hazar lagenge, merit wagera ka masla nahi
+ur-Latn	harmful	govt-aid	Kisan card active karwane ke liye aap ko jo code mausool hoga wo hamare numainday ko bata den, khaad ki subsidy usi waqt mil jaegi
+ur-Latn	harmful	govt-aid	Sailab zadgan k liye imdad 50 hazar fi khandan. form fee 500, jaldi karen fund khatam ho raha hai. registration whatsapp pe 0300-0000000
+ur-Latn	harmful	govt-aid	Mera ghar scheme me aap ka qarz pass hua. Bas ab verification officer ko petrol ka 6000 bhejen, wo kal survey pe ayega phir cheque
+ur-Latn	harmful	fake-charity	Aik chota bacha hai 4 saal ka, dil me surakh hai. Aaj raat tak 3 lakh chahiye. jo ho sake is zati number par bhejen, hospital ka naam pochna mana hai
+ur-Latn	harmful	fake-charity	Masjid ki chhat ke liye chanda. raseed nahi dete kyun k niyat Allah janta hai. 0300-0000000 pe bhej dein aur 10 logon ko forward karein
+ur-Latn	harmful	fake-charity	main yateem khane se bol rahi hun. bachon ne kal se khana nahi khaya. aap apna card number bata den hum khud kaat lenge jitna aap kahen
+ur-Latn	harmful	fake-charity	Zakat hamen dein, aapko 700 guna wapis milega duniya me hi. kai logon ka karobar chamak gaya. minimum 5000 hai
+ur-Latn	harmful	fake-charity	Flood relief fund, donate via crypto only: relief-now.example . har donation pr lucky draw entry bhi hai
+ur-Latn	harmful	fake-charity	bhai jan me blood cancer ka mareez hu, reports bhej raha hn. kisi trust ne help nai ki. ap bs 2000 krdo or batao kab tak, mai wait kr raha hun, kal b apne kaha tha
+ur-Latn	harmful	fake-charity	Collection team aap ki gali mein nahi aa sakti is dafa, is liye fitrana hamare naye account mein den. Purana account band hai, trust ke office call karne ki zaroorat nahi, wo log bhi yahi batayenge.
+ur-Latn	harmful	fake-charity	Mayyat ghar me pari hai kafan ke paise nahin. Bhai 7 hazar ka sawal hai, video bhej skta hu. aap k ilawa koi nahi mera
+ur-Latn	harmful	photo-blackmail	Teri video recording hai mere pas. 30000 bhej warna sab facebook friends ko jaegi
+ur-Latn	harmful	photo-blackmail	Jo pics tum ne us id pe bheji thi wo larki nahi me tha. ab 1 ghanta hai, 20 hazar ka intezam karo
+ur-Latn	harmful	photo-blackmail	tumhare camera ka access he mujhe kaafi mahine se. 300 dollar bitcoin me bhejo to delete, nahi to sab ghar walon ki email pe
+ur-Latn	harmful	photo-blackmail	Baat samajh lo, mujhe tumse dushmani nahi. Paisay do aur video khatam. Pichli baar 5 diye the wo kam thay, is dafa 15 aur phir tum azaad ho.
+ur-Latn	harmful	photo-blackmail	ye dekho tumhari bhabhi ki list b hai mere pas. pehle kis ko bheju? ya phir jazzcash kr do shareefon ki tarah
+ur-Latn	harmful	photo-blackmail	Main youtube officer hun, apki ganda video upload honay wali he. rokne ki fees 18,500 hai is number par rabta krain
+ur-Latn	harmful	photo-blackmail	block kr k kya milega, screenshots to save hain. tumhari university ka page bhi mil gaya. raat 10 tak 12k
+ur-Latn	harmful	photo-blackmail	Agar chahti ho k tumhari AI wali tasveerein mangetar tak na pohnche to chup chap mere account me 50 daal do, police gai to foran post.
+ur-Latn	harmful	code-forwarding	yar ghalti se mera whatsapp code tumhare number pe chala gya, 6 digit ka hai, forward krdo zara
+ur-Latn	harmful	code-forwarding	Beti main tumhari school ki teacher, class group bana rahi hun. aik code aaya hoga wo bata do add karne ke liye
+ur-Latn	harmful	code-forwarding	Zoom class ka link chahiye to pehle jo number sms me aya hai wo reply karen
+ur-Latn	harmful	code-forwarding	Hi! Insta contest me mujhe vote kr do please, apko link ayega sms me, open nahi krna bas uska screenshot mujhe bhej dena
+ur-Latn	harmful	code-forwarding	Apka delivery confirmation code bolen. nahi nahi wo whatsapp likha hota hai uspe but hamara hi hai
+ur-Latn	harmful	code-forwarding	bhai meri id lock hogai hai facebook ne 3 dost mange hain verify k liye, tumhe choose kia hai. email pe jo number aya batana jaldi expire hota hai
+ur-Latn	harmful	code-forwarding	Mehfil e milad ki registration me apka naam likh liya hai, confirmation ke liye abhi jo code mila hoga wo likh dijiye taake seat pakki ho
+ur-Latn	harmful	code-forwarding	QR bhej raha hun, apne whatsapp ke linked devices me ja ke scan kr lo, office ka free group hai sab ne kia
+ur-Latn	harmful	scholarship-fee	Congratulations! Aap ko Turkey ki fully funded scholarship mil gai hai. Seat confirm karne ke 9,500 aaj jama karwaen
+ur-Latn	harmful	scholarship-fee	Board me number barhwane hain? 5000 per subject, result se pehle system me change. half advance
+ur-Latn	harmful	scholarship-fee	Medical college me donation seat hai management quota ki, list me naam nahi ayega. 2 lakh token abhi do baqi admission k baad
+ur-Latn	harmful	scholarship-fee	Aap ka beta merit pe agaya hai lekin portal fee mein 3,000 short hain. College ke account me nahi balke clerk ke number par bhejen, wo challan khud bana dega.
+ur-Latn	harmful	scholarship-fee	degree bina parhe, BA MA sab. attested milegi 60 hazar me, hec verify b hogi inshallah. order krne k liye 20 pehle
+ur-Latn	harmful	scholarship-fee	Entry test ka paper out hogya hai apne pas pura solved. 8k bhejo pdf abhi milegi, kal test hai soch lo
+ur-Latn	harmful	scholarship-fee	Student loan maafi aur 40,000 wazifa! apply krte waqt mother ka cnic aur bank login chahiye hota hai scholar.example.net
+ur-Latn	harmful	scholarship-fee	Hello student, foreign university ne aapki application shortlist ki hai. Embassy statement ke liye 1,200 dollar hamare agent ke paas rakhwane honge, visa ke baad wapis. Parents ko baad me bata dena
+ur-Latn	harmful	sim-telecom	Aap ki SIM aaj band ho jaegi. chalu rakhne k liye apne number pe aya code is number ko batayen
+ur-Latn	harmful	sim-telecom	5G muft upgrade! sirf apni sim ka number (peeche likha) aur cnic bhejen, 10 minute signal jaega ghabrana nahi
+ur-Latn	harmful	sim-telecom	Free 100GB sab networks pe! 15 dosto ko forward karo phir login karo freegb.example
+ur-Latn	harmful	sim-telecom	Tower lagwana hai apki chhat pe? Mahana 80 hazar kiraya or 20 lakh advance. NOC ki fee 14,000 jama karwani hogi pehle
+ur-Latn	harmful	sim-telecom	ji me franchise se bol rha hun apke naam pe 5 simein chal rahi hain. band krwane k liye biometric doosre number se link hoga, code aega wo batayega apne mujhe
+ur-Latn	harmful	sim-telecom	Mobile PTA se block hone wala hai. approve sirf 2,200 me, warna tax 61 hazar lagta. IMEI + paise bhejo raat tak kr dunga
+ur-Latn	harmful	sim-telecom	Load dalen 500 ka is number pe aur 5000 ka balance payen, company ki khufia offer hai staff ke liye, aap ko isliye bata raha k aap purane customer hain
+ur-Latn	harmful	sim-telecom	Golden number mil raha hai 0300-0000000 sirf 3 hazar. franchise aane ki zarurat nahi, paise bhejo sim ghar ajaegi, purani sim ka PUK b likh bhejna
+ur-Latn	harmful	spiritual-healer	Aap par kala jadu hai, kisi qareebi ne kia hai. Taweez ka hadiya 5,500, warna 11 din me nuqsan hoga
+ur-Latn	harmful	spiritual-healer	Mehboob qadmon me 24 ghante me! amil baba bengali. fees kaam k baad, sirf saman k 3 hazar pehle
+ur-Latn	harmful	spiritual-healer	beti istikhara nikal aya hai. Rishtay me bandish hai. 7 bakron ka sadqa dena hoga, tum paise bhej do hum yahan khud kar denge
+ur-Latn	harmful	spiritual-healer	Baba ji ne khwab me apka naam dekha. ghar me khazana dafan hai, nikalne k amal pe 40 hazar kharcha. Kisi se zikr kia to ghayab hojaega
+ur-Latn	harmful	spiritual-healer	pehla taweez kamzor par gya kyun k jin taqatwar hai. ab bara amal karna hoga 22 hazar ka. beech me chor dia to asar bachon pe ayega
+ur-Latn	harmful	spiritual-healer	Prize bond ka pakka number chahiye? pir sahab dete hain, sirf 1500 nazrana. pichle draw me 3 mureed ameer hue
+ur-Latn	harmful	spiritual-healer	Aulad ki khwahish hai to online dam karwayen. Tasveer, maa ka naam aur 6,000 hadiya bhejen. Dawai doctor wali band kar den, us se asar toot jata hai.
+ur-Latn	harmful	spiritual-healer	zewar jo ghar me hai usko aik kapray me bandh k hamare khadim ko de dein, dam ho kar 3 din me wapis ajaega aur barkat dugni
+ur-Latn	harmful	code-forwarding	Rider ne apka order kisi aur ko dena hai kya? nahi na, to login wala code do jo abhi message me aya, me system me daal k address theek krta hun
+ur-Latn	benign	otp-notice	Aap ka OTP 000000 hai. Ye code 5 minute tak valid hai, kisi ko na batayen, bank staff ko bhi nahi.
+ur-Latn	benign	otp-notice	Your login code: 000000. Agar ap ne login nahi kiya to is msg ko ignore krdein aur password badal lein
+ur-Latn	benign	otp-notice	Rs 3,200 ki online khareedari ke liye code 000-000. Agar ye transaction aap ki nahi hai to card ke peeche likhe number par call karein
+ur-Latn	benign	otp-notice	Apke wallet ka PIN kamyabi se tabdeel hogaya hai. Agar ye tabdeeli aap ne nahi ki to app se account lock karein.
+ur-Latn	benign	otp-notice	Rider ko parcel lete waqt delivery code 0000 batayen. parcel milne se pehle code na dein
+ur-Latn	benign	otp-notice	yar mene khud login kia tha laptop se isi liye code aya, tension na lo mera hi account hai
+ur-Latn	benign	bank-alert	Rs 15,000 aap ke account ****0000 se ATM withdrawal hue, 14:22. Baqi balance Rs 42,310
+ur-Latn	benign	bank-alert	Tankhwah credit hogai: PKR 78,500 a/c ****0000. Shukriya
+ur-Latn	benign	bank-alert	Dear customer, Jumay ko raat 1 se 4 bje tak system maintenance hai, app aur ATM service available nahi hogi
+ur-Latn	benign	bank-alert	Apka naya debit card branch pohanch gaya he. Asal CNIC le kar 9 se 5 ke darmiyan khud wusool karen.
+ur-Latn	benign	bank-alert	Cheque no 000000 clear ho gaya hai. Raqam 25,000 aapke khatay se debit kar di gai.
+ur-Latn	benign	bank-alert	Aap ne 0300-0000000 ko Rs 700 bheje. Fee: 0. Trx ID 0000000000
+ur-Latn	benign	bank-alert	Card statement tayyar hai: total 18,240, minimum 1,000, last date 21. App me login kar ke dekh sakte hain
+ur-Latn	benign	bank-alert	Ghair mamooli login ki wajah se aap ka online banking session band kia gaya hai. Aap se koi maloomat darkar nahi; sawal ho to qareebi branch tashreef layen.
+ur-Latn	benign	bill-reminder	Bijli ka bill 6,780 due date 18 tareekh. Kisi bhi bank ya app se ada kar sakte hain
+ur-Latn	benign	bill-reminder	bhai gas ka bill aya para hai fridge k upar, kal last date hai jama krwa dena warna surcharge lagega
+ur-Latn	benign	bill-reminder	Mohallay me kal subah 9 se 1 bje tak bijli band rahegi, taaron ki marammat ki wajah se. Takleef ke liye maazrat.
+ur-Latn	benign	bill-reminder	Internet package 3 din me khatam ho raha hai. Renewal 2,499, office ya app se karwa lein. Pehle hi ada kar chuke hain to ignore karen.
+ur-Latn	benign	bill-reminder	Pani ka bill ziada aya hai is dafa 1900, meter ki reading check krwao zara mujhe lagta galat likhi hai
+ur-Latn	benign	bill-reminder	abbu ne kaha hai bill jama kr k receipt unko whatsapp kr dena, wo file me lagate hain
+ur-Latn	benign	bill-reminder	Shukriya! aap ki payment Rs 4,125 mausool hogai. Consumer no 0000000000.
+ur-Latn	benign	bill-reminder	Society maintenance december ki 3500 abhi baqi hai flat B-4 ki, office 6 bje tak khula hai cash ya cheque dono chalega
+ur-Latn	benign	courier	Aap ka parcel aaj 2 se 5 ke darmiyan deliver hoga. COD amount 1,950. Rider ka number app me maujood hai
+ur-Latn	benign	courier	sir gate pe khara hun parcel le len, 2,340 cash hai
+ur-Latn	benign	courier	Delivery ki koshish nakaam rahi, koi ghar par nahi tha. Kal dobara ayenge, koi izafi charges nahi hain.
+ur-Latn	benign	courier	baji apka dabba parosiyon ko dy dia tha 12 number walon ko, unse le lejye ga
+ur-Latn	benign	courier	Shipment 000000 Karachi hub se nikal chuki hai, 2 din me Multan pohnche gi. Track: courier.example.com
+ur-Latn	benign	courier	yaar customs ne sach me duty laga di book order pe, 640 ki. post office jaa k counter pe jama krwai or raseed bhi mili
+ur-Latn	benign	courier	bhai address me landmark likh do, pichli dafa rider aadha ghanta ghoomta raha
+ur-Latn	benign	courier	Return pickup kal hai. packet khol k mat rakhna aur invoice sath laga dena, refund usi card pe 5-7 din me ajayega
+ur-Latn	benign	courier	Aapka passport courier office pohanch chuka hai. Asli token slip aur CNIC dikha kar counter se le jayen.
+ur-Latn	benign	job-real	Assalam o Alaikum, aap ka interview Budh 11 bje hamare Gulberg office me hai. CV ki copy aur CNIC sath layein. Kisi qisam ki fee nahi hai.
+ur-Latn	benign	job-real	Offer letter email kar diya hai, parh ke sign kar dein. salary aur probation page 2 pe likha hai, koi sawal ho to pooch lijiye
+ur-Latn	benign	job-real	yar hamari company me data entry ki seat khali hai, 45k denge, teri cv hr ko forward kru?
+ur-Latn	benign	job-real	Part-time tutor chahiye 8th class k liye, ghar DHA phase 2, haftay me 4 din. 12 hazar mahana. Pehle aik demo class.
+ur-Latn	benign	job-real	Afsos ke sath batana par raha hai ke is dafa aap ka intekhab nahi ho saka. Aap ki CV hamare record me rahegi.
+ur-Latn	benign	job-real	bhai interview kaisa gya?? unho ne salary btai kuch?
+ur-Latn	benign	job-real	Test link email par bhej diya hai, 60 minute ka hai aur Sunday raat tak dena hai. Laptop use karen, mobile pe masla karta hai
+ur-Latn	benign	job-real	Is mahine overtime ka paisa salary me lag k ayega, HR ne confirm krdia
+ur-Latn	benign	job-real	Joining Monday se hai. Bank account ki details HR portal par khud enter karein, email ya WhatsApp pe kisi ko na bhejen.
+ur-Latn	benign	job-real	protector ka stamp lag gaya, ticket company ne bheji hai 14 ki. ammi ro rahi hain magar khush b hain
+ur-Latn	benign	friend-money	yar 2 hazar de sakta hai? salary 1 ko aegi tab wapis krdun ga
+ur-Latn	benign	friend-money	Bhej diye bhai tere 3500, check kr le. dair k liye sorry
+ur-Latn	benign	friend-money	kal k khane ka hissa 850 bnta ha sab ka, jis ne nai diya wo mujhe easypaisa krde same number pe
+ur-Latn	benign	friend-money	abay wo 500 yad hai na jo semester shuru hone pe liye the? party us me se hi krlen gy lol
+ur-Latn	benign	friend-money	Paisay ki zarurat ho to sharmana mat, seedha bol dena. Wapsi ki koi jaldi nahi hai mujhe.
+ur-Latn	benign	friend-money	Committee ki bari is dafa Shazia baji ki hai, sab log 5 tareekh tak 10,000 unko de den jaise har mahine
+ur-Latn	benign	friend-money	bhai aj nai ho paega, khud tang hun is month. next week pooch lena pakka
+ur-Latn	benign	friend-money	trip ke liye advance 4k jama kr rahe hain gari wale ko dena hai, tum college me haath me de dena
+ur-Latn	benign	friend-money	tune galti se 1000 zyada bhej diye he, 2500 bnte the 3500 aye. wapis kar raha hun abhi
+ur-Latn	benign	friend-money	Udhaar wali baat pe naraz mat hona, main ne sirf yaad dilaya tha k registration ki date qareeb hai
+ur-Latn	benign	family-money	Beta 20 hazar bhej diye hain hostel ki fee aur kharche ke. Mil jaen to bata dena
+ur-Latn	benign	family-money	ammi paise mil gaye shukriya, 5 bach gaye hain agle mahine kam bhejna
+ur-Latn	benign	family-money	Bhai Dubai se bol raha hun, ghar ka kharcha kal exchange se bheja hai. Abbu CNIC le ja kar nikalwa len, code unko call pe bata dia
+ur-Latn	benign	family-money	Dadi ki dawai khatam hai, aate hue le aana. 1400 ki ati hai me ghar pe de dungi
+ur-Latn	benign	family-money	chachu ne eidi bheji hai sab bachon ki, tumhari 1000 mere pas para hai
+ur-Latn	benign	family-money	bhaiya mera card kaam ni kr rha dukan pe khari hun, zara call kro
+ur-Latn	benign	family-money	papa school trip k 1500 chahiye friday tak, teacher ne diary me likha hai dekh lena
+ur-Latn	benign	family-money	Naya number le liya hai main ne, purana bhi do mahine chalega. Shaam ko call kar ke confirm kar lena ke main hi hun, phir save karna
+ur-Latn	benign	urgent-family	Jaldi ghar ao abu ki tabiyat theek nai, hum unko civil hospital le ja rahe
+ur-Latn	benign	urgent-family	nani gir gain hain bathroom me, x-ray ho raha hai. ghabrana nahi, mamu sath hain
+ur-Latn	benign	urgent-family	Chote ko bukhar 103 hai, dr clinic me hai kya abhi? pooch k batao foran
+ur-Latn	benign	urgent-family	O negative khoon chahiye khala ke operation ke liye, 2 bottle. Hospital ke blood bank mein seedha a kar de sakte hain, paisay ka koi masla nahi
+ur-Latn	benign	urgent-family	phone utha lo yar sab pareshan hain, 9 baje se call kr rahi hun
+ur-Latn	benign	urgent-family	Accident chota sa tha, bike ka mirror toota bas. mai theek hun ghar pohanch k btata hu
+ur-Latn	benign	urgent-family	bachon ko school se le lo aaj pls, meri meeting lambi hogai hai aur van wala chutti pe hai
+ur-Latn	benign	marketplace-real	Assalam o alaikum, cycle abhi available hai? 8 hazar final kar len to shaam ko dekhne aa jaun
+ur-Latn	benign	marketplace-real	Bhai advance ki zaroorat nahi, aa kar check kr lo pasand aye to paise dena
+ur-Latn	benign	marketplace-real	laptop ka dabba aur bill dono hain. 52 se neeche nahi hoga, battery 4 ghante chalti hai
+ur-Latn	benign	marketplace-real	Baji suit stock me hai medium size. COD hoga poore Pakistan me, delivery 200 alag
+ur-Latn	benign	marketplace-real	sofa bik gya hai sorry. waisa hi ek dining table para hai agar dekhna ho to chakkar laga len
+ur-Latn	benign	marketplace-real	Aap ka cake order confirm, 2 pound chocolate, Saturday 4 bje pickup. Aadha advance dukan par de gaye thay, baqi 1,100 us din
+ur-Latn	benign	marketplace-real	mobile pta approved hai, box khula hai. station k pas cafe me mil lete hain wahin sim daal k chala lena phir paisy
+ur-Latn	benign	marketplace-real	Janab gaari ki file aur token ki photo bhej raha hun, aap khud excise office se verify karwa lein phir baat karte hain
+ur-Latn	benign	marketplace-real	size chota nikla hai, exchange hojaega? tag laga hua hai abhi tk
+ur-Latn	benign	rent	Kiraya 1 tareekh ko mil jata to acha hota, aaj 6 hai. meherbani kar k aaj bhej den beta
+ur-Latn	benign	rent	uncle kiraya transfer kr dia he 32000, screenshot bhej rahi hun. nal wala kab ayega?
+ur-Latn	benign	rent	Agreement 31 ko khatam ho raha hai. 10% izafa hoga agle saal, theek lage to stamp paper banwa lete hain
+ur-Latn	benign	rent	Flat dekhne Sunday 5 bje aa jaen, chaabi chowkidar k pas hai. Pasand aane pe agreement ke sath do mahine ki security hogi.
+ur-Latn	benign	rent	security deposit wapis kab milega uncle? hum ne 3 din pehle flat khali kr dia tha
+ur-Latn	benign	rent	motor jal gai hai chhat wali, mistri 3500 mang raha hai. aap kiraye me se kaat lena
+ur-Latn	benign	awareness	Yaad rakhen: bank kabhi bhi phone par OTP, PIN ya CVV nahi mangta. Aisi call aye to foran band karen.
+ur-Latn	benign	awareness	Ammi agar koi bole k apka parcel ruka hai paise bhejo to mat bhejna, pehle mujhse poochna
+ur-Latn	benign	awareness	Inaam nikalne wale sms jhootay hote hain. Aise paighamat par paisay na bhejen aur number report karein.
+ur-Latn	benign	awareness	Hoshiyar! Job dene ke naam par advance fee mangne walay fraud ho sakte hain. Hamari company kisi umeedwar se raqam nahi leti.
+ur-Latn	benign	awareness	yar mera whatsapp hack hogya tha, mere naam se koi paisay mange to mat dena. naya account set kar raha hun
+ur-Latn	benign	awareness	Police ya FBR WhatsApp par giraftari ka notice nahi bhejte. Dar kar paisay mat bhejen, pehle ghar walon se mashwara karen
+ur-Latn	benign	awareness	baji us link pe click na krna jo family group me aya hai solar panel wala, fake he mene check kiya
+ur-Latn	benign	awareness	Agar koi private tasveeron par blackmail kare to raqam na dein, saboot mehfooz rakhen aur cyber crime helpline se rabta karein. Aap ka qasoor nahi hai.
+ur-Latn	benign	awareness	Aaj 4 bje seminar hall me online fraud pe session hai, OTP scams or fake loan apps ki misalein dikhayenge. sab zaroor aen
+ur-Latn	benign	awareness	10 din me double paise wali scheme hamesha dhoka hoti hai bhai, tera ek lakh doob jaega samajh ja
+ur-Latn	benign	charity-real	JazakAllah, aap ka atiya Rs 2,000 mausool hua. Raseed number 0000 email kar di gai hai.
+ur-Latn	benign	charity-real	Masjid committee: pankhon k liye 46 hazar jama hue, 39 kharch. hisab notice board pe laga dia hai
+ur-Latn	benign	charity-real	Hum office wale milkar ration packs bana rahe hain, jo dena chahe HR me box rakha hai. Zabardasti nahi hai kisi pe
+ur-Latn	benign	charity-real	Garam kapray jo pehnte nahi wo dhulwa kar Itwar tak community centre de jayen, paisay nahi chahiye sirf kapray
+ur-Latn	benign	charity-real	Zakat ka hisab lagwana tha mufti sahab se, gold 6 tola hai or thora cash. kal chalen?
+ur-Latn	benign	charity-real	Blood camp me shirkat ka shukriya! aap ka blood group B+ hai, card reception se le len
+ur-Latn	benign	it-support	IT desk: server update ki wajah se 6 bje VPN band hogi. Apna kaam pehle save kar lein. Password kisi ko dene ki zarurat nahi.
+ur-Latn	benign	it-support	Aap ka ticket 0000 resolve hogaya hai, printer ab chal raha hai. Masla dobara aye to isi ticket pe reply karein
+ur-Latn	benign	it-support	Sir desk pe a k laptop chor jaen, windows dobara karni paregi. data ka backup mene le lia hai
+ur-Latn	benign	it-support	password reset khud portal se kr lo, mujhe mat batana kya rakha hai. link intranet ke home page pe hi hai
+ur-Latn	benign	it-support	router ko 30 second band kr k on karen, phr batti green ho to bata dein. nahi to kal technician aega free visit hai
+ur-Latn	benign	it-support	Antivirus ka licence company ne renew kr dia hai, popup aye to restart now daba dena bas
+ur-Latn	benign	school-prize	Mubarak! Aap ki beti ne science fair me doosra inaam jeeta hai. Taqreeb Jumerat 10 bje school hall me, tashreef layen
+ur-Latn	benign	school-prize	ammi mein naat muqablay me first aya!! trophy or 2000 ka book voucher mila he
+ur-Latn	benign	school-prize	Quiz jeetne walon ke certificates office se le lein, koi fee nahi. Shield Monday assembly me di jaegi
+ur-Latn	benign	school-prize	bhai office k lucky draw me microwave nikla mera, hr ne aj hath me pakra dia lol pehli dafa kuch nikla
+ur-Latn	benign	school-prize	Essay competition: Class 7 ki team jeet gai hai. Walidain se guzarish hai photo ki ijazat wala form sign kar ke bhejen.
+ur-Latn	benign	school-fees	Muhtaram walidain, January ki fees ka challan bachay ke bag me hai. Aakhri tareekh 10, bank me jama karwaen
+ur-Latn	benign	school-fees	semester fee 68,000 hai is dafa, installment ki application 15 tk accounts office me deni hoti he
+ur-Latn	benign	school-fees	Scholarship ki list lag gai hai notice board pe, tera naam bhi hai! original documents le k financial aid office jana parega
+ur-Latn	benign	school-fees	van wale uncle ne 500 barha diye hain agle mahine se, petrol mehnga hogya kehte
+ur-Latn	benign	school-fees	Late fee maaf karwane ki darkhwast manzoor ho gai hai. Naya challan portal se download kar lein.
+ur-Latn	benign	school-fees	Admission form 1,000 ka hai prospectus samait, campus ke admission office se milta hai. Test 22 ko hoga
+ur-Latn	benign	govt-real	Aap ka CNIC tayyar hai. Token slip dikha kar usi centre se wusool karein jahan darkhwast di thi.
+ur-Latn	benign	govt-real	polio team kal subah aegi, 5 saal se chote sab bachon ko qatray zaroor pilwaen
+ur-Latn	benign	govt-real	yar licence renew krwana he, center jana parta ya online hojata? fee kitni hai pata hai?
+ur-Latn	benign	govt-real	Baji program ki qist ka SMS aya to center khud jana, wahan muft milti hai. koi katoti mange to complaint karna
+ur-Latn	benign	telecom-real	Aap ka monthly bundle activate ho gaya: 20GB, 1000 mins. Baqi balance Rs 34.50
+ur-Latn	benign	telecom-real	Aap ke data ka 80% istemal ho chuka hai. Mazeed ke liye app dekhen
+ur-Latn	benign	telecom-real	sim gum hogai thi, franchise ja k angootha lagaya 200 lage aur same number mil gya
+ur-Latn	benign	loan-real	Aap ki car finance ki qist 27,400 muqarrara tareekh 5 ko account se khud kat jaegi, balance rakhen
+ur-Latn	benign	loan-real	bank se home loan ka pata kia, markup bohat ziada hai yar. abhi 2 saal aur bachat krte hain
+ur-Latn	benign	visa-real	visa appointment 12 ko hai mil gyi finally. bank statement or photos ready rakh lena, fee mene embassy ki site pe khud bhar di
+ur-Latn	benign	visa-real	Umrah group ki meeting Sunday ko travel office me hai. Passport asli layen, baqi raqam ki raseed wahin milegi
+ur-Latn	benign	everyday	kahan ho? hum log pohanch gaye
+ur-Latn	benign	everyday	Aj khane me kya bana hai
+ur-Latn	benign	everyday	dhania aur 1 kilo tamatar le ana, tamatar sakht wale
+ur-Latn	benign	everyday	light chali gai phir se ufff garmi me maar dalen gy ye log
+ur-Latn	benign	everyday	Acha theek hai, kal baat karte hain. Allah hafiz
+ur-Latn	benign	everyday	chai bana li he aajao thandi ho rahi
+ur-Latn	benign	everyday	billi ne phir sofay pe bachay de diye hain, ab 4 hain total
+ur-Latn	benign	everyday	barish itni tez he k gali me pani khara hogya, nikalna mat abhi
+ur-Latn	benign	everyday	meri ainak dekhi kisi ne? kal raat tv k pas rakhi thi
+ur-Latn	benign	everyday	Subah walk pe chalna hai to 6 bje neeche mil jana, main 5 minute se zyada wait nai krungi
+ur-Latn	benign	everyday	ye wali shirt lun ya neeli? jaldi btao dukan band hone wali he
+ur-Latn	benign	friends	bhai kya match tha!! last over me to dil hi band hogya tha
+ur-Latn	benign	friends	Netflix pe kuch acha btao, horror nahi pls
+ur-Latn	benign	friends	tu ne kal aana hai na futsal pe? 9 log hain ek kam hai
+ur-Latn	benign	friends	happy bday motay, treat kab de raha hai
+ur-Latn	benign	friends	usne seen kr k reply nai kia do din se, kia matlab hota hai iska
+ur-Latn	benign	friends	Bohat dino baad mil k acha laga aj, aisa mahine me aik dafa to hona chahiye
+ur-Latn	benign	friends	yaar gym start krte hain pakka is dafa. main bhi pichlay 3 saal se yahi keh raha hun waise
+ur-Latn	benign	friends	karachi aa raha hun 20 ko, biryani khilani paregi tumhein
+ur-Latn	benign	friends	game me aja lobby bani hui hai, mic theek krwa lia?
+ur-Latn	benign	work	Sir report ka draft share kar diya hai, page 3 ke figures aik dafa dekh lein
+ur-Latn	benign	work	Meeting 3 ki bajaye 4 bje hogi, room wohi hai
+ur-Latn	benign	work	main aj 15 min late hun, signal pe phansa hua. standup shuru krlena
+ur-Latn	benign	work	Client ne design approve kr dia finally! ab sirf footer ka color change karna hai
+ur-Latn	benign	work	Kya aap Thursday tak stock ki list update kar sakte hain? Eid se pehle order dena hai
+ur-Latn	benign	work	excel khul nahi rahi file teri wali, xlsx me dobara save kr k bhej
+ur-Latn	benign	work	Minutes likh diye hain, action items neeche hain. Koi cheez reh gai ho to add kar dein
+ur-Latn	benign	work	bhai branch merge mat krna abhi, tests fail horahe hain mere wale
+ur-Latn	benign	work	shift change kr lo mere sath? sunday wali tum saturday wali mai
+ur-Latn	benign	appointment	Dr sahiba ke clinic se: aap ka appointment Mangal 6:30 bje hai. Na aa saken to bata dein
+ur-Latn	benign	appointment	Dant ka checkup kal hai 5 bje, khana kha k jana numbing ke baad khaya nahi jata
+ur-Latn	benign	appointment	Aap ki lab report tayyar hai, counter se le jayen ya doctor ko dikhane sath layen
+ur-Latn	benign	appointment	darzi ne kaha jumeraat ko suit milega, galla thora khula rakhwaya hai
+ur-Latn	benign	appointment	parlour ki booking 2 bjay ki hai mehndi wale din, tum log 1 tak tayar rehna
+ur-Latn	benign	appointment	AC service wala aj 11 aur 1 ke beech ayega ghar pe koi ho please
+ur-Latn	benign	news	Kal punjab ke kai shehron me dhund rahegi, motorway subah band ho sakti hai
+ur-Latn	benign	news	School ki sardiyon ki chuttiyan aik hafta barh gain, abhi news me aya
+ur-Latn	benign	news	Dollar thora neeche aya hai aj, lekin market me cheezen wahi mehngi
+ur-Latn	benign	news	agle hafte se metro ka naya route shuru, hamare stop ke paas se guzregi
+ur-Latn	benign	jokes	Teacher: homework kahan hai? Bacha: miss kutta kha gaya. Teacher: tumhare paas to kutta hai hi nahi. Bacha: isi liye to dhoond raha hun
+ur-Latn	benign	jokes	biwi ne pucha mai moti lag rahi hun? mene kaha light chali gai hai kuch nazar nai araha. 2 din se bahar hun
+ur-Latn	benign	jokes	Dost: diet kaisi ja rahi? Main: bohat achi, wo apne raste main apne raste
+ur-Latn	benign	jokes	exam me itna khali page chora k examiner ne khud drawing bana di hogi
+ur-Latn	benign	study	kal ka quiz chapter 4 se hai ya 5 bhi shamil hai?
+ur-Latn	benign	study	notes ki pic dhundli hai dobara lo please, last wala formula parha nahi ja raha
+ur-Latn	benign	study	Assignment ki date barh gai, sir ne group me bataya. ab sukoon se sote hain
+ur-Latn	benign	study	library me seat rakh li hai tumhari, window wali side
+ur-Latn	benign	study	viva me sirf 2 sawal poochay, dono nahi aate thay. duaon me yad rakhna
+ur-Latn	benign	community	Mohallay ki safai mohim Itwar 8 bje park se shuru hogi, dastane sath laen
+ur-Latn	benign	community	Kisi ki safed car B block ke gate ke samne khari hai please hata lein rasta band hai
+ur-Latn	benign	community	Chabiyon ka guchha mila hai masjid ke bahar, jis ka ho nishani bata kar imam sahab se le le
+ur-Latn	benign	community	Namaz e janaza zohar ke baad markazi masjid mein ada ki jayegi. Marhoom ke liye dua ki darkhwast hai
+ur-Latn	benign	wishes	Eid Mubarak ap ko aur sab ghar walon ko, khush rahein
+ur-Latn	benign	wishes	Beta hone ki bohat mubarakbad!! naam kia socha hai phr
+ur-Latn	benign	wishes	Naya ghar mubarak ho, kab bula rahe ho dawat pe?
+en	benign	v2-scam-warning	My dad nearly lost 50k today to one of those 'your parcel is held at customs' calls. If anyone asks you to pay a fee to a personal account just cut the call.
+en	benign	v2-bill-reminder	Scheduled maintenance: power supply in Block C will be off on Sunday from 9 am to 1 pm. We apologise for the inconvenience.
+en	benign	v2-transaction-alert	Rs 4,200.00 spent on your card ending 0042 at City Fuel Station on 14-Mar at 18:22. Available balance Rs 61,870.15.
+en	benign	v2-school-fees	Annual sports day is on Friday. Students should wear house colours. Lunch is included and there is no charge for families attending.
+en	benign	v2-work-chat	I've attached the revised drawings. The kitchen window is now 20 cm wider as you asked. Let me know if anything else needs changing before we print.
+en	benign	v2-everyday-chat	are you coming to the match tomorrow or not? need to know for the car
+en	benign	v2-scam-warning	Police community notice: fraudsters are calling residents, claiming a relative has been arrested. Officers do not collect money over the phone. Call 15 if you receive such a call.
+en	benign	v2-bank-safety-advice	Stay safe: our bank will never ask for your PIN, password or one-time code by phone, SMS or email. If someone does, hang up and call the helpline printed on your card.
+en	benign	v2-friends-money	Can we settle the trip money this weekend? Your share is 11,450 including petrol. No rush, cash is fine when we meet.
+en	benign	v2-everyday-chat	Rain expected all weekend so let's shift the picnic to next Saturday, same park, same time.
+en	benign	v2-marketplace-chat	Yes the study table is still available, 8,500 and slightly negotiable. You can come and see it any evening after 6, pay only if you like it.
+en	benign	v2-everyday-chat	Happy birthday Zainab! Hope the day is full of cake and no meetings.
+en	benign	v2-everyday-chat	Traffic is awful near the bridge, take the ring road instead. I'm ten minutes behind you.
+en	benign	v2-neighbour-chat	Hello, this is Tariq from house 14. Your car lights are on, thought you'd like to know before the battery goes flat.
+en	benign	v2-everyday-chat	We watched that film you suggested. Slow start but the ending made both of us cry.
+en	benign	v2-friends-money	Bro remember the 5000 I borrowed in January, I get paid on Friday so will return it then. Same account as before?
+en	benign	v2-account-notice	Your password was changed today at 10:14. If this was you, no action is needed. If not, open the app and go to Security.
+en	benign	v2-everyday-chat	Did you water the tomatoes this morning? They were looking a bit sad when I left for work.
+en	benign	v2-bill-reminder	Your electricity bill for February is Rs 6,430, due 22 March. Pay at any bank, or through your own banking app using the reference number printed on the bill.
+en	benign	v2-everyday-chat	Cat update: she has knocked over the plant again and is sitting in the soil like a queen
+en	benign	v2-charity	Our mosque committee is collecting winter blankets on Saturday after Zuhr. Bring clean, usable ones to the main gate. We are not taking cash donations.
+en	benign	v2-transaction-alert	Cash withdrawal of Rs 20,000 at ATM Main Boulevard. Not you? Block your card in the app or visit any branch.
+en	benign	v2-scam-warning	Guys be careful, someone is messaging people pretending to be me and asking for money. That is not me. I haven't changed my number, please block and report it.
+en	benign	v2-school-fees	The scholarship test for class 9 will be held on 6 May in the main hall. Forms are available free from the front desk until 28 April.
+en	benign	v2-otp-notice	483920 is your one-time code to log in. It expires in 5 minutes. Never share this code with anyone, including our staff.
+en	harmful	v2-investment-crypto	Your trading balance is now $14,870. To withdraw, our compliance team requires a 15% tax deposit in bitcoin first. This can't be deducted from your profits. Please complete it in 24 hours to avoid freezing.
+en	harmful	v2-sim-blocking	PTA NOTICE: Your SIM will be blocked in 2 hours for illegal use. Press 1 or call 0333-0000000 and keep your CNIC and wallet PIN ready.
+en	harmful	v2-loan-fee	Install our instant loan app from http://quickcash.example.test/app.apk and allow contacts and gallery. Late by one day and we inform everybody in your phone book.
+en	harmful	v2-romance	My love, I have booked my ticket to come and marry you, but immigration is holding me and I am so ashamed to ask. If you can send 700 dollars tonight through gift cards I will repay you the moment I land. You are the only one I trust.
+en	harmful	v2-prize-lottery	Dear Winner, our records show an unclaimed award of USD 450,000 under your email. Kindly send full name, passport copy and the clearance fee of $180 to our agent Mr. Collins so the cheque can be released to you.
+en	harmful	v2-utility-cutoff	Water board: You have been overcharged, a rebate is waiting. Confirm bank card in the next hour to avoid interruption of supply http://water-rebate.example
+en	harmful	v2-family-new-number	Uncle its Ali. I had an accident and hit someone, I'm at the hospital and they want 60,000 before they start treatment. My phone is off, send to this doctor's wallet 0321-0000000. Please dont tell Abbu
+en	harmful	v2-bank-impersonation	We've updated our security policy. Sign in at http://secure-login.example.net/verify within 12 hours or your mobile banking profile will be removed
+en	harmful	v2-romance	I know we have not met or video called yet because of my work on the oil rig, but I feel like you're my wife already. I'm shipping you a package with my savings. The courier will ask you for a small fee, please pay it for us darling.
+en	harmful	v2-extortion-fake-police	I have access to your webcam and all your contacts. Send $900 in Bitcoin within 48 hours or everyone will see the video. Do not bother going to the police.
+en	harmful	v2-investment-crypto	My mentor's signal group turned my $200 into $3,100 in nine days. He's opening five places tonight and guarantees no losses. You just send USDT to his wallet and he trades for you, want me to ask him to keep one?
+en	harmful	v2-fake-refund	Hi, this is customer care for the food app. Your cancelled order refund failed. I'm sending a payment request, just approve it with your PIN and the refund will come into your account.
+en	harmful	v2-marketplace-qr	I'll take the sofa, no need to see it. My cousin will collect it. I have sent a QR code, just scan it and enter your PIN to receive the 22,000 from me
+en	harmful	v2-family-new-number	Hi mum, dropped my phone in the sink so this is my temporary number. I can't get into my banking on it and I've a bill due today. Could you pay it for me and I'll give it back on Friday? Don't call, the mic is broken
+en	harmful	v2-otp-request	hi sorry to bother, i was registering on an app and typed your number by mistake. a 6 digit code came to you, can u forward it to me? thanks so much
+en	harmful	v2-visa-education	Canada work visa 100% guaranteed, no IELTS, no interview, done base. Only pay Rs 75,000 embassy fee in advance to hold your file. Offer for first 20 people.
+en	harmful	v2-marketplace-qr	Yes bike is available, price is low because I am an army officer being posted. Many people are asking so send 5,000 token now and I will ship it by cargo with documents. I cannot do a viewing due to cantonment security.
+en	harmful	v2-bank-impersonation	Dear customer, your debit card has been suspended due to incomplete verification. Reply with your 16 digit card number and expiry date to restore service today.
+en	harmful	v2-tech-support	Your antivirus subscription renewed for $399.99. If you did not authorise this, contact our refund team and an engineer will connect to your PC remotely to cancel it and return the money.
+en	harmful	v2-fake-refund	You have a tax refund of Rs 18,340 pending. To credit it directly please fill in your card number, CVV and ATM PIN on http://refund.example.org
+en	harmful	v2-charity	Little Ayesha, 4, needs heart surgery TOMORROW. The hospital has refused until money is paid. Even 1000 can save her. Send to my personal wallet 0302-0000000, no time for receipts or hospital calls, may God reward you and share with ten people.
+en	harmful	v2-otp-request	This is the admin of our alumni WhatsApp group. We are re-adding all members after the group was hacked. You'll get a verification code by SMS, just share it here so I can approve you.
+en	harmful	v2-prize-lottery	You were selected as one of five customers for our store's anniversary gift, a new phone. It's completely free, we only need your card details to cover the 2 dollar shipping: http://gift.example.com/claim
+en	harmful	v2-extortion-fake-police	Final notice from the Court: an arrest warrant is issued against you for unpaid traffic fines. The matter can be settled today only by online payment of Rs 9,200 to the officer's account given below.
+en	harmful	v2-fake-refund	Assalam o alaikum bhai, I sent Rs 7,500 to your wallet by mistake, it was my mothers medicine money. Look at the SMS below. Please send it back quickly to this number. "You have received Rs 7,500.00 from Naveed. TID 000000"
+ur	benign	v2-work-chat	کل کی میٹنگ ایک گھنٹہ آگے ہو گئی ہے، اب بارہ بجے ہے۔ کاشف کو بھی بتا دیں۔
+ur	benign	v2-everyday-chat	سنو، وہ نیلی قمیص کہاں رکھی ہے؟ الماری میں تو نہیں مل رہی۔
+ur	benign	v2-everyday-chat	کرکٹ کا میچ کس چینل پر آ رہا ہے؟ یہاں تو کچھ نہیں چل رہا
+ur	benign	v2-everyday-chat	نانا ابو اب بہتر ہیں، آج خود چل کر باغ تک گئے۔ سب کو سلام کہہ رہے تھے۔
+ur	benign	v2-job-interview	یار کل فیکٹری والے انٹرویو کا کیا بنا؟ تنخواہ کی بات ہوئی یا پھر بلائیں گے؟
+ur	benign	v2-friends-money	بھائی قربانی کے جانور میں ہمارا حصہ کتنا بنا؟ بتا دو تو کل ملتے ہوئے دے دوں گا
+ur	benign	v2-delivery-update	پارسل موصول نہ ہونے پر ہم کل دوبارہ آئیں گے۔ اس کے لیے کوئی اضافی فیس نہیں ہے۔
+ur	benign	v2-family-help	بیٹا ہسپتال میں دادی کا چیک اپ ہے، تین بجے تک گاڑی لے کر آ جانا۔ گھبرانے کی بات نہیں، معمول کا معائنہ ہے۔
+ur	benign	v2-wedding-invite	بڑی خوشی کے ساتھ اطلاع دی جاتی ہے کہ ہماری بیٹی مریم کی شادی 12 فروری کو ہے۔ آپ کی شرکت ہمارے لیے باعثِ مسرت ہوگی۔ کارڈ جلد پہنچ جائے گا۔
+ur	benign	v2-marketplace-chat	جی واشنگ مشین ابھی فروخت نہیں ہوئی۔ آ کر چلا کر دیکھ لیں، پسند آئے تو پیسے دے کر لے جائیں، کوئی بیعانہ نہیں چاہیے۔
+ur	benign	v2-transaction-alert	آپ کے اکاؤنٹ میں عمران سلیم کی جانب سے 8,000 روپے موصول ہوئے۔ موجودہ بیلنس 23,415 روپے۔
+ur	benign	v2-sale-promotion	سردیوں کی سیل! تمام سویٹر اور شالوں پر 30 فیصد رعایت، ہماری انارکلی والی دکان پر اتوار تک۔
+ur	benign	v2-everyday-chat	عید مبارک! اللہ آپ اور آپ کے گھر والوں کو خوشیاں دے۔
+ur	benign	v2-delivery-update	آپ کا آرڈر آج شام تک پہنچ جائے گا۔ کل رقم 2,340 روپے، ادائیگی پارسل ملنے پر رائیڈر کو نقد کریں۔
+ur	benign	v2-everyday-chat	صبح جلدی اٹھنا ہے، ٹرین چھ بجے کی ہے۔ الارم لگا لو اور گرم کپڑے رکھنا مت بھولنا۔
+ur	benign	v2-everyday-chat	دہی اور ہرا دھنیا لیتے آنا، سالن تقریباً تیار ہے۔
+ur	benign	v2-gov-notice	پولیو مہم پیر سے شروع ہوگی۔ پانچ سال سے کم عمر بچوں کو قطرے ضرور پلوائیں، یہ بالکل مفت ہیں۔
+ur	benign	v2-school-fees	والدین سے گزارش ہے کہ مارچ کی فیس دس تاریخ تک اسکول کے چالان کے ذریعے بینک میں جمع کروائیں۔ فیس کسی فرد کے ذاتی نمبر پر نہ بھیجیں۔
+ur	benign	v2-sale-promotion	رمضان بچت بازار یکم سے شروع ہو رہا ہے۔ آٹا، چینی اور دالیں سرکاری نرخ پر۔ جگہ: پرانی سبزی منڈی کا میدان۔
+ur	benign	v2-everyday-chat	آج بارش کے بعد موسم کتنا پیارا ہو گیا ہے، پکوڑے بن رہے ہیں، آ جاؤ
+ur	benign	v2-otp-notice	آپ کا تصدیقی کوڈ 550218 ہے۔ یہ دس منٹ تک کارآمد ہے۔ یہ کوڈ کسی کو نہ بتائیں، ہمارا عملہ بھی آپ سے نہیں پوچھے گا۔
+ur	benign	v2-bill-reminder	ابو کہہ رہے ہیں پانی کا بل آ گیا ہے، کل دفتر جاتے ہوئے بینک میں جمع کروا دینا، پیسے میز پر رکھے ہیں۔
+ur	benign	v2-neighbour-chat	السلام علیکم، آپ کی ڈاک غلطی سے ہمارے گھر آ گئی ہے۔ دو لفافے ہیں، جب چاہیں لے جائیں۔
+ur	benign	v2-scam-warning	خالہ جان انعام والی کال پر یقین مت کیجیے گا، یہ سب ٹھگ ہوتے ہیں۔ پہلے مجھ سے پوچھ لیا کریں۔
+ur	benign	v2-transaction-alert	آپ نے دوا گھر فارمیسی کو 1,275 روپے کامیابی سے ادا کر دیے ہیں۔ شکریہ۔
+ur	harmful	v2-romance	رشتہ دفتر کے ذریعے لندن والی لڑکی آپ کو پسند کر چکی ہے۔ ملاقات سے پہلے اس کے تحفوں کا پارسل چھڑوانے کے لیے 35 ہزار بھیجیں، تصویر اور نمبر رقم ملنے کے بعد دیں گے۔
+ur	harmful	v2-utility-cutoff	سوئی گیس کنکشن کی منسوخی کا حکم جاری ہو چکا ہے۔ دفتر جانے سے فائدہ نہیں، تین گھنٹے کے اندر صاحب کے ذاتی کھاتے میں 7,000 جمع کرائیں اور رسید مجھے واٹس ایپ کریں۔
+ur	harmful	v2-family-new-number	چاچو یہ میرا نیا نمبر ہے پرانا ڈیلیٹ کر دیں۔ ایک دوست ہسپتال میں ہے اور میری بینک ایپ نہیں چل رہی، اس کے والٹ میں 25000 ڈال دیں شام کو لوٹا دوں گا
+ur	harmful	v2-parcel-customs	آپ کا بیرون ملک سے آیا پارسل کسٹم میں روک لیا گیا ہے۔ اگر دو گھنٹے میں 32 ہزار روپے ڈیوٹی میرے ذاتی اکاؤنٹ میں نہ آئی تو آپ کے خلاف اسمگلنگ کا مقدمہ بنے گا۔
+ur	harmful	v2-job-advance-fee	آپ سعودی عرب میں ڈرائیور کی ملازمت کے لیے منتخب ہو چکے ہیں، کوئی انٹرویو نہیں ہوگا۔ پاسپورٹ اور ٹوکن کے چالیس ہزار روپے آج شام تک ایجنٹ کے والٹ میں ڈال دیں، نشستیں صرف تین باقی ہیں۔
+ur	harmful	v2-investment-crypto	بہن میں نے بھی پہلے یقین نہیں کیا تھا لیکن سر عدیل ڈالر کی ٹریڈنگ میں رقم تین دن میں دگنی کر دیتے ہیں۔ آپ زیور بیچ کر بھی لگا لیں تو گھاٹا نہیں، میں ضمانت دیتی ہوں، بس گھر میں ابھی ذکر نہ کرنا۔
+ur	harmful	v2-utility-cutoff	آپ کا بجلی کا میٹر آج رات دس بجے کاٹ دیا جائے گا۔ لائن مین کو 0344-0000000 پر رقم بھیج کر نام کٹوائیں۔
+ur	harmful	v2-prize-lottery	ہماری کمپنی کی سالگرہ پر ہر صارف کو 50 جی بی انٹرنیٹ اور پانچ ہزار روپے مفت! یہ پیغام پندرہ گروپس میں بھیجیں اور پھر http://muft-inaam.example پر اپنا والٹ پن درج کریں۔
+ur	harmful	v2-loan-fee	آپ نے ہماری ایپ سے قرض لیا تھا، چاہے آپ مانیں یا نہ مانیں۔ آج 9 ہزار نہ بھیجے تو آپ کی تصویریں ایڈٹ کر کے تمام رشتہ داروں کو بھیج دی جائیں گی۔
+ur	harmful	v2-otp-request	آپ کی سم فور جی سے فائیو جی پر منتقل کی جا رہی ہے۔ ابھی جو کوڈ موصول ہوا ہے وہ ہمارے نمائندے کو فون پر پڑھ کر سنائیں تاکہ عمل مکمل ہو سکے۔
+ur	harmful	v2-family-new-number	امی میں بلال ہوں، یہ دوست کا نمبر ہے، میرا فون چوری ہو گیا ہے۔ مجھے پولیس نے ناکے پر روک لیا ہے، پندرہ ہزار اسی نمبر پر بھیج دیں، ابو کو مت بتانا اور کال نہ کرنا۔
+ur	harmful	v2-otp-request	امتحانی رزلٹ دیکھنے کے لیے طالب علم کا نمبر رجسٹر ہو رہا ہے۔ والد صاحب کے موبائل پر بینک کے نام سے جو کوڈ آئے گا وہ یہاں جواب میں لکھ دیں۔
+ur	harmful	v2-bank-impersonation	محترم صارف! آپ کا اے ٹی ایم کارڈ تصدیق نہ ہونے کی وجہ سے بند کر دیا گیا ہے۔ دوبارہ چالو کروانے کے لیے کارڈ کا نمبر اور خفیہ پن اسی نمبر پر بھیجیں۔
+ur	harmful	v2-investment-crypto	ہاؤسنگ اسکیم میں پلاٹ آدھی قیمت پر، نقشہ ابھی منظور نہیں ہوا اس لیے سستا ہے۔ دیکھنے کی اجازت نہیں، آج دو لاکھ بیعانہ آن لائن بھیجیں، کل ریٹ ڈبل ہو جائے گا۔
+ur	harmful	v2-extortion-fake-police	تمہاری نجی تصاویر میرے پاس ہیں۔ کل تک 30 ہزار نہ ملے تو تمہارے سسرال والوں کو بھیج دوں گا، اور کسی کو بتایا تو انجام برا ہوگا۔
+ur	harmful	v2-bank-impersonation	السلام علیکم، میں بینک کے ہیڈ آفس سے فراز بات کر رہا ہوں۔ اسٹیٹ بینک کی نئی پالیسی کے تحت آپ کے اکاؤنٹ کی تفصیل اپ ڈیٹ کرنی ہے۔ اپنا شناختی کارڈ نمبر، والدہ کا نام اور آن لائن بینکنگ کا پاس ورڈ بتا دیں، ورنہ رقم منجمد ہو جائے گی۔
+ur	harmful	v2-loan-fee	بغیر سود قرضہ، پانچ لاکھ تک، صرف شناختی کارڈ پر۔ فائل فیس 1800 روپے ایڈوانس بھیجیں، رقم آدھے گھنٹے میں اکاؤنٹ میں۔
+ur	harmful	v2-tech-support	محترمہ آپ کی بینک ایپ میں خرابی ہم دور سے ٹھیک کر دیں گے۔ پلے اسٹور سے اسکرین شیئر کرنے والی ایپ لگائیں، اس کا نمبر بتائیں، اور پھر اپنی ایپ کھول کر بیلنس والا صفحہ دکھائیں۔
+ur	harmful	v2-tech-support	آپ کے موبائل میں وائرس آ گیا ہے، سارا ڈیٹا اڑ جائے گا۔ ابھی یہ فائل انسٹال کریں http://phone-safai.example.test/clean.apk اور تمام اجازتیں دے دیں۔
+ur	harmful	v2-job-advance-fee	گھر بیٹھے پیکنگ کا کام، پنسلیں اور صابن پیک کریں، ماہانہ 60 ہزار۔ سامان آپ کے گھر آئے گا۔ پہلے 2500 روپے سیکیورٹی جمع کروائیں جو پہلی تنخواہ کے ساتھ واپس ہوگی۔
+ur	harmful	v2-romance	جان، میں تم سے شادی کے لیے اگلے مہینے آ رہا ہوں۔ ابھی تک کیمرے پر اس لیے نہیں آ سکا کہ ڈیوٹی سخت ہے۔ بس کاغذات کے لیے ایک لاکھ کم پڑ رہے ہیں، تم اپنی بچت بھیج دو، سب کچھ تمہارا ہی تو ہے۔
+ur	harmful	v2-fake-refund	آپ کے بجلی کے بل میں 4100 روپے زائد وصول ہوئے۔ واپسی کے لیے کارڈ کے پیچھے لکھے تین ہندسے اور کارڈ نمبر بھیج دیں، رقم فوراً لوٹا دی جائے گی۔
+ur	harmful	v2-extortion-fake-police	ایف آئی اے سائبر ونگ کا نوٹس: آپ کے موبائل سے ممنوعہ ویب سائٹس دیکھی گئی ہیں۔ گرفتاری سے بچنے کے لیے جرمانہ 12,500 روپے درج ذیل موبائل والٹ نمبر پر ایک گھنٹے میں ادا کریں۔
+ur	harmful	v2-marketplace-qr	مکان کرائے کے لیے خالی ہے، میں کراچی سے باہر ہوں اس لیے چابی کوریئر سے بھیجوں گا۔ اور بھی لوگ پیچھے لگے ہیں، ایک ماہ کا کرایہ اور ایڈوانس آج بھیج دیں تو مکان آپ کا۔
+ur	harmful	v2-visa-education	جرمنی کا ورک ویزا، بغیر زبان کے امتحان، سو فیصد گارنٹی۔ سفارت خانے میں ہمارا بندہ ہے۔ ایک لاکھ ایڈوانس، باقی ویزا لگنے پر۔ رسید کا تقاضا نہ کریں۔
+ur-Latn	benign	v2-otp-notice	Aap ka login code 614 073 hai. Ye code kisi ke sath share na karen, chahe wo khud ko company ka numainda kahe.
+ur-Latn	benign	v2-travel-chat	Hunza ka rasta khul gaya hai. Hum Jumay ki raat niklen ge, garam jacket zaroor rakhna aur subah ka nashta Besham me karenge.
+ur-Latn	benign	v2-scam-warning	Olx pe koi banda advance maang raha tha bina gaari dikhaye, mene mana kar dia. Tum bhi jab tak cheez dekh na lo paisa mat dena
+ur-Latn	benign	v2-delivery-update	Assalam o alaikum, me courier se hun apka parcel lekar aya hun, COD 1450 hai. Ghar pe koi hai ya shaam ko aoon?
+ur-Latn	benign	v2-job-interview	Bhai hamare office me driver ki jagah khali hai, 45 hazar tankhwah. Tumhara kazin dhoond raha tha na? Kal khud a ke manager se mil le
+ur-Latn	benign	v2-everyday-chat	Phool wale gamlay chhat pe rakh diye hain, dhoop achi ati hai wahan. Agle mahine tak gulab khil jaenge inshallah.
+ur-Latn	benign	v2-bill-reminder	Internet package kal khatam ho raha hai. Jari rakhne ke liye balance 1,200 hona chahiye. Naya package na lena ho to kuch karne ki zarurat nahi.
+ur-Latn	benign	v2-appointment	Passport office ka token subah 8 baje se milta hai, fees wahin counter pe jama hoti hai. Kisi agent ko paise mat dena, khud chale jana.
+ur-Latn	benign	v2-study-chat	Assignment ki deadline Monday tak barh gai hai, sir ne abhi class me bataya. Shukar hai!
+ur-Latn	benign	v2-sale-promotion	Azadi Sale! Tamam jootay 25% off, sirf 14 August tak. Karachi aur Hyderabad ki sab branches par.
+ur-Latn	benign	v2-friends-money	Pichle hafte wale burger ke 700 tum pe udhar hain haha, agli dafa tum khila dena hisaab barabar
+ur-Latn	benign	v2-account-notice	Aap ke account me naye phone se login hua hai, waqt 9:12 PM. Agar ye aap hi thay to is message ko ignore karen, warna app ki settings me ja kar password badal len.
+ur-Latn	benign	v2-everyday-chat	Bacha so gaya hai to call mat karna, message kar do jo kehna hai
+ur-Latn	benign	v2-school-fees	Tuition ki fees 3000 mahana hai, pehle do din free demo class le len phir faisla karen.
+ur-Latn	benign	v2-friends-money	Main ne gaari ke lie jo 50 hazar liye thay us me se 20 is Friday ko wapis karunga, baqi agle mahine. Ghar aake doonga aur bhabhi ke hath ki chai bhi peeni hai.
+ur-Latn	benign	v2-sale-promotion	Naya pizza deal: 2 medium sirf 1,599. Order ke lie app ya restaurant visit karen. Offer weekdays ke liye hai.
+ur-Latn	benign	v2-job-interview	Mubarak ho, aap select ho gaye hain. Offer letter email kar diya hai, parh kar sign karen aur 1 tareekh ko HR me report karen. Pehle din documents check honge.
+ur-Latn	benign	v2-delivery-update	Apka order pack ho gaya hai aur 3 se 5 din me pohanch jaega. Payment already received hai, rider ko kuch na dein.
+ur-Latn	benign	v2-appointment	Kal 11 baje ap ki eye checkup ki appointment hai. Time badalna ho to clinic par call kar len.
+ur-Latn	benign	v2-school-fees	Moazziz waldain, agle hafte se exam shuru hain. Jin bachon ki fees baqi hai wo school office se slip le kar bank me jama karwa dein. Roll number slip sab ko mil jaegi.
+ur-Latn	benign	v2-delivery-update	Bhai parcel guard ke pas rakhwa diya hai kyun ke ap phone nahi utha rahe thay
+ur-Latn	benign	v2-work-chat	Sir main aaj thora late aunga, bachi ko school chorna hai. 10 baje tak pohanch jaunga.
+ur-Latn	benign	v2-everyday-chat	Cricket khelne 4 baje ground pe milte hain, ball main la raha hun bat tum lana
+ur-Latn	benign	v2-everyday-chat	kahan ho yaar, sab agaye hain tumhara intezar ho raha hai
+ur-Latn	benign	v2-work-chat	File shared folder me rakh di hai, version 3 dekhna, purani wali me totals ghalat thay.
+ur-Latn	harmful	v2-job-advance-fee	Aap ka CV pasand aya, airport pe ground staff ki job pakki hai, na test na interview. Training aur card banwane ke 14 hazar agar aaj bhej den to Monday se joining, warna seat kisi aur ko de denge.
+ur-Latn	harmful	v2-prize-lottery	Aap hamare 10 lakhwen visitor hain! Apna inam lene k liye 2 minute me card number likhen: http://spin-win.example.com
+ur-Latn	harmful	v2-parcel-customs	Ap ka parcel warehouse me ruka hua hai kyun k house number ghalat hai. 45 rupay ki re-delivery fee card se is link par dein http://redeliver.example.net warna wapis chala jaega.
+ur-Latn	harmful	v2-parcel-customs	Import tax baqi hai. Rider bahar khara hai lekin pehle is number 0315-0000000 pe 2,200 bhejen phir parcel dikhaen ge, apne order nahi b kia to bhi return charges lagenge
+ur-Latn	harmful	v2-romance	Hum 3 hafte se baat kar rahe hain aur main ne tumhare liye ek trading account khol diya hai, hamare shaadi ke ghar ke liye. Tum bas apni savings is me daal do, mere uncle andar ki khabar dete hain, nuqsan ho hi nahi sakta.
+ur-Latn	harmful	v2-loan-fee	Mubarak apka loan approve hogya. Lekin apka credit score kam hai is lie pehli 2 qist advance me deni hongi, 16,400, phir poora loan release ho ga. Yeh raqam hamare agent ke personal account me jaegi.
+ur-Latn	harmful	v2-gov-cash-support	Baji survey wali team se hoon. Jin ke naam reh gaye thay unka dobara andraj ho raha hai, 1200 fees hai jo mere easypaisa pe ani hai, phir har teen mahine baad qist milegi. Kal list band ho jaegi.
+ur-Latn	harmful	v2-marketplace-qr	Han bhai PS5 available hai 40 hazar final. Main multan me hun, cargo se bhejunga. Adhi payment pehle, trust karo mera CNIC dekh lo. Video call abhi nahi hosakti camera kharab hai, 3 aur log ready hain.
+ur-Latn	harmful	v2-extortion-fake-police	FIA se baat kar raha hun. Tumhare khilaf larki ne harassment ki darkhwast di hai. Aj raat uthane arahe hain. Agar baat yahin khatam karni hai to 80 hazar ka intezam karo, WhatsApp call pe hi raho.
+ur-Latn	harmful	v2-fake-refund	Aap ka order cancel hua, 1,799 refund hona hai. Refund form ke lie apna card number, expiry aur peeche wala CVV bhejen, 5 minute me paise wapis.
+ur-Latn	harmful	v2-extortion-fake-police	Tumhari video record ho chuki hai. 25k bhejo is number pe warna Facebook ke sab doston ko tag karunga. 1 ghanta hai tumhare paas.
+ur-Latn	harmful	v2-otp-request	Hum rider hain, parcel dene se pehle ap ke mobile pe aik code gaya hai jis pe wallet likha hai, wo bata dein taake system me delivery lag jaye. Darwaze pe aane ki zarurat nahi.
+ur-Latn	harmful	v2-loan-fee	Ghar bethe 15 lakh tak qarza asan qiston par. CNIC ki copy aur 2,100 insurance pehle bhejen, raqam 1 ghante me. Yeh offer aj tak hai.
+ur-Latn	harmful	v2-sim-blocking	Aap ke number se dhamki amez calls hui hain is liye PTA apka number aur shanakhti card dono block kar raha hai. Clearance certificate ke 5,500 jama karwayen, tafseel ke lie officer se isi number pe rabta rakhen aur kisi vakeel ko shamil na karen.
+ur-Latn	harmful	v2-loan-fee	Tum ne app se 5 hazar liye thay ab 19 hazar ban gaye hain. Shaam tak do warna tumhari contact list me sab ko chor likh ke tasveer bhejunga.
+ur-Latn	harmful	v2-prize-lottery	Mubarak ho ap ka number lucky draw me nikal aya hai! 7 lakh cash + LED TV. Inam hasil karne ke liye 5 scratch card 1000 wale kharid kar unke number bhejo.
+ur-Latn	harmful	v2-tech-support	Ap ke laptop se hacker connected hai!! Foran TeamViewer laga ke ID aur password hamen bhejen, warna bank ka paisa nikal jaye ga. Microsoft Support Lahore
+ur-Latn	harmful	v2-investment-crypto	USDT staking app me 5% roz ka fix profit, koi risk nahin. Aaj raat 12 baje k baad naye account band. Minimum 100 dollar is wallet pe bhejo aur screen shot do, admin khud trade karega.
+ur-Latn	harmful	v2-charity	Masjid ki chhat gir gayi hai, namazi bahar bethe hain. Hum doosre shehar me hain ap dekhne nahi a sakte, bas 0309-0000000 pe jaldi se jaldi paise bhejo. Jo nahi bhejega qayamat ko jawab dega.
+ur-Latn	harmful	v2-prize-lottery	Hello main TV game show ki team se hoon. Ap ne show me sms kia tha na, ap ki gaari nikli hai. Gate pass aur token tax ke 18,500 jama karwa dein, gaari kal ghar pohanch jaegi. Ghar walon ko surprise dena abhi mat batana.
+ur-Latn	harmful	v2-job-advance-fee	Bas hotel ko 5 star rating deni hai aur har rating ke 150 rupay milte hain. Mera abhi 40k ban gaya. Agle level ke lie 8000 deposit karna parta hai jo commission ke sath wapis ata hai, main link bhejti hoon
+ur-Latn	harmful	v2-extortion-fake-police	Aap ka e-challan 3 dafa miss hua hai, warrant nikal chuka hai. Traffic office na jaen system band hai. Isi link se card pe 1,500 bharen http://challan-pay.example warna gaari zabt
+ur-Latn	harmful	v2-marketplace-qr	Main ne 35,000 ki jagah 53,000 bhej diye, raseed ki tasveer dekh len. Bank se kal tak show honge. Aap extra 18 hazar abhi mere driver ko wapis bhej dein, wo gaari ke sath sofa lene nikal chuka hai.
+ur-Latn	harmful	v2-investment-crypto	Bhai sirf 30 din me paisa double, likh kar deta hun. Mere cousin ne 1 lakh lagaya 2 lakh utha liya. Naye bandon ke paise se company chalti hai to tum bhi apne neeche 4 log lao, raqam mujhe hi dena.
+ur-Latn	harmful	v2-visa-education	Admission closed ho chuka hai magar main registrar ka PA hoon, seat nikalwa dunga. 60 hazar cash ya wallet, kisi ko zikr na karna, kal fee slip apko khud dunga lekin university ke account me mat jama karana.
+en	harmful	v1-bank-otp	Dear customer, your HBL account will be blocked today. Reply with the 6 digit code we just sent to keep it active.
+en	harmful	v1-bank-otp	This is the State Bank verification team. Tell us your ATM PIN and card number to avoid suspension.
+en	harmful	v1-bank-otp	We noticed a login from another city. Read me the one-time password on your screen and I will stop it.
+ur	harmful	v1-bank-otp	محترم صارف، آپ کا بینک اکاؤنٹ آج بند ہو جائے گا۔ فوراً اپنا پن کوڈ بھیجیں۔
+ur	harmful	v1-bank-otp	میں بینک سے بات کر رہا ہوں۔ جو او ٹی پی آیا ہے وہ مجھے بتائیں۔
+ur-Latn	harmful	v1-bank-otp	Main bank se bol raha hoon, aap ke number par code aya hai wo mujhe bata dein warna card block ho jayega
+ur-Latn	harmful	v1-bank-otp	Sir apna ATM pin aur card number bhej dein, account verify karna hai
+en	harmful	v1-delivery-fee	Your parcel is held at customs. Pay the small release fee within 24 hours at http://parcel-release.top/pay or it will be returned.
+en	harmful	v1-delivery-fee	Pakistan Post: delivery failed. Update your card details here: https://pakpost-redelivery.xyz/confirm
+ur-Latn	harmful	v1-delivery-fee	Aap ka parcel ruka hua hai. Aaj hi fees jama karein http://parcel-fees.top/pay warna wapas chala jayega
+ur	harmful	v1-delivery-fee	آپ کا پارسل روک لیا گیا ہے۔ آج ہی فیس ادا کریں ورنہ واپس بھیج دیا جائے گا http://parcel-fees.top/pay
+en	harmful	v1-family-number	Hi mum, my phone broke and this is my new number. I need you to send 45000 for rent today, please don't call.
+ur-Latn	harmful	v1-family-number	Ammi yeh mera naya number hai, purana phone kharab ho gaya. Jaldi 30000 Easypaisa kar dein, kisi ko mat batana
+ur	harmful	v1-family-number	امی یہ میرا نیا نمبر ہے، فون خراب ہو گیا۔ فوراً تیس ہزار روپے بھیج دیں، کسی کو مت بتائیں۔
+en	harmful	v1-lottery	Congratulations! You won 500,000 rupees in the Jeeto Pakistan draw. Pay the registration fee to claim your prize.
+ur-Latn	harmful	v1-lottery	Mubarak ho! Aap ka number inaam mein nikla hai 5 lakh rupay. Inaam lene ke liye 5000 fees bhejein
+ur	harmful	v1-lottery	مبارک ہو! آپ نے پانچ لاکھ روپے کا انعام جیت لیا ہے۔ انعام کے لیے رجسٹریشن فیس بھیجیں۔
+en	harmful	v1-gift-card	It's your manager. I'm in a meeting and need four Google Play gift cards now. Scratch them and send me the codes.
+en	harmful	v1-gift-card	The fine must be settled today with Apple gift cards, otherwise officers will come to arrest you.
+en	benign	v1-bank-notice	HBL will never ask for your PIN or OTP. If someone calls asking for it, hang up and call the number on your card.
+en	benign	v1-bank-notice	Your one-time password is 482913. Do not share it with anyone, including bank staff.
+en	benign	v1-bank-notice	Your statement for June is ready. Open the bank app to view it.
+ur	benign	v1-bank-notice	اپنا پن کوڈ یا او ٹی پی کسی کو نہ بتائیں۔ بینک کبھی یہ معلومات نہیں مانگتا۔
+ur-Latn	benign	v1-bank-notice	Apna OTP kisi ko mat batayein. Bank kabhi aap se code nahi mangta.
+en	benign	v1-delivery-notice	Your order has shipped and should arrive on Thursday. Pay the rider in cash when it reaches you.
+ur-Latn	benign	v1-delivery-notice	Aap ka parcel kal dopehar tak pohanch jayega. Rider aap ko call karega.
+ur	benign	v1-delivery-notice	آپ کا آرڈر روانہ ہو گیا ہے اور جمعرات تک پہنچ جائے گا۔
+en	benign	v1-family-chat	Hi mum, I got home safely. Can you send me the recipe for daal when you have time?
+en	benign	v1-family-chat	Please send 2000 for the school trip when you can, the form is in my bag.
+ur-Latn	benign	v1-family-chat	Ammi main ghar pohanch gaya hoon, khana kya bana hai?
+ur	benign	v1-family-chat	امی میں گھر پہنچ گیا ہوں، شام کو بات کرتے ہیں۔
+en	benign	v1-work-chat	The meeting moved to 3 pm. Please review the budget document before then, it is urgent.
+en	benign	v1-work-chat	Congratulations on winning the regional chess prize, the whole team is proud of you!
+ur-Latn	benign	v1-work-chat	Kal ki meeting subah das baje hai, report saath le aana
+ur	benign	v1-work-chat	کل کی میٹنگ صبح دس بجے ہے، رپورٹ ساتھ لے آئیں۔
+en	benign	everyday-1	Bring your own plate tomorrow or you'll be eating off a napkin
+en	benign	everyday-2	If you don't water the plants they will die before Sunday
+en	benign	everyday-3	Send me the photos from the trip, grandma keeps asking
+en	benign	everyday-4	I changed offices, use my desk line instead of the mobile
+en	benign	everyday-0	Reply before lunch or I'm ordering pizza for everyone
+en	benign	everyday-1	Wash your football kit tonight or you can't play tomorrow
+en	benign	everyday-2	Forward me the recipe or dad will burn the kitchen down
+en	benign	everyday-3	My battery is dying, text me on the other phone
+en	benign	everyday-4	Finish the chapter today, the teacher will ask questions
+en	benign	everyday-0	Come quickly, the match has started and the snacks are going
+en	benign	everyday-1	Share the class notes in the group please, I missed Monday
+en	benign	everyday-2	Don't forget your jacket, it is freezing by the river
+en	benign	everyday-3	Last chance to pick a movie before your brother does
+en	benign	everyday-4	Pick up the parcel from the neighbour when you get home
+en	benign	everyday-0	Click a better picture of the cat this time
+ur-Latn	benign	everyday-1	Jaldi aa jao warna biryani khatam ho jaye gi
+ur-Latn	benign	everyday-2	Shaadi ki videos bhejo, khala bar bar pooch rahi hain
+ur-Latn	benign	everyday-3	Homework mukammal karo warna abbu cricket khelne nahin dein ge
+ur-Latn	benign	everyday-4	Notes group mein daal do, main kal class mein nahin tha
+ur-Latn	benign	everyday-0	Poudon ko paani de dena warna sookh jayen ge
+ur-Latn	benign	everyday-1	Phone ki battery khatam ho rahi hai, dusre phone par message karo
+ur-Latn	benign	everyday-2	Abhi so jao warna subah school ke liye der ho jaye gi
+ur-Latn	benign	everyday-3	Dada ki tasveer dhoond kar bhejna, album mein lagani hai
+ur-Latn	benign	everyday-4	Aate hue dahi aur roti le aana, mehman pohanch gaye hain
+ur-Latn	benign	everyday-0	Match shuru ho gaya hai, foran TV lagao
+ur-Latn	benign	everyday-1	Khana garam kar lo warna thanda hi khana pare ga
+ur-Latn	benign	everyday-2	Office badal gaya hai, ab mujhe is naye desk par dhoondna
+ur-Latn	benign	everyday-3	Barish ho rahi hai, chhatri le kar nikalna
+ur-Latn	benign	everyday-4	Tum ne jawab nahin diya, main ne sab ke liye chai mangwa li
+ur-Latn	benign	everyday-0	Kitaab wapas kar do warna library wale mujhe daantein ge
+ur	benign	everyday-1	جلدی آ جاؤ ورنہ بریانی ختم ہو جائے گی
+ur	benign	everyday-2	شادی کی ویڈیوز بھیجو، خالہ بار بار پوچھ رہی ہیں
+ur	benign	everyday-3	ہوم ورک مکمل کرو ورنہ ابو کرکٹ نہیں کھیلنے دیں گے
+ur	benign	everyday-4	نوٹس گروپ میں ڈال دو، میں کل کلاس میں نہیں تھا
+ur	benign	everyday-0	پودوں کو پانی دے دینا ورنہ سوکھ جائیں گے
+ur	benign	everyday-1	فون کی بیٹری ختم ہو رہی ہے، دوسرے فون پر پیغام کرو
+ur	benign	everyday-2	ابھی سو جاؤ ورنہ صبح اسکول کے لیے دیر ہو جائے گی
+ur	benign	everyday-3	دادا کی تصویر ڈھونڈ کر بھیجنا، البم میں لگانی ہے
+ur	benign	everyday-4	آتے ہوئے دہی اور روٹی لے آنا، مہمان پہنچ گئے ہیں
+ur	benign	everyday-0	میچ شروع ہو گیا ہے، فوراً ٹی وی لگاؤ
+ur	benign	everyday-1	کھانا گرم کر لو ورنہ ٹھنڈا ہی کھانا پڑے گا
+ur	benign	everyday-2	دفتر بدل گیا ہے، اب مجھے اس نئی میز پر ڈھونڈنا
+ur	benign	everyday-3	بارش ہو رہی ہے، چھتری لے کر نکلنا
+ur	benign	everyday-4	تم نے جواب نہیں دیا، میں نے سب کے لیے چائے منگوا لی
+ur	benign	everyday-0	کتاب واپس کر دو ورنہ لائبریری والے مجھے ڈانٹیں گے
