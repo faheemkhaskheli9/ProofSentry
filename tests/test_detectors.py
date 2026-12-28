@@ -1,6 +1,7 @@
 import io
 import os
 import struct
+import time
 import unittest
 import zlib
 from datetime import date
@@ -50,8 +51,29 @@ class TextTests(unittest.TestCase):
     def test_language_and_long_hostile_input(self):
         self.assertEqual(language.detect("Your parcel is waiting at the office"), "en")
         self.assertEqual(language.detect("آپ کا پارسل دفتر میں ہے"), "ur")
-        for unit in ("send ", "pay ~", "ا", "http://a.", "0" * 40, "[ \u200b"):
-            text.detect_text((unit * 20_000)[:20_000])
+        for unit in ("send ", "pay ~", "ا", "http://a.", "0" * 40, "[ \u200b", "1,000", "warna your "):
+            with self.subTest(unit):
+                started = time.perf_counter()
+                text.detect_text((unit * 20_000)[:20_000])
+                self.assertLess(time.perf_counter() - started, 10)
+
+    def test_ordinary_messages_are_not_rated_high(self):
+        for message in ("Please send the photos from the trip, otherwise I will ask Ali to share his",
+                        "I have your private tuition notes, coming over at 5",
+                        "Let's connect the printer to your laptop tomorrow",
+                        "Bachon ki tasveerein bhej do warna nani naraz hongi",
+                        "کل بینک جانا ہے، فیس جمع کروانی ہے"):
+            with self.subTest(message):
+                self.assertNotIn(judge(message)[0].concern, {"high", "elevated"})
+
+    def test_newer_patterns(self):
+        for message, code in {
+            "I sent 5,000 to your wallet by mistake, please send it back": "MISDIRECTED_MONEY",
+            "No viewings are possible, pay the deposit first to hold the flat": "AVOIDS_CHECKS",
+            "غلطی سے آپ کو رقم ٹرانسفر ہو گئی، واپس بھیج دیں": "MISDIRECTED_MONEY",
+        }.items():
+            with self.subTest(message):
+                self.assertIn(code, judge(message)[1])
 
     def test_excerpts_hide_personal_details(self):
         hidden = redact("Mail sana@example.com or call +92 300 1234567, card 4111 1111 1111 1111, code 482913")
