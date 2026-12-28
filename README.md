@@ -26,7 +26,7 @@ The MVP works locally: checks for text, links and screenshots (including text an
 
 Before a public pilot it still needs:
 
-- Better detection. The rules flag 74% of the harmful holdout examples, below the 80% target. See the [evaluation report](docs/EVALUATION.md).
+- Testing on real messages. Detection meets its targets on invented messages only. See the [evaluation report](docs/EVALUATION.md).
 - An independent benchmark. The current examples are invented and few.
 - Review of the Urdu and Roman Urdu wording by fluent speakers, and of the local help contacts, which stay hidden until reviewed.
 - Legal review of retention, a usability study, and hosting with TLS, encryption at rest and separate database roles.

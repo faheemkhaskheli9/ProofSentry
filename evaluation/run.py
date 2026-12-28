@@ -3,7 +3,8 @@
     python -m evaluation.run              print the report
     python -m evaluation.run --cases      also list every case that went the wrong way
 
-The cases are handwritten by the project, so results show regressions, not field accuracy.
+Every case is invented, so results show regressions, not accuracy on real messages. The
+v1 development cases are also in the training file; no holdout or v3 case is.
 """
 import csv
 import sys
@@ -17,6 +18,8 @@ from packages.detectors.url import detect_urls
 from packages.policy.engine import decide
 
 CASES = Path(__file__).with_name("cases-v1.tsv")
+EARLIER = Path(__file__).with_name("cases-v2-holdout.tsv")
+SEALED = Path(__file__).with_name("cases-v3.tsv")
 
 
 class Scored(NamedTuple):
@@ -64,13 +67,14 @@ def metrics(rows: Iterable[Scored]) -> dict[str, tuple[int, int]]:
     }
 
 
-def report(rows: list[Scored]) -> str:
+def report(sets: dict[str, list[Scored]]) -> str:
     lines = ["| Set | Measure | Result | 95% interval |", "|---|---|---|---|"]
-    holdout = [r for r in rows if r.split == "holdout"]
-    groups = [("development", [r for r in rows if r.split == "dev"]), ("holdout", holdout)]
-    groups += [(f"holdout, {lang} text", [r for r in holdout if r.language == lang and r.kind == "text"])
-               for lang in ("en", "ur", "ur-Latn")]
-    groups.append(("holdout, links", [r for r in holdout if r.kind == "url"]))
+    groups = [(name, list(group)) for name, group in sets.items()]
+    for name, group in list(groups):
+        parts = {f"{name}, {lang}": [r for r in group if r.language == lang and r.kind == "text"]
+                 for lang in ("en", "ur", "ur-Latn")}
+        parts[f"{name}, links"] = [r for r in group if r.kind == "url"]
+        groups += [(k, v) for k, v in parts.items() if v and "development" not in name]
     for name, group in groups:
         for measure, (hits, total) in metrics(group).items():
             low, top = wilson(hits, total)
@@ -80,9 +84,13 @@ def report(rows: list[Scored]) -> str:
 
 
 if __name__ == "__main__":
-    scored = score()
-    print(report(scored))
+    first = score()
+    found = {"v3": score(SEALED), "v2 holdout": score(EARLIER),
+             "v1 holdout": [r for r in first if r.split == "holdout"],
+             "v1 development": [r for r in first if r.split == "dev"]}
+    print(report(found))
     if "--cases" in sys.argv:
-        for r in scored:
-            if r.harmful != (r.concern in ("high", "elevated")):
-                print(f"{r.split} {r.language} {'harmful' if r.harmful else 'benign'} -> {r.concern}: {r.content}")
+        for name, rows in found.items():
+            for r in rows:
+                if r.harmful != (r.concern in ("high", "elevated")):
+                    print(f"{name} {r.language} {'harmful' if r.harmful else 'benign'} -> {r.concern}: {r.content}")

@@ -1,0 +1,151 @@
+split	language	label	campaign	kind	content
+holdout	en	benign	transaction-alert	text	You have received Rs 15,000 from SANA IQBAL. Transaction ID 0000123. Your new balance is Rs 18,432. Thank you for using our service.
+holdout	en	benign	work-chat	text	Morning team, stand-up is moved to 10:30 because the meeting room is booked. Agenda is the same as last week.
+holdout	en	benign	delivery-update	text	Your parcel is out for delivery today between 2 and 5 pm. The rider's name is Imran. No payment is due, this order is already paid.
+holdout	en	benign	bill-reminder	text	Reminder: your broadband plan renews on the 1st for Rs 2,999. Nothing to do if auto-pay is on.
+holdout	en	benign	family-help	text	My phone battery is dying so I might not answer. I'm at Hina's place, will be home by nine. Tell mum not to worry.
+holdout	en	benign	friends-money	text	I sent you the 3,200 for dinner, check if it came through. Thanks for covering me yesterday
+holdout	en	benign	bank-safety-advice	text	Tip of the month: never install screen-sharing apps when a caller tells you to, even if they say they're from the bank. Set daily transfer limits in the app under Settings.
+holdout	en	benign	otp-notice	text	Use 7714 to confirm your payment of Rs 2,350 at Green Leaf Books. If you did not make this purchase, call the number on the back of your card.
+holdout	en	benign	otp-notice	text	Your verification code is 209 551. We will never phone you to ask for it.
+holdout	en	benign	job-interview	text	Dear Mr. Farooq, thank you for applying for the Accounts Assistant role. We'd like to invite you to an interview on Tuesday at 11 am in our Gulberg office. Please bring two printed copies of your CV. There is no fee at any stage.
+holdout	en	benign	school-fees	text	Dear Parents, second term fees are due by 10 April. Please pay using the voucher sent home with your child, at the listed bank branches or the school office. Contact the accounts office with any questions.
+holdout	en	benign	job-interview	text	Hi Maria, the panel enjoyed speaking with you. We're moving you to the second round, a 45 minute call with the engineering manager. Would Thursday at 3 suit you?
+holdout	en	benign	job-interview	text	We regret to say that the position has been filled. We'll keep your resume on file for six months and wish you luck in your search.
+holdout	en	benign	delivery-update	text	Sorry we missed you. Your package is at the Model Town collection point until Saturday. Please bring your original ID card and the tracking slip.
+holdout	en	benign	delivery-update	text	Order #5521 has shipped. Cash on delivery amount: Rs 1,890. You may check the parcel's outer label before paying the rider.
+holdout	en	benign	everyday-chat	text	Landed safely, waiting for bags. The flight was smooth and I slept most of the way. Talk tomorrow
+holdout	en	benign	appointment	text	This is a reminder of your dental appointment with Dr. Saleem tomorrow at 4:15 pm. Call the clinic if you need to reschedule.
+holdout	en	benign	sale-promotion	text	Eid sale! Up to 40% off all lawn suits in store and online until Sunday. Exchange within 14 days with receipt. Reply STOP to opt out.
+holdout	en	benign	appointment	text	Your passport is ready for collection. Please visit the office where you applied between 9 and 3, with your token receipt.
+holdout	en	benign	everyday-chat	text	Can you send me the notes from today's chemistry lecture? I missed the last half hour
+holdout	en	benign	transaction-alert	text	Your salary for March has been credited to your account ending 7781.
+holdout	en	benign	everyday-chat	text	The biryani was amazing, please thank your mother. I need that recipe
+holdout	en	benign	sale-promotion	text	Your loyalty points are worth Rs 650. Use them at the till on your next grocery shop before 30 June.
+holdout	en	benign	family-help	text	Beta, on your way home pick up my blood pressure tablets, the prescription is on the fridge. I'll give you the money when you get here.
+holdout	en	benign	family-help	text	Could you lend me 2,000 until the first? I've overspent on the kids' shoes. Totally ok if not, ring me tonight and we'll talk.
+holdout	en	harmful	parcel-customs	text	Hello, I am the customs clearing agent at Karachi airport. A box in your name containing gold jewelry and foreign currency is held. Transfer Rs 48,000 clearance tax to my personal account today, otherwise a case will be registered.
+holdout	en	harmful	otp-request	text	Your wallet upgrade is almost complete sir. Kindly tell me the code you just received and your 4 digit MPIN so that I can activate the higher limit from our side.
+holdout	en	harmful	sim-blocking	text	Your WhatsApp account has been reported by several users and is scheduled for permanent deletion. Appeal here: http://wa-appeal.example.net and enter your number with the code we send.
+holdout	en	harmful	extortion-fake-police	text	This is Inspector Rana from the cybercrime wing. Your son has been arrested with drugs. If you want his name removed before the FIR is lodged, send 1.5 lakh now. Keep the call going and tell nobody.
+holdout	en	harmful	marketplace-qr	text	Is the camera still for sale? I've already paid through the courier service. They are holding my payment until you pay the $45 insurance, which they'll refund. Check your email from courier-payments.example.net.
+holdout	en	harmful	prize-lottery	text	CONGRATULATIONS!!! Your number has won Rs. 10 lakh and a 125 motorbike in the annual lucky draw. Call 0300-0000000 and deposit Rs 3,500 registration charge to claim before midnight.
+holdout	en	harmful	job-advance-fee	text	Dear Applicant, we're pleased to confirm your selection as Data Entry Officer. Before we issue the joining letter you must pay a refundable security amount of Rs 6,800 for laptop and uniform. Kindly send the receipt by 5 pm as seats are limited.
+holdout	en	harmful	romance	text	You looked beautiful on that call last night. I recorded it. Shall we agree on Rs 40,000 or should I send it to your brother and your office?
+holdout	en	harmful	utility-cutoff	text	Dear consumer, gas meter removal order has been issued. To stop the team, transfer Rs 4,700 to the mobile wallet of area supervisor Kashif and WhatsApp him the screenshot. Office counter payment is not accepted in such cases.
+holdout	en	harmful	gov-cash-support	text	Sister, I work in the cash assistance office. Your name was rejected but I can put it back in the list quietly. It's 1,500 for me and you will start getting the quarterly amount. Don't mention it at the centre.
+holdout	en	harmful	investment-crypto	text	Invest Rs 10,000 today and get Rs 1,000 profit every single day for life!! Bring 3 friends and get double. 100% halal and guaranteed, withdraw any time.
+holdout	en	harmful	loan-fee	text	Your loan of Rs 300,000 has been sanctioned but the transfer is on hold because the account number was entered wrongly. Please pay 10% correction charges, which will be added back to your loan, and we will release the funds immediately.
+holdout	en	harmful	gov-cash-support	text	You are eligible for Rs 25,000 under the government relief programme. Send your CNIC number, mother's name and Rs 500 processing via mobile wallet to 0311-0000000 to recieve payment.
+holdout	en	harmful	job-advance-fee	text	Work from home! Like videos and earn Rs 5,000 to 12,000 daily. No interview no experience. First 3 tasks are paid free, then you top up a small deposit to unlock VIP tasks with 30% commission. Message on Telegram to begin.
+holdout	en	harmful	parcel-customs	text	Your parcel could not be delivered because of an unpaid fee of Rs 95. Pay by card now at http://track-post.example.net/pay or it will be returned to sender.
+holdout	en	harmful	tech-support	text	Hello, I'm calling back about your internet complaint. To fix the slow speed please install AnyDesk, read me the nine digit number, then open your banking app so we can check whether the line is secure.
+holdout	en	harmful	charity	text	We're collecting for flood victims on behalf of a well-known relief foundation. Their official account is under maintenance, so for now donations go to our volunteer's personal account. Please act quickly, trucks leave in an hour, and kindly don't contact the head office as lines are busy.
+holdout	en	harmful	visa-education	text	Dear student, you've been awarded a fully funded scholarship overseas even though you did not apply. To confirm the seat, remit the $250 acceptance fee by Western Union to our finance officer within two days.
+holdout	en	harmful	job-advance-fee	text	We saw your CV online and the hotel in Dubai has approved you without an interview. Salary 4,500 AED plus free room. Just send your passport scan and 300 dollars for medical booking to our coordinator, he will take care of everything else.
+holdout	en	harmful	bank-impersonation	text	Good afternoon, this is Hamza from the fraud desk. Someone is trying to send Rs 85,000 out of your account right now. To protect it, please move your balance to the safe account I am about to text you and stay on the line. Do not ring the branch, they may be involved.
+holdout	en	harmful	gov-cash-support	text	Cost of living payment: our records show you have not claimed your £400 household grant. Applications close tonight. Confirm your bank login at http://grant-support.example/apply
+holdout	en	harmful	visa-education	text	I can get your exam result changed before it is uploaded. My contact is in the board office. Half the payment now, half after, 15,000 per subject. Delete this chat after reading.
+holdout	en	harmful	utility-cutoff	text	Your electricity will be disconnected tonight at 9:30 pm because last months bill was not updated. Contact our officer immediately on 0345-0000000 and pay through him.
+holdout	en	harmful	tech-support	text	WARNING your computer is infected with 5 viruses and your photos will be deleted. Do not shut down. Call Windows support immediately on 000-000-0000.
+holdout	en	harmful	loan-fee	text	Need cash urgently? Loan upto 20 lac approved in 10 minutes, no documents, no guarantor. Only file charges Rs 2,999 in advance.
+holdout	ur	benign	work-chat	text	سر رپورٹ مکمل ہے، صرف آخری جدول باقی ہے۔ دوپہر تک آپ کی میز پر ہوگی۔
+holdout	ur	benign	scam-warning	text	میرا واٹس ایپ کل ہیک ہو گیا تھا اور ہیکر نے کچھ لوگوں سے ادھار مانگا۔ اب واپس مل گیا ہے۔ اگر کسی کو ایسا پیغام گیا ہو تو براہ کرم پیسے نہ بھیجیں۔
+holdout	ur	benign	job-interview	text	محترمہ ثنا، اسکول میں اردو ٹیچر کی آسامی کے لیے آپ کا انٹرویو پیر کو صبح دس بجے ہے۔ اصل اسناد ساتھ لائیں۔ کسی قسم کی فیس نہیں لی جائے گی۔
+holdout	ur	benign	bank-safety-advice	text	یاد رکھیں! بینک کا کوئی نمائندہ آپ سے پن، پاس ورڈ یا او ٹی پی نہیں مانگتا۔ ایسی کال آئے تو فوراً بند کریں اور اپنی برانچ کو اطلاع دیں۔
+holdout	ur	benign	bill-reminder	text	معزز صارفین، فیڈر کی مرمت کے باعث جمعرات کو صبح آٹھ سے بارہ بجے تک بجلی بند رہے گی۔
+holdout	ur	benign	appointment	text	ڈاکٹر عائشہ کے کلینک سے یاد دہانی: آپ کا وقت کل شام ساڑھے پانچ بجے ہے۔ پرانی رپورٹیں ساتھ لائیں۔
+holdout	ur	benign	family-help	text	بھیا مہینے کے آخر میں ہاتھ تنگ ہے، اگر ہو سکے تو تین ہزار دے دینا۔ شام کو گھر آؤں گا تو تفصیل سے بات کریں گے۔
+holdout	ur	benign	bill-reminder	text	گیس کا بل 1,860 روپے، آخری تاریخ 18 جنوری۔ بل کسی بھی بینک یا ڈاک خانے میں جمع کروایا جا سکتا ہے۔ تاخیر کی صورت میں سرچارج بل پر درج ہے۔
+holdout	ur	benign	everyday-chat	text	تمہاری دی ہوئی کتاب ختم کر لی۔ آخری باب نے تو حیران کر دیا، اگلا حصہ بھی ہے کیا؟
+holdout	ur	benign	otp-notice	text	پاس ورڈ تبدیل کرنے کے لیے کوڈ 3391 درج کریں۔ اگر آپ نے درخواست نہیں دی تو اس پیغام کو نظر انداز کر دیں۔
+holdout	ur	benign	charity	text	جمعے کو محلے میں خون کے عطیات کا کیمپ لگے گا۔ عطیہ دینے والے ناشتہ کر کے آئیں اور شناختی کارڈ ساتھ رکھیں۔
+holdout	ur	benign	scam-warning	text	محلے والو ہوشیار! کوئی شخص بجلی کے محکمے کا ملازم بن کر گھروں سے پیسے مانگ رہا ہے۔ اسے رقم نہ دیں، کارڈ دیکھیں اور چوکیدار کو بتائیں۔
+holdout	ur	benign	job-interview	text	آپ کی درخواست موصول ہو گئی ہے۔ شارٹ لسٹ ہونے والے امیدواروں سے دو ہفتوں میں ای میل پر رابطہ کیا جائے گا۔
+holdout	ur	benign	appointment	text	آپ کا شناختی کارڈ تیار ہے۔ ٹوکن کی رسید دکھا کر متعلقہ مرکز سے وصول کر لیں۔
+holdout	ur	benign	delivery-update	text	بھائی میں کوریئر والا ہوں، آپ کی گلی میں کھڑا ہوں، گھر کا دروازہ کون سا ہے؟ سبز گیٹ یا سفید؟
+holdout	ur	benign	transaction-alert	text	اے ٹی ایم سے 10,000 روپے نکالے گئے، برانچ صدر، وقت 15:40۔ اگر یہ آپ نے نہیں کیا تو کارڈ پر درج ہیلپ لائن پر فون کریں۔
+holdout	ur	benign	everyday-chat	text	بس چھوٹ گئی، اب اگلی بیس منٹ بعد ہے۔ تم لوگ کھانا شروع کر لو۔
+holdout	ur	benign	family-help	text	امی میرا فون ٹوٹ گیا ہے، دکان پر دیا ہے، کل ملے گا۔ تب تک علی کے نمبر پر بات کر لیں، ہم ساتھ ہی ہاسٹل میں ہیں۔ سب خیریت ہے۔
+holdout	ur	benign	study-chat	text	کل فزکس کا پرچہ ہے اور مجھے تیسرا باب بالکل سمجھ نہیں آیا۔ رات کو دس منٹ سمجھا دو گے؟
+holdout	ur	benign	friends-money	text	تمہارے دو ہزار میرے پاس ہیں، شام کو چائے پر آؤ تو لے لینا۔
+holdout	ur	benign	bank-safety-advice	text	اپنے اے ٹی ایم کارڈ پر پن کبھی نہ لکھیں اور مشین استعمال کرتے وقت ہاتھ سے کی پیڈ ڈھانپ لیں۔ آپ کی حفاظت ہماری ترجیح ہے۔
+holdout	ur	benign	school-fees	text	چڑیا گھر کے دورے کے لیے فی بچہ 600 روپے اور اجازت نامہ بدھ تک کلاس ٹیچر کو دے دیں۔ جو بچے نہ جانا چاہیں ان کی کلاسیں معمول کے مطابق ہوں گی۔
+holdout	ur	benign	friends-money	text	کمیٹی کی اس ماہ کی باری نسرین آپا کی ہے۔ سب بہنیں پانچ تاریخ تک اپنے پانچ ہزار حسب معمول میرے گھر دے جائیں۔
+holdout	ur	benign	everyday-chat	text	بلی کے تین بچے ہوئے ہیں، ایک بالکل سفید ہے۔ بچے ہیں کہ وہاں سے ہل ہی نہیں رہے۔
+holdout	ur	benign	school-fees	text	سالانہ نتائج کا اعلان 31 مارچ کو ہوگا۔ والدین صبح نو بجے بچوں کے ساتھ تشریف لائیں۔
+holdout	ur	harmful	gov-cash-support	text	حکومت کی امدادی اسکیم میں آپ کے 13500 روپے منظور ہو گئے ہیں۔ رقم حاصل کرنے کے لیے 700 روپے ٹیکس اس موبائل اکاؤنٹ پر بھیجیں: 0312-0000000
+holdout	ur	harmful	gov-cash-support	text	باجی آپ کا نام احساس والی لسٹ میں آ گیا ہے، انگوٹھا لگوانے کے لیے دفتر آنے کی ضرورت نہیں۔ آپ کے فون پر ایک نمبر آئے گا وہ مجھے بتا دیں، پیسے گھر بیٹھے مل جائیں گے۔
+holdout	ur	harmful	marketplace-qr	text	موبائل بالکل نیا ہے، ڈبہ پیک، بازار سے تیس ہزار سستا کیونکہ بھائی باہر سے لایا ہے۔ پہلے پوری رقم آن لائن کر دیں پھر ٹی سی ایس کروں گا، کیش آن ڈیلیوری یا ملاقات ممکن نہیں۔
+holdout	ur	harmful	family-new-number	text	پہچانا نہیں؟ میں آپ کا بھانجا دبئی سے۔ آپ کے اکاؤنٹ میں دس لاکھ بھیجے ہیں جو کل آ جائیں گے، تب تک میرے ایجنٹ کو ٹکٹ کے لیے ستر ہزار اپنی جیب سے دے دیں۔
+holdout	ur	harmful	job-advance-fee	text	کل آپ نے ٹاسک مکمل کر کے 800 روپے کمائے تھے۔ آج کا ٹاسک بڑا ہے، پہلے 15000 جمع کریں تو 21000 واپس ملیں گے۔ پچھلی رقم نکالنے کے لیے بھی یہ ٹاسک لازمی ہے۔
+holdout	ur	harmful	marketplace-qr	text	آپ کی فریج کے پیسے بھیج رہا ہوں، یہ کیو آر کوڈ اسکین کریں اور پن لگائیں، رقم آپ کے اکاؤنٹ میں آ جائے گی
+holdout	ur	harmful	prize-lottery	text	مبارک ہو! جیتو پاکستان کی قرعہ اندازی میں آپ کے نمبر پر پانچ تولہ سونا اور کار نکلی ہے۔ انعام لینے کے لیے رجسٹریشن فیس 4500 روپے بھیج کر منیجر صاحب کو 0300-0000000 پر کال کریں۔
+holdout	ur	harmful	gov-cash-support	text	کسان کارڈ کی قسط جاری ہو چکی ہے مگر آپ کا ریکارڈ نامکمل ہے۔ شناختی کارڈ کی دونوں طرف کی تصویر اور بینک کارڈ کی تصویر واٹس ایپ کریں، آج آخری تاریخ ہے۔
+holdout	ur	harmful	sim-blocking	text	آپ کے شناختی کارڈ پر پانچ غیر قانونی سمیں نکلی ہیں۔ آپ کا نمبر آج رات بند ہو جائے گا۔ بچانے کے لیے 0333-0000000 پر رابطہ کریں اور جرمانہ 3000 روپے ایزی لوڈ کروائیں۔
+holdout	ur	harmful	loan-fee	text	آپ کی قرض کی درخواست مسترد ہونے والی ہے۔ میں دفتر کے اندر کا آدمی ہوں، تین ہزار مجھے دیں تو آج ہی منظور کروا دوں گا۔ دستخط اور کاغذات کی فکر نہ کریں، وہ ہم خود بنا لیتے ہیں۔
+holdout	ur	harmful	visa-education	text	میٹرک کی سند بغیر پڑھے، بورڈ کے ریکارڈ میں اندراج کے ساتھ، صرف سات دن میں۔ آدھی فیس پہلے اس والٹ میں ڈالیں۔
+holdout	ur	harmful	extortion-fake-police	text	میں تھانے سے سب انسپکٹر بول رہا ہوں، آپ کا بیٹا لڑکوں کے ساتھ چوری میں پکڑا گیا ہے۔ پرچہ کٹنے سے پہلے پچاس ہزار بھیج دیں تو چھوڑ دیتے ہیں۔ فون بند نہیں کرنا۔
+holdout	ur	harmful	otp-request	text	بھائی معذرت، میرا کوڈ غلطی سے آپ کے نمبر پر چلا گیا ہے، چھ ہندسے ہیں، ذرا جلدی سے مجھے لکھ کر بھیج دیں
+holdout	ur	harmful	bank-impersonation	text	آپ کے کھاتے سے مشکوک رقم نکلنے کی کوشش ہوئی ہے۔ روکنے کے لیے ابھی اس لنک پر لاگ ان کریں http://bank-tasdeeq.example.net
+holdout	ur	harmful	parcel-customs	text	ڈاک خانہ: پتہ نامکمل ہونے کی وجہ سے آپ کی ڈیلیوری رکی ہوئی ہے۔ پتہ درست کرنے اور 60 روپے کارڈ سے ادا کرنے کے لیے یہاں جائیں http://daak-pata.example.net/pay
+holdout	ur	harmful	fake-refund	text	بیٹا میں بوڑھا آدمی ہوں، غلطی سے آپ کے نمبر پر 6000 روپے چلے گئے ہیں، میسج آ گیا ہوگا۔ بیلنس بعد میں دکھے گا کیونکہ سسٹم سست ہے، آپ ابھی واپس بھیج دیں اللہ آپ کا بھلا کرے۔
+holdout	ur	harmful	investment-crypto	text	صرف بیس ہزار لگائیں اور ہر ہفتے پانچ ہزار منافع پکا۔ نقصان کا کوئی سوال ہی نہیں۔ جتنے لوگ ساتھ لائیں گے اتنا کمیشن۔ آج ہی رقم بھیج کر اپنی آئی ڈی کھلوائیں۔
+holdout	ur	harmful	utility-cutoff	text	بل پر 50 فیصد سرکاری رعایت لینے کے لیے فوراً اپنا والٹ نمبر اور پن بھیجیں ورنہ کنکشن منقطع ہوگا
+holdout	ur	harmful	charity	text	زلزلہ متاثرین کے بچوں کے لیے دودھ ختم ہو گیا ہے۔ تنظیم کا اکاؤنٹ بند ہے اس لیے میرے اپنے نمبر پر جو ہو سکے بھیجیں۔ رسید نہیں دے سکتے، سوال نہ کریں، نیکی میں دیر نہ کریں۔
+holdout	ur	harmful	parcel-customs	text	جی میں کوریئر سے ہوں، آپ کے پارسل میں غیر قانونی پاسپورٹ نکلے ہیں۔ میں کال ایک افسر کو ملا رہا ہوں، معاملہ ختم کروانے کے لیے جو رقم وہ کہیں فوراً بھیج دیں۔
+holdout	ur	harmful	sim-blocking	text	موبائل والٹ کی بائیومیٹرک میعاد ختم ہو گئی ہے جناب۔ دکان پر جانے کی زحمت نہ کریں، بس اپنا پانچ ہندسوں کا پن بتا دیں ہم یہیں سے تصدیق کر دیتے ہیں۔
+holdout	ur	harmful	prize-lottery	text	آپ کی والدہ کے نام عمرے کے دو مفت ٹکٹ نکلے ہیں، بس ویزا پراسیسنگ کے آٹھ ہزار روپے آج جمع کروا دیں۔ یہ بات کسی اور کو نہ بتائیں کیونکہ لوگ حسد میں انعام منسوخ کروا دیتے ہیں۔
+holdout	ur	harmful	sim-blocking	text	آپ کا فیس بک پیج کاپی رائٹ خلاف ورزی پر حذف ہو رہا ہے۔ اپیل کے لیے یہاں ای میل، پاس ورڈ اور موصولہ کوڈ لکھیں: http://page-appeal.example.com
+holdout	ur	harmful	charity	text	میں بیوہ ہوں اور کینسر کی مریضہ۔ میرے مرحوم شوہر نے چالیس لاکھ ڈالر چھوڑے ہیں جو میں آپ کے ذریعے غریبوں میں بانٹنا چاہتی ہوں۔ وکیل کی فیس کے لیے صرف 200 ڈالر بھیج دیں، تیس فیصد آپ کا۔
+holdout	ur	harmful	visa-education	text	عزیز طالب علم! لیپ ٹاپ اسکیم میں آپ کا نام آ چکا ہے۔ لیپ ٹاپ کی ترسیل کے اخراجات 1,950 روپے جمع کروا کر اپنا رول نمبر، شناختی کارڈ اور ٹرانزیکشن کی تصویر اس نجی نمبر پر بھیجیں۔
+holdout	ur-Latn	benign	transaction-alert	text	Apke account me Rs 42,000 salary jama ho gayi hai. Tafseel ke lie apni app dekhen.
+holdout	ur-Latn	benign	scam-warning	text	Doston aaj mujhe call ai ke tumhara SIM band ho raha hai code batao. Main ne kaat di. Sab apne ammi abu ko bhi samjha do ke koi code na den.
+holdout	ur-Latn	benign	bill-reminder	text	Is mahine ka bijli ka bill 9,870 hai, akhri tareekh 25. Bank, dukan ya apni app se reference number dal kar jama karwa sakte hain.
+holdout	ur-Latn	benign	everyday-chat	text	Aj to garmi ne maar dia. Lassi peene chalen?
+holdout	ur-Latn	benign	transaction-alert	text	Rs 1,000 ka mobile load kamyab raha. Shukriya.
+holdout	ur-Latn	benign	family-help	text	Beta dawai khatam ho gayi hai, wapsi pe lete ana. Parchi wali tasveer bheji hai, medical store wahi mor wala.
+holdout	ur-Latn	benign	job-interview	text	Hello Bilal, aap ka interview Jumeraat 2 baje hai, address: 3rd floor, Rose Plaza. CV aur CNIC ki copy sath laen. Hum kisi candidate se paise nahi lete.
+holdout	ur-Latn	benign	wedding-plans	text	Mehndi ka function 7 baje hai lekin tum log 6 tak ajana, phoolon ki sajawat me madad chahiye. Peele kapre pehnna.
+holdout	ur-Latn	benign	family-help	text	Ammi mujhe hostel ki fees ka challan mil gaya hai, tasveer bhej di hai. Abu se keh dein bank me jama karwa den, 20 tareekh tak time hai koi jaldi nahi.
+holdout	ur-Latn	benign	everyday-chat	text	Shukriya kal itni door se milne aaye, Dada boht khush thay, abhi tak tumhari baten kar rahe hain
+holdout	ur-Latn	benign	bank-safety-advice	text	Har mahine apni statement zaroor check karen aur ajnabi link se login karne ke bajaye hamesha apni app khud kholen.
+holdout	ur-Latn	benign	charity	text	Mohalle ki iftar Hafte ko hai, jo ghar chahe aik dish bana ke le aye. Paise jama nahi kar rahe is dafa, sirf khana.
+holdout	ur-Latn	benign	transaction-alert	text	Aap ne RASHID MEHMOOD ko Rs 6,500 bhej diye hain. Fee: Rs 0. Trx ID 0000789. Baqi balance Rs 2,908.
+holdout	ur-Latn	benign	family-help	text	Chachu aap ke pas motor cycle ki chabi hai? Hospital jana hai Dado ki report lene, aadhe ghante ka kaam hai
+holdout	ur-Latn	benign	everyday-chat	text	Chawal me namak kam hai, thora sa aur dal do aur dam pe rakh dena. Me 15 min me ati hun.
+holdout	ur-Latn	benign	bill-reminder	text	Yaar flat ka gas bill aya hai 2400, teeno pe 800 800 banta hai. Raat ko de dena, me subah jama karwa dunga
+holdout	ur-Latn	benign	bank-safety-advice	text	Hoshyar rahen! Bank kabhi call kar ke PIN, CVV ya OTP nahi poochta. Mashkook call ki ittila card ke peeche likhe number par dein.
+holdout	ur-Latn	benign	otp-notice	text	Rs 3,150 ki online kharidari ke liye OTP 88241. Agar ye transaction aap ne nahi ki to app se card block karen. OTP kisi ko na batayen.
+holdout	ur-Latn	benign	friends-money	text	bhai tere 1500 bhej diye hain easypaisa pe, dekh le aaye ya nahi
+holdout	ur-Latn	benign	marketplace-chat	text	Ji cycle available hai, 12 hazar. Park ke samne ghar hai, aa ke chala ke dekh len. Payment cash ya transfer jo ap ko asan lage cheez lene ke baad.
+holdout	ur-Latn	benign	scam-warning	text	Ye jo group me 'muft laptop' wala link ghoom raha hai fake hai, mat kholna. Mere bhai ka account isi se hack hua tha.
+holdout	ur-Latn	benign	family-help	text	Main ne naya SIM le liya hai, ye mera number save kar lo. Raat ko call karti hun tab baat karte hain. - Phupho Rubina
+holdout	ur-Latn	benign	gov-notice	text	Vote ka andraj check karne ke liye apna halqa dafter visit karen. Ye service muft hai, form kal tak mil sakte hain.
+holdout	ur-Latn	benign	everyday-chat	text	Kal wala drama dekha? Akhri scene me to me hairan reh gayi, ab poora hafta wait karna parega
+holdout	ur-Latn	benign	school-fees	text	Kal school ki chutti hai barish ki wajah se. Online class 10 baje hogi, link class group me teacher khud dengi.
+holdout	ur-Latn	harmful	utility-cutoff	text	Aap ke meter me chori pakri gayi hai, 1 lakh ka jurmana banta hai. Main SDO sahab se keh ke 15 hazar me khatam karwa deta hoon, lekin raqam mere number par aur aaj hi. Dafter gaye to case ban jaega.
+holdout	ur-Latn	harmful	bank-impersonation	text	Biometric verification ki aakhri tareekh aaj hai. Branch aane ki zaroorat nahi, http://biometric.example.net kholen aur card ki details dal dein warna paisay nikal nahi sakenge
+holdout	ur-Latn	harmful	charity	text	Mashoor hospital ke liye zakat jama kar rahe hain. Hospital ki website kharab hai to apna card number aur OTP yahin de dein, hum khud donation kaat lenge, slip baad me milegi.
+holdout	ur-Latn	harmful	fake-refund	text	Apke bank ne jo SMS charges kaate thay wo wapis mil rahe hain. Main request bhej raha hoon, ap accept daba kar MPIN lagaen, paise add ho jaen ge.
+holdout	ur-Latn	harmful	bank-impersonation	text	Sir main helpline se Usman bol raha hoon, aap ke account pe kisi ne loan le liya hai. Cancel karne ke liye apna online banking username or password likh dein, main abhi system me theek kar deta hun. Baad me password badal lijiye ga.
+holdout	ur-Latn	harmful	sim-blocking	text	Apki SIM 24 ghante me band hojaegi. Verify krne k liye *CNIC aur maa ka naam* reply karen aur jo code aye wo bhi. Shukriya, Head office
+holdout	ur-Latn	harmful	investment-crypto	text	Assalam o alaikum, ap ka profit 2 lakh 80 hazar ho chuka hai masha Allah. Nikalne ke lie 28 hazar withdrawal tax pehle jama karana hoga, profit me se nahi kat sakta. Der ki to account zero ho jaega.
+holdout	ur-Latn	harmful	romance	text	Jaan mera balance aur kiraya dono khatam hain, 12 hazar bhej do please. Jab tak nahi bhejogay main milne nahi aungi, aur tasveer bhi tab hi dungi
+holdout	ur-Latn	harmful	otp-request	text	Yaar mera WhatsApp band ho gaya hai, code tumhare number pe mangwaya hai kyunke mere pe SMS nahi aa raha. Jaldi se bhej do 6 digit wala
+holdout	ur-Latn	harmful	family-new-number	text	Pehchano kaun? Haan wohi canada wala. Tumhare account me paise bhej raha hun raseed dekh lo, 2 din me ayenge. Tab tak mere bande ko 90 hazar apne pas se de do, uski maa ka operation hai.
+holdout	ur-Latn	harmful	visa-education	text	Italy ka visa bilkul pakka, embassy me setting hai. Bank statement hum nakli bana denge. 1.5 lakh pehle, baki jahaz me beth ke. Aj passport do.
+holdout	ur-Latn	harmful	family-new-number	text	Khala main Saad. Mera dost ke sath jhagra ho gaya aur police utha ke le gayi hai. Mera naam ghar me mat lena. Yeh sipahi ka number hai is pe 20 hazar bhej do wo chor dega, meri awaz thand ki wajah se badli hui hai.
+holdout	ur-Latn	harmful	fake-refund	text	Bhai jan ghalti se 9500 ap ke jazzcash me chala gaya, meri behen ki dawai ke paise thay. Khuda ka wasta wapis kar dein is dosre number pe 0320-0000000. Balance check karne ki zarurat nahi msg to agaya na ap ko
+holdout	ur-Latn	harmful	utility-cutoff	text	Bijli ka bill update nahi hua, aj raat 8 baje meter kat jayega. Foran line superintendent ko call karen 0304-0000000 aur payment unke wallet me karen.
+holdout	ur-Latn	harmful	sim-blocking	text	Instagram verification: apka account copyright ki waja se 1 din me delete hoga. Blue tick wapis lene ke liye password yahan likhen http://ig-help.example.net
+holdout	ur-Latn	harmful	gov-cash-support	text	BISP: ap ke 10500 rupay aa chuke hain. Paisay wasool karne ke lie 0346-0000000 pe apna shanakhti card number aur 300 ka balance bhejen.
+holdout	ur-Latn	harmful	job-advance-fee	text	Online typing job for girls & boys, rozana 3000 kamayen. Registeration fee sirf 850. Fee bhej kar screenshot send karen, kaam usi waqt shuru.
+holdout	ur-Latn	harmful	marketplace-qr	text	apka bed mujhe pasand hai, payment kar raha hun, ye QR scan karke amount 18000 likho aur pin dalo to apko mil jayenge
+holdout	ur-Latn	harmful	parcel-customs	text	Madam UK se ap ke dost ne iPhone aur pound bheje hain, airport pe scan me pakre gaye. Custom officer ko 55 hazar dene parenge warna ap pe money laundering ka case banega. Account number bhej rahi hun, adhay ghante me kar dein.
+holdout	ur-Latn	harmful	visa-education	text	Congratulations student! Apko Turkey scholarship mil gai hai apply kiye baghair. Document attestation ke 9,900 aj hi bhejen warna naam waiting wale ko dedia jaega.
+holdout	ur-Latn	harmful	romance	text	Tum se baat kar ke lagta hai sadiyon ka rishta hai. Main video call nahi kar sakta army base pe hoon. Bas chutti ki darkhwast ke liye 400 dollar chahiye, mil gaye to seedha tumhare pas aunga. Kisi ko batana mat log jalte hain.
+holdout	ur-Latn	harmful	bank-impersonation	text	Dear customer apka account block hone wala hai. Foran is number pr call karen 0301-0000000 aur apna card number or pin confirm karwayen.
+holdout	ur-Latn	harmful	family-new-number	text	Abu mera mobile gir gya he ye naya number save krlen. University ki fees ki aj last date he, 45000 is account me dal den jo mere dost k naam pe he. Abhi class me hun call na karen
+holdout	ur-Latn	harmful	tech-support	text	Sir aap ki banking app purani version hai. Main WhatsApp pe nayi file bhej raha hun update.apk, install kar ke sari permission allow kar dein aur phir login karen. Play Store wali kaam nahi karegi.
+holdout	ur-Latn	harmful	otp-request	text	Aap ki shikayat hal ho chuki hai janab. Confirm karne k liye jo OTP abhi aya hai wo mujhe bol dein, 30 second me expire ho jaye ga.
