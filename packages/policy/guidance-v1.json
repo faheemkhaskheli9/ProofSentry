@@ -1,0 +1,432 @@
+{
+  "version": "guidance-1",
+  "review": {
+    "en": "author_reviewed",
+    "ur": "pending_human_review",
+    "ur-Latn": "pending_human_review"
+  },
+  "concerns": {
+    "high": {
+      "en": "High concern: strong warning signs",
+      "ur": "زیادہ تشویش: خطرے کی واضح علامات",
+      "ur-Latn": "Zyada tashweesh: khatre ki wazeh alamaat"
+    },
+    "elevated": {
+      "en": "Elevated concern: some warning signs",
+      "ur": "تشویش: خطرے کی کچھ علامات",
+      "ur-Latn": "Tashweesh: khatre ki kuch alamaat"
+    },
+    "limited": {
+      "en": "Limited concern: few warning signs found",
+      "ur": "محدود تشویش: خطرے کی کم علامات ملیں",
+      "ur-Latn": "Mehdood tashweesh: khatre ki kam alamaat mileen"
+    },
+    "inconclusive": {
+      "en": "Inconclusive: we could not check enough",
+      "ur": "غیر حتمی: ہم کافی جانچ نہیں کر سکے",
+      "ur-Latn": "Ghair hatmi: hum kaafi jaanch nahin kar sake"
+    }
+  },
+  "concern_notes": {
+    "high": {
+      "en": "Pause before you act. This is a pattern match, not proof of fraud.",
+      "ur": "کچھ کرنے سے پہلے رکیں۔ یہ مشابہت ہے، دھوکے کا ثبوت نہیں۔",
+      "ur-Latn": "Kuch karne se pehle rukein. Yeh mushabehat hai, dhoke ka saboot nahin."
+    },
+    "elevated": {
+      "en": "Check independently before you act. This is a pattern match, not proof of fraud.",
+      "ur": "کچھ کرنے سے پہلے خود تصدیق کریں۔ یہ مشابہت ہے، دھوکے کا ثبوت نہیں۔",
+      "ur-Latn": "Kuch karne se pehle khud tasdeeq karein. Yeh mushabehat hai, dhoke ka saboot nahin."
+    },
+    "limited": {
+      "en": "This does not mean the message is safe. New or unusual scams can be missed.",
+      "ur": "اس کا مطلب یہ نہیں کہ پیغام محفوظ ہے۔ نئے فراڈ نظر انداز ہو سکتے ہیں۔",
+      "ur-Latn": "Is ka matlab yeh nahin ke paigham mehfooz hai. Naye fraud nazar andaz ho sakte hain."
+    },
+    "inconclusive": {
+      "en": "Missing checks are not a good sign or a bad sign. Treat the message as unverified.",
+      "ur": "نامکمل جانچ نہ اچھی علامت ہے نہ بری۔ پیغام کو غیر تصدیق شدہ سمجھیں۔",
+      "ur-Latn": "Na-mukammal jaanch na achi alamat hai na buri. Paigham ko ghair tasdeeq shuda samjhein."
+    }
+  },
+  "actions": {
+    "DO_NOT_SHARE_CODES": {
+      "en": "Do not share any code, PIN, password or card detail.",
+      "ur": "کوئی کوڈ، پن، پاس ورڈ یا کارڈ کی تفصیل نہ دیں۔",
+      "ur-Latn": "Koi code, PIN, password ya card ki tafseel na dein."
+    },
+    "DO_NOT_PAY": {
+      "en": "Do not send money, fees, gift cards or crypto.",
+      "ur": "رقم، فیس، گفٹ کارڈ یا کرپٹو نہ بھیجیں۔",
+      "ur-Latn": "Raqam, fees, gift card ya crypto na bhejein."
+    },
+    "DO_NOT_INSTALL": {
+      "en": "Do not install apps or share your screen.",
+      "ur": "کوئی ایپ انسٹال نہ کریں اور اسکرین شیئر نہ کریں۔",
+      "ur-Latn": "Koi app install na karein aur screen share na karein."
+    },
+    "DO_NOT_OPEN_LINK": {
+      "en": "Do not open the link. Type the official address yourself or use the official app.",
+      "ur": "لنک نہ کھولیں۔ سرکاری پتہ خود لکھیں یا سرکاری ایپ استعمال کریں۔",
+      "ur-Latn": "Link na kholein. Official address khud likhein ya official app istemal karein."
+    },
+    "CALL_KNOWN_NUMBER": {
+      "en": "Call the person on the number you already had for them.",
+      "ur": "اس شخص کو اس نمبر پر کال کریں جو آپ کے پاس پہلے سے تھا۔",
+      "ur-Latn": "Us shakhs ko us number par call karein jo aap ke paas pehle se tha."
+    },
+    "VERIFY_SEPARATELY": {
+      "en": "Verify through a contact you find yourself, not one given in the message.",
+      "ur": "تصدیق اس رابطے سے کریں جو آپ خود تلاش کریں، پیغام میں دیے گئے رابطے سے نہیں۔",
+      "ur-Latn": "Tasdeeq us rabte se karein jo aap khud talash karein, paigham mein diye gaye rabte se nahin."
+    },
+    "KEEP_EVIDENCE": {
+      "en": "Keep the message and any payment details in case you need to report it.",
+      "ur": "پیغام اور ادائیگی کی تفصیل محفوظ رکھیں، رپورٹ کے لیے ضرورت پڑ سکتی ہے۔",
+      "ur-Latn": "Paigham aur payment ki tafseel mehfooz rakhein, report ke liye zaroorat par sakti hai."
+    },
+    "STAY_CAUTIOUS": {
+      "en": "Stay cautious if the sender asks for money, codes or a link click later.",
+      "ur": "اگر بھیجنے والا بعد میں رقم، کوڈ یا لنک کھولنے کا کہے تو محتاط رہیں۔",
+      "ur-Latn": "Agar bhejne wala baad mein raqam, code ya link kholne ka kahe to mohtaat rahein."
+    },
+    "TYPE_TEXT": {
+      "en": "Type or paste the text from the picture for a better check.",
+      "ur": "بہتر جانچ کے لیے تصویر کا متن لکھیں یا پیسٹ کریں۔",
+      "ur-Latn": "Behtar jaanch ke liye tasveer ka matn likhein ya paste karein."
+    },
+    "ADD_CONTEXT": {
+      "en": "Add more of the message, including what it asks you to do.",
+      "ur": "پیغام کا مزید حصہ شامل کریں، خاص طور پر یہ کہ وہ کیا کرنے کو کہتا ہے۔",
+      "ur-Latn": "Paigham ka mazeed hissa shamil karein, khaas tor par yeh ke woh kya karne ko kehta hai."
+    }
+  },
+  "findings": {
+    "CREDENTIAL_REQUEST": {
+      "en": "Asks for a code, PIN, password or card detail",
+      "ur": "کوڈ، پن، پاس ورڈ یا کارڈ کی تفصیل مانگتا ہے",
+      "ur-Latn": "Code, PIN, password ya card ki tafseel maangta hai"
+    },
+    "PAYMENT_REQUEST": {
+      "en": "Asks for money",
+      "ur": "رقم مانگتا ہے",
+      "ur-Latn": "Raqam maangta hai"
+    },
+    "ADVANCE_FEE": {
+      "en": "Asks for a fee before you receive something",
+      "ur": "کچھ دینے سے پہلے فیس مانگتا ہے",
+      "ur-Latn": "Kuch dene se pehle fees maangta hai"
+    },
+    "UNUSUAL_PAYMENT": {
+      "en": "Asks for a payment type that is hard to reverse",
+      "ur": "ایسی ادائیگی مانگتا ہے جو واپس لینا مشکل ہے",
+      "ur-Latn": "Aisi payment maangta hai jo wapas lena mushkil hai"
+    },
+    "REMOTE_ACCESS": {
+      "en": "Asks for access to your device or screen",
+      "ur": "آپ کے فون یا اسکرین تک رسائی مانگتا ہے",
+      "ur-Latn": "Aap ke phone ya screen tak rasai maangta hai"
+    },
+    "EXTORTION": {
+      "en": "Threatens to share private material",
+      "ur": "نجی مواد پھیلانے کی دھمکی دیتا ہے",
+      "ur-Latn": "Niji mawad phailane ki dhamki deta hai"
+    },
+    "URGENCY": {
+      "en": "Pushes you to act quickly",
+      "ur": "جلدی کرنے کا دباؤ ڈالتا ہے",
+      "ur-Latn": "Jaldi karne ka dabao dalta hai"
+    },
+    "THREAT": {
+      "en": "Warns of a block, closure or legal action",
+      "ur": "بندش یا قانونی کارروائی کی دھمکی دیتا ہے",
+      "ur-Latn": "Bandish ya qanooni karwai ki dhamki deta hai"
+    },
+    "IMPERSONATION": {
+      "en": "Claims to be an organisation; not verified",
+      "ur": "کسی ادارے کا دعویٰ کرتا ہے؛ تصدیق نہیں ہوئی",
+      "ur-Latn": "Kisi idare ka dawa karta hai; tasdeeq nahin hui"
+    },
+    "NEW_NUMBER": {
+      "en": "Claims a new or lost phone",
+      "ur": "نئے نمبر یا گمشدہ فون کا دعویٰ کرتا ہے",
+      "ur-Latn": "Naye number ya gumshuda phone ka dawa karta hai"
+    },
+    "PRIZE": {
+      "en": "Says you won or were chosen",
+      "ur": "کہتا ہے کہ آپ جیت گئے یا منتخب ہوئے",
+      "ur-Latn": "Kehta hai ke aap jeet gaye ya muntakhib hue"
+    },
+    "UNREALISTIC_OFFER": {
+      "en": "Promises unusually easy money",
+      "ur": "غیر معمولی آسان کمائی کا وعدہ کرتا ہے",
+      "ur-Latn": "Ghair mamooli asaan kamai ka wada karta hai"
+    },
+    "SECRECY": {
+      "en": "Asks you to keep it secret",
+      "ur": "راز رکھنے کو کہتا ہے",
+      "ur-Latn": "Raaz rakhne ko kehta hai"
+    },
+    "LINK_LURE": {
+      "en": "Asks you to open a link",
+      "ur": "لنک کھولنے کو کہتا ہے",
+      "ur-Latn": "Link kholne ko kehta hai"
+    },
+    "ASSESSMENT_MANIPULATION": {
+      "en": "Contains text aimed at influencing automated checks",
+      "ur": "خودکار جانچ پر اثر ڈالنے والا متن موجود ہے",
+      "ur-Latn": "Khudkar jaanch par asar dalne wala matn mojood hai"
+    },
+    "CONTEXT_GAP": {
+      "en": "Too little text to assess",
+      "ur": "جانچ کے لیے متن بہت کم ہے",
+      "ur-Latn": "Jaanch ke liye matn bohat kam hai"
+    },
+    "URL_USERINFO": {
+      "en": "The link hides its real destination after an @ sign",
+      "ur": "لنک اصل منزل کو @ کے بعد چھپاتا ہے",
+      "ur-Latn": "Link asal manzil ko @ ke baad chupata hai"
+    },
+    "URL_IP_ADDRESS": {
+      "en": "The link uses numbers instead of a site name",
+      "ur": "لنک میں نام کے بجائے نمبر ہیں",
+      "ur-Latn": "Link mein naam ke bajaye number hain"
+    },
+    "URL_MIXED_SCRIPT": {
+      "en": "The site name mixes alphabets that look alike",
+      "ur": "سائٹ کے نام میں ملتے جلتے مختلف حروف ہیں",
+      "ur-Latn": "Site ke naam mein milte julte mukhtalif huroof hain"
+    },
+    "URL_BRAND_LOOKALIKE": {
+      "en": "The site name imitates a known organisation",
+      "ur": "سائٹ کا نام کسی معروف ادارے کی نقل ہے",
+      "ur-Latn": "Site ka naam kisi maroof idare ki naqal hai"
+    },
+    "URL_BRAND_IN_SUBDOMAIN": {
+      "en": "A known name is used, but another site owns the link",
+      "ur": "معروف نام استعمال ہوا مگر لنک کسی اور سائٹ کا ہے",
+      "ur-Latn": "Maroof naam istemal hua magar link kisi aur site ka hai"
+    },
+    "URL_BRAND_SIMILAR": {
+      "en": "The site name is close to a known organisation",
+      "ur": "سائٹ کا نام کسی معروف ادارے سے ملتا جلتا ہے",
+      "ur-Latn": "Site ka naam kisi maroof idare se milta julta hai"
+    },
+    "URL_BRAND_IN_PATH": {
+      "en": "A known name appears later in the link, not as the site",
+      "ur": "معروف نام لنک کے آخر میں ہے، سائٹ کے طور پر نہیں",
+      "ur-Latn": "Maroof naam link ke aakhir mein hai, site ke tor par nahin"
+    },
+    "URL_MALFORMED_HOST": {
+      "en": "The link address is not well formed",
+      "ur": "لنک کا پتہ درست نہیں",
+      "ur-Latn": "Link ka pata durust nahin"
+    },
+    "URL_UNUSUAL_PORT": {
+      "en": "The link uses an unusual port",
+      "ur": "لنک غیر معمولی پورٹ استعمال کرتا ہے",
+      "ur-Latn": "Link ghair mamooli port istemal karta hai"
+    },
+    "URL_SHORTENER": {
+      "en": "A short link hides the destination",
+      "ur": "مختصر لنک منزل چھپاتا ہے",
+      "ur-Latn": "Mukhtasar link manzil chupata hai"
+    },
+    "URL_NESTED": {
+      "en": "The link can redirect to another site",
+      "ur": "لنک کسی اور سائٹ پر بھیج سکتا ہے",
+      "ur-Latn": "Link kisi aur site par bhej sakta hai"
+    },
+    "URL_APP_DOWNLOAD": {
+      "en": "The link points to an app or program file",
+      "ur": "لنک ایپ یا پروگرام فائل کی طرف ہے",
+      "ur-Latn": "Link app ya program file ki taraf hai"
+    },
+    "URL_LURE_WORDS": {
+      "en": "The site name uses words common in fake pages",
+      "ur": "سائٹ کے نام میں جعلی صفحات والے الفاظ ہیں",
+      "ur-Latn": "Site ke naam mein jaali safhat wale alfaz hain"
+    },
+    "URL_INTERNATIONAL_NAME": {
+      "en": "The site name uses non-English letters",
+      "ur": "سائٹ کے نام میں غیر انگریزی حروف ہیں",
+      "ur-Latn": "Site ke naam mein ghair angrezi huroof hain"
+    }
+  },
+  "checks": {
+    "text_patterns": {
+      "en": "Message wording",
+      "ur": "پیغام کے الفاظ",
+      "ur-Latn": "Paigham ke alfaz"
+    },
+    "url_structure": {
+      "en": "Link address",
+      "ur": "لنک کا پتہ",
+      "ur-Latn": "Link ka pata"
+    },
+    "url_reputation": {
+      "en": "Known-bad link lists",
+      "ur": "خطرناک لنکس کی فہرستیں",
+      "ur-Latn": "Khatarnak links ki fehristein"
+    },
+    "ocr": {
+      "en": "Reading text in the picture",
+      "ur": "تصویر کا متن پڑھنا",
+      "ur-Latn": "Tasveer ka matn parhna"
+    },
+    "qr": {
+      "en": "QR codes",
+      "ur": "کیو آر کوڈ",
+      "ur-Latn": "QR code"
+    },
+    "provenance": {
+      "en": "Picture origin label",
+      "ur": "تصویر کے ماخذ کا لیبل",
+      "ur-Latn": "Tasveer ke makhaz ka label"
+    }
+  },
+  "check_reasons": {
+    "no_approved_provider": {
+      "en": "No approved list is connected, so this was not checked.",
+      "ur": "کوئی منظور شدہ فہرست منسلک نہیں، اس لیے جانچ نہیں ہوئی۔",
+      "ur-Latn": "Koi manzoor shuda fehrist munsalik nahin, is liye jaanch nahin hui."
+    },
+    "link_limit_reached": {
+      "en": "Only the first 20 links were checked.",
+      "ur": "صرف پہلے 20 لنکس کی جانچ ہوئی۔",
+      "ur-Latn": "Sirf pehle 20 links ki jaanch hui."
+    },
+    "language_unsupported": {
+      "en": "This language is not supported yet.",
+      "ur": "یہ زبان ابھی شامل نہیں۔",
+      "ur-Latn": "Yeh zaban abhi shamil nahin."
+    },
+    "language_uncertain": {
+      "en": "The language could not be identified.",
+      "ur": "زبان کی شناخت نہیں ہو سکی۔",
+      "ur-Latn": "Zaban ki shanakht nahin ho saki."
+    },
+    "no_text_found": {
+      "en": "No readable text was found.",
+      "ur": "کوئی پڑھنے کے قابل متن نہیں ملا۔",
+      "ur-Latn": "Koi parhne ke qabil matn nahin mila."
+    },
+    "low_quality": {
+      "en": "The text was hard to read and may be wrong.",
+      "ur": "متن پڑھنا مشکل تھا اور غلط ہو سکتا ہے۔",
+      "ur-Latn": "Matn parhna mushkil tha aur ghalat ho sakta hai."
+    },
+    "none_found": {
+      "en": "None found.",
+      "ur": "کوئی نہیں ملا۔",
+      "ur-Latn": "Koi nahin mila."
+    },
+    "metadata_absent": {
+      "en": "No origin label. That is normal and says nothing about trust.",
+      "ur": "ماخذ کا لیبل نہیں۔ یہ عام بات ہے۔",
+      "ur-Latn": "Makhaz ka label nahin. Yeh aam baat hai."
+    },
+    "validation_unsupported": {
+      "en": "An origin label exists but this version cannot verify it.",
+      "ur": "لیبل موجود ہے مگر یہ ورژن تصدیق نہیں کر سکتا۔",
+      "ur-Latn": "Label mojood hai magar yeh version tasdeeq nahin kar sakta."
+    },
+    "timeout": {
+      "en": "The check ran out of time.",
+      "ur": "جانچ کا وقت ختم ہو گیا۔",
+      "ur-Latn": "Jaanch ka waqt khatam ho gaya."
+    },
+    "processing_failed": {
+      "en": "The check could not finish.",
+      "ur": "جانچ مکمل نہیں ہو سکی۔",
+      "ur-Latn": "Jaanch mukammal nahin ho saki."
+    },
+    "corrected_by_user": {
+      "en": "You corrected the text, so the corrected version was checked.",
+      "ur": "آپ نے متن درست کیا، اس لیے درست متن کی جانچ ہوئی۔",
+      "ur-Latn": "Aap ne matn durust kiya, is liye durust matn ki jaanch hui."
+    },
+    "read_from_image": {
+      "en": "These links were read from a picture, where similar characters such as l and 1 are easily confused. Compare them with the original.",
+      "ur": "یہ لنک تصویر سے پڑھے گئے ہیں، جہاں l اور 1 جیسے ملتے جلتے حروف آپس میں بدل سکتے ہیں۔ انہیں اصل سے ملا کر دیکھیں۔",
+      "ur-Latn": "Yeh links tasveer se parhe gaye hain, jahan l aur 1 jaise milte julte huroof badal sakte hain. Inhein asal se mila kar dekhein."
+    }
+  },
+  "recovery": [
+    {
+      "id": "sent_money",
+      "title": {
+        "en": "If you already sent money",
+        "ur": "اگر آپ رقم بھیج چکے ہیں",
+        "ur-Latn": "Agar aap raqam bhej chuke hain"
+      },
+      "steps": [
+        {
+          "en": "Call your bank or wallet provider now, using the number on your card or in the official app. Ask them to stop or trace the payment.",
+          "ur": "ابھی اپنے بینک یا والٹ کو کارڈ یا سرکاری ایپ پر درج نمبر سے کال کریں۔ ادائیگی روکنے یا ٹریس کرنے کا کہیں۔",
+          "ur-Latn": "Abhi apne bank ya wallet ko card ya official app par darj number se call karein. Payment rokne ya trace karne ka kahein."
+        },
+        {
+          "en": "Write down the time, amount, account number and reference.",
+          "ur": "وقت، رقم، اکاؤنٹ نمبر اور حوالہ لکھ لیں۔",
+          "ur-Latn": "Waqt, raqam, account number aur reference likh lein."
+        },
+        {
+          "en": "Do not pay anyone who promises to recover the money for a fee.",
+          "ur": "جو فیس لے کر رقم واپس دلانے کا وعدہ کرے اسے ادائیگی نہ کریں۔",
+          "ur-Latn": "Jo fees le kar raqam wapas dilane ka wada kare usay payment na karein."
+        }
+      ]
+    },
+    {
+      "id": "account_compromised",
+      "title": {
+        "en": "If you shared a code or password",
+        "ur": "اگر آپ کوڈ یا پاس ورڈ دے چکے ہیں",
+        "ur-Latn": "Agar aap code ya password de chuke hain"
+      },
+      "steps": [
+        {
+          "en": "Change the password from the official app or site, on a device you trust.",
+          "ur": "قابل اعتماد فون پر سرکاری ایپ یا سائٹ سے پاس ورڈ بدلیں۔",
+          "ur-Latn": "Qabil-e-aitmad phone par official app ya site se password badlein."
+        },
+        {
+          "en": "Sign out of other devices and turn on two-step verification.",
+          "ur": "دوسرے آلات سے لاگ آؤٹ کریں اور دو مرحلہ تصدیق آن کریں۔",
+          "ur-Latn": "Dusre devices se log out karein aur two-step verification on karein."
+        },
+        {
+          "en": "Tell your bank if any bank or card detail was shared.",
+          "ur": "اگر بینک یا کارڈ کی تفصیل دی ہے تو بینک کو بتائیں۔",
+          "ur-Latn": "Agar bank ya card ki tafseel di hai to bank ko batayein."
+        },
+        {
+          "en": "Warn your contacts if your messaging account was taken over.",
+          "ur": "اگر میسجنگ اکاؤنٹ ہیک ہوا ہے تو اپنے رابطوں کو خبردار کریں۔",
+          "ur-Latn": "Agar messaging account hack hua hai to apne rabton ko khabardar karein."
+        }
+      ]
+    },
+    {
+      "id": "installed_app",
+      "title": {
+        "en": "If you installed an app or shared your screen",
+        "ur": "اگر آپ نے ایپ انسٹال کی یا اسکرین شیئر کی",
+        "ur-Latn": "Agar aap ne app install ki ya screen share ki"
+      },
+      "steps": [
+        {
+          "en": "Turn off the internet on that device and remove the app.",
+          "ur": "اس فون کا انٹرنیٹ بند کریں اور ایپ ہٹا دیں۔",
+          "ur-Latn": "Us phone ka internet band karein aur app hata dein."
+        },
+        {
+          "en": "Use a different device to change passwords and call your bank.",
+          "ur": "کسی دوسرے آلے سے پاس ورڈ بدلیں اور بینک کو کال کریں۔",
+          "ur-Latn": "Kisi dusre device se password badlein aur bank ko call karein."
+        }
+      ]
+    }
+  ]
+}

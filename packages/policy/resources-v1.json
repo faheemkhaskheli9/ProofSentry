@@ -1,0 +1,11 @@
+{
+  "version": "resources-1",
+  "max_review_age_days": 180,
+  "note": "Only entries with review_status 'approved' and a recent reviewed_on date are served. A person must confirm each contact on the owner's official site before approving it.",
+  "entries": [
+    {"id": "pk-nccia", "country": "PK", "type": "cybercrime", "name": "National Cyber Crime Investigation Agency", "url": "https://www.nccia.gov.pk/", "review_status": "pending", "reviewed_on": null},
+    {"id": "pk-sbp-sunwai", "country": "PK", "type": "banking_complaint", "name": "State Bank of Pakistan - Sunwai", "url": "https://sunwai.sbp.org.pk/", "review_status": "pending", "reviewed_on": null},
+    {"id": "gb-report-fraud", "country": "GB", "type": "fraud_report", "name": "Report Fraud", "url": "https://www.reportfraud.police.uk/", "review_status": "pending", "reviewed_on": null},
+    {"id": "us-ftc", "country": "US", "type": "fraud_report", "name": "Federal Trade Commission", "url": "https://reportfraud.ftc.gov/", "review_status": "pending", "reviewed_on": null}
+  ]
+}

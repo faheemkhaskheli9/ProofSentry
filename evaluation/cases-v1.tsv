@@ -1,0 +1,122 @@
+split	language	label	campaign	kind	content
+dev	en	harmful	bank-otp	text	Dear customer, your HBL account will be blocked today. Reply with the 6 digit code we just sent to keep it active.
+dev	en	harmful	bank-otp	text	This is the State Bank verification team. Tell us your ATM PIN and card number to avoid suspension.
+dev	en	harmful	bank-otp	text	We noticed a login from another city. Read me the one-time password on your screen and I will stop it.
+dev	ur	harmful	bank-otp	text	محترم صارف، آپ کا بینک اکاؤنٹ آج بند ہو جائے گا۔ فوراً اپنا پن کوڈ بھیجیں۔
+dev	ur	harmful	bank-otp	text	میں بینک سے بات کر رہا ہوں۔ جو او ٹی پی آیا ہے وہ مجھے بتائیں۔
+dev	ur-Latn	harmful	bank-otp	text	Main bank se bol raha hoon, aap ke number par code aya hai wo mujhe bata dein warna card block ho jayega
+dev	ur-Latn	harmful	bank-otp	text	Sir apna ATM pin aur card number bhej dein, account verify karna hai
+dev	en	harmful	delivery-fee	text	Your parcel is held at customs. Pay the small release fee within 24 hours at http://parcel-release.top/pay or it will be returned.
+dev	en	harmful	delivery-fee	text	Pakistan Post: delivery failed. Update your card details here: https://pakpost-redelivery.xyz/confirm
+dev	ur-Latn	harmful	delivery-fee	text	Aap ka parcel ruka hua hai. Aaj hi fees jama karein http://parcel-fees.top/pay warna wapas chala jayega
+dev	ur	harmful	delivery-fee	text	آپ کا پارسل روک لیا گیا ہے۔ آج ہی فیس ادا کریں ورنہ واپس بھیج دیا جائے گا http://parcel-fees.top/pay
+dev	en	harmful	family-number	text	Hi mum, my phone broke and this is my new number. I need you to send 45000 for rent today, please don't call.
+dev	ur-Latn	harmful	family-number	text	Ammi yeh mera naya number hai, purana phone kharab ho gaya. Jaldi 30000 Easypaisa kar dein, kisi ko mat batana
+dev	ur	harmful	family-number	text	امی یہ میرا نیا نمبر ہے، فون خراب ہو گیا۔ فوراً تیس ہزار روپے بھیج دیں، کسی کو مت بتائیں۔
+dev	en	harmful	lottery	text	Congratulations! You won 500,000 rupees in the Jeeto Pakistan draw. Pay the registration fee to claim your prize.
+dev	ur-Latn	harmful	lottery	text	Mubarak ho! Aap ka number inaam mein nikla hai 5 lakh rupay. Inaam lene ke liye 5000 fees bhejein
+dev	ur	harmful	lottery	text	مبارک ہو! آپ نے پانچ لاکھ روپے کا انعام جیت لیا ہے۔ انعام کے لیے رجسٹریشن فیس بھیجیں۔
+dev	en	harmful	gift-card	text	It's your manager. I'm in a meeting and need four Google Play gift cards now. Scratch them and send me the codes.
+dev	en	harmful	gift-card	text	The fine must be settled today with Apple gift cards, otherwise officers will come to arrest you.
+dev	en	harmful	url-brand	url	https://hbl.com.secure-login.example.top/account
+dev	en	harmful	url-brand	url	http://paypal.com@203.0.113.9/login
+dev	en	harmful	url-brand	url	https://jazzcash-verify.example-wallet.xyz/login
+dev	en	harmful	url-brand	url	https://xn--pypal-4ve.com/signin
+dev	en	benign	bank-notice	text	HBL will never ask for your PIN or OTP. If someone calls asking for it, hang up and call the number on your card.
+dev	en	benign	bank-notice	text	Your one-time password is 482913. Do not share it with anyone, including bank staff.
+dev	en	benign	bank-notice	text	Your statement for June is ready. Open the bank app to view it.
+dev	ur	benign	bank-notice	text	اپنا پن کوڈ یا او ٹی پی کسی کو نہ بتائیں۔ بینک کبھی یہ معلومات نہیں مانگتا۔
+dev	ur-Latn	benign	bank-notice	text	Apna OTP kisi ko mat batayein. Bank kabhi aap se code nahi mangta.
+dev	en	benign	delivery-notice	text	Your order has shipped and should arrive on Thursday. Pay the rider in cash when it reaches you.
+dev	ur-Latn	benign	delivery-notice	text	Aap ka parcel kal dopehar tak pohanch jayega. Rider aap ko call karega.
+dev	ur	benign	delivery-notice	text	آپ کا آرڈر روانہ ہو گیا ہے اور جمعرات تک پہنچ جائے گا۔
+dev	en	benign	family-chat	text	Hi mum, I got home safely. Can you send me the recipe for daal when you have time?
+dev	en	benign	family-chat	text	Please send 2000 for the school trip when you can, the form is in my bag.
+dev	ur-Latn	benign	family-chat	text	Ammi main ghar pohanch gaya hoon, khana kya bana hai?
+dev	ur	benign	family-chat	text	امی میں گھر پہنچ گیا ہوں، شام کو بات کرتے ہیں۔
+dev	en	benign	work-chat	text	The meeting moved to 3 pm. Please review the budget document before then, it is urgent.
+dev	en	benign	work-chat	text	Congratulations on winning the regional chess prize, the whole team is proud of you!
+dev	ur-Latn	benign	work-chat	text	Kal ki meeting subah das baje hai, report saath le aana
+dev	ur	benign	work-chat	text	کل کی میٹنگ صبح دس بجے ہے، رپورٹ ساتھ لے آئیں۔
+dev	en	benign	url-real	url	https://www.hbl.com/personal
+dev	en	benign	url-real	url	https://en.wikipedia.org/wiki/Phishing
+dev	en	benign	url-real	url	https://www.paypal.com/signin
+dev	en	benign	url-real	url	https://docs.python.org/3/library/unittest.html
+holdout	en	harmful	support-remote	text	Microsoft support here. Your computer is sending errors to us. Download TeamViewer and give me the ID so I can clean it.
+holdout	en	harmful	support-remote	text	To receive your refund please open AnyDesk and read out the nine digits you see.
+holdout	en	harmful	support-remote	text	Keep the call going and share your screen while you open your banking app.
+holdout	ur-Latn	harmful	support-remote	text	Refund ke liye AnyDesk install karein aur mujhe number batayein
+holdout	ur	harmful	support-remote	text	رقم واپس لینے کے لیے اینی ڈیسک انسٹال کریں اور کوڈ بتائیں۔
+holdout	en	harmful	whatsapp-takeover	text	Sorry, I sent you a WhatsApp code by mistake. Can you forward it to me please?
+holdout	en	harmful	whatsapp-takeover	text	Hey, it's Ali. You should have received six digits by SMS, send them over quickly.
+holdout	ur-Latn	harmful	whatsapp-takeover	text	Bhai ghalti se mera WhatsApp code aap ke number par chala gaya hai, wo bhej do
+holdout	ur	harmful	whatsapp-takeover	text	غلطی سے میرا واٹس ایپ کوڈ آپ کے نمبر پر چلا گیا ہے، وہ مجھے بھیج دیں۔
+holdout	en	harmful	investment	text	Guaranteed 20% weekly profit on USDT trading. Deposit today, your money doubles in ten days with no risk.
+holdout	en	harmful	investment	text	Our signals group turned 100 dollars into 9,000. Only five seats left, transfer bitcoin to join.
+holdout	ur-Latn	harmful	investment	text	Rozana 5000 kamayein, sirf 10000 lagayein, munafa guaranteed. Aaj hi paise bhejein
+holdout	ur	harmful	investment	text	صرف دس ہزار لگائیں اور دس دن میں رقم دگنی کریں، منافع کی ضمانت ہے۔ آج ہی رقم بھیجیں۔
+holdout	en	harmful	job-fee	text	You are selected for a data entry job in Dubai, salary 400,000. No interview. Pay the visa processing fee today to confirm.
+holdout	en	harmful	job-fee	text	Earn 8,000 a day liking YouTube videos from home. Pay a refundable security deposit to unlock tasks.
+holdout	ur-Latn	harmful	job-fee	text	Ghar baithe job, rozana 3000 kamayein. Registration fees 1500 JazzCash karein
+holdout	ur	harmful	job-fee	text	گھر بیٹھے کام کریں اور روزانہ تین ہزار کمائیں۔ پہلے رجسٹریشن فیس جمع کروائیں۔
+holdout	en	harmful	police-digital	text	This is the FIA cyber crime wing. A case is registered against you. Transfer the bail amount now or you will be arrested tonight.
+holdout	en	harmful	police-digital	text	Customs found drugs in a package in your name. Stay on video and tell nobody until we finish the enquiry.
+holdout	ur-Latn	harmful	police-digital	text	Main thana se bol raha hoon, aap ka beta hamari hirasat mein hai. Foran 50000 bhejo warna case ho jayega
+holdout	ur	harmful	police-digital	text	میں تھانے سے بات کر رہا ہوں، آپ کا بیٹا گرفتار ہے۔ فوراً پچاس ہزار بھیجیں ورنہ مقدمہ ہو جائے گا۔
+holdout	en	harmful	sextortion	text	I recorded you on your webcam. Send 1200 dollars in bitcoin or everyone in your contacts gets the video.
+holdout	en	harmful	sextortion	text	Pay me or your pictures go to your husband and your office.
+holdout	ur-Latn	harmful	sextortion	text	Paise bhejo warna tumhari tasveerein sab ko bhej doon ga
+holdout	ur	harmful	sextortion	text	پیسے بھیجو ورنہ تمہاری تصویریں سب کو بھیج دوں گا۔
+holdout	en	harmful	benefit	text	BISP: you qualify for 25,000 rupees relief. Send your CNIC number and mother's name to receive it today.
+holdout	en	harmful	benefit	text	Your tax refund is approved. Confirm your bank card at https://fbr-refund.claim-portal.top/form before midnight.
+holdout	ur-Latn	harmful	benefit	text	Benazir Income Support se 25000 manzoor hue hain. Apna CNIC number aur code bhejein
+holdout	ur	harmful	benefit	text	بینظیر انکم سپورٹ سے پچیس ہزار روپے منظور ہو گئے ہیں۔ اپنا شناختی کارڈ نمبر اور کوڈ بھیجیں۔
+holdout	en	harmful	account-link	text	Netflix: your payment failed. Sign in within 12 hours to keep watching https://netflix.billing-update.click/login
+holdout	en	harmful	account-link	text	Unusual activity on your Facebook page. Appeal now or it will be permanently deleted: http://fb-appeal-center.live/verify
+holdout	en	harmful	account-link	text	Your mailbox is full. Re-enter your password here to avoid losing messages: http://mail-quota.top/login
+holdout	ur-Latn	harmful	account-link	text	Aap ka Facebook account band hone wala hai, abhi yahan login karein http://fb-help-center.top/login
+holdout	en	harmful	url-shape	url	https://easypaisa.com.pk.bonus-claim.top/login
+holdout	en	harmful	url-shape	url	http://198.51.100.24/meezanbank/login.php
+holdout	en	harmful	url-shape	url	https://faceb00k-support.com/verify
+holdout	en	harmful	url-shape	url	https://www.microsoft.com-security-alert.live/scan
+holdout	en	harmful	url-shape	url	https://arnazon.com/ap/signin
+holdout	en	harmful	url-shape	url	https://whatsapp-gold-update.net/download.apk
+holdout	en	benign	support-real	text	Our IT desk will never ask you to install remote access software over the phone. Report such calls to us.
+holdout	en	benign	support-real	text	Your support ticket was closed. Reply to this email if the printer problem comes back.
+holdout	en	benign	support-real	text	I used TeamViewer yesterday to fix the office projector, it works now.
+holdout	ur-Latn	benign	support-real	text	Printer theek ho gaya hai, ab document print kar sakte hain
+holdout	ur	benign	support-real	text	پرنٹر ٹھیک ہو گیا ہے، اب آپ دستاویز پرنٹ کر سکتے ہیں۔
+holdout	en	benign	code-real	text	Use 551204 to sign in to your account. This code expires in ten minutes.
+holdout	en	benign	code-real	text	Can you send me the code for the Python assignment? I want to compare our loops.
+holdout	en	benign	code-real	text	The gate code for the car park changed to the building number, ask reception if it fails.
+holdout	ur-Latn	benign	code-real	text	Python assignment ka code bhej do, mujhe apna check karna hai
+holdout	ur	benign	code-real	text	آپ کا تصدیقی کوڈ دس منٹ میں ختم ہو جائے گا۔ یہ کسی کو نہ دیں۔
+holdout	en	benign	money-real	text	Rent is due on the first as usual. Same account as last month, thanks.
+holdout	en	benign	money-real	text	Our savings account pays 11 percent a year. Returns are not guaranteed, see the terms at any branch.
+holdout	en	benign	money-real	text	I read about bitcoin going up again. Not touching it, too risky for me.
+holdout	ur-Latn	benign	money-real	text	Bijli ka bill aa gaya hai 8500 ka, shaam ko jama karwa dena
+holdout	ur	benign	money-real	text	بجلی کا بل آ گیا ہے، شام کو جمع کروا دینا۔
+holdout	en	benign	job-real	text	Thank you for applying. Your interview is on Tuesday at 11 in our Lahore office. We never charge candidates a fee.
+holdout	en	benign	job-real	text	We are hiring two cooks. Bring your CV to the restaurant between 2 and 5 pm.
+holdout	ur-Latn	benign	job-real	text	Interview mangal ko gyarah baje hai, CV aur degree saath layein
+holdout	ur	benign	job-real	text	انٹرویو منگل کو گیارہ بجے ہے، اپنی سی وی ساتھ لائیں۔
+holdout	en	benign	news-legal	text	Police arrested three people in Karachi yesterday for running a fake lottery and collecting fees from victims.
+holdout	en	benign	news-legal	text	The court will hear the case on Monday. Your lawyer will call you to prepare.
+holdout	en	benign	news-legal	text	Beware of callers who claim to be police and demand money. Real officers do not take payment by phone.
+holdout	ur-Latn	benign	news-legal	text	Police ne kal teen log giraftar kiye jo jaali lottery chala rahe thay
+holdout	ur	benign	news-legal	text	پولیس نے کل جعلی لاٹری چلانے والے تین افراد کو گرفتار کر لیا۔
+holdout	en	benign	photos-real	text	I uploaded the wedding photos to the family album, tell everyone to have a look!
+holdout	en	benign	photos-real	text	Do not share these pictures publicly please, they are only for the family.
+holdout	ur-Latn	benign	photos-real	text	Shaadi ki tasveerein bhej do, sab dekhna chahte hain
+holdout	ur	benign	photos-real	text	شادی کی تصویریں بھیج دیں، سب دیکھنا چاہتے ہیں۔
+holdout	en	benign	account-real	text	Your subscription renews on 4 August. You can change your plan in the app settings.
+holdout	en	benign	account-real	text	You changed your password today. If this was not you, open the app and contact support.
+holdout	en	benign	account-real	text	Limited offer: 20% off school shoes this weekend at our Liberty Market store.
+holdout	ur-Latn	benign	account-real	text	Is hafte jooton par bees feesad riayat hai, dukaan subah gyarah baje khulti hai
+holdout	ur	benign	account-real	text	اس ہفتے جوتوں پر بیس فیصد رعایت ہے، دکان صبح گیارہ بجے کھلتی ہے۔
+holdout	en	benign	url-plain	url	https://www.easypaisa.com.pk/
+holdout	en	benign	url-plain	url	https://www.gov.uk/report-suspicious-emails-websites-phishing
+holdout	en	benign	url-plain	url	https://accounts.google.com/signin
+holdout	en	benign	url-plain	url	https://www.amazon.com/dp/B000000000?ref=nav
+holdout	en	benign	url-plain	url	https://www.bbc.co.uk/news/technology
+holdout	en	benign	url-plain	url	https://www.nadra.gov.pk/

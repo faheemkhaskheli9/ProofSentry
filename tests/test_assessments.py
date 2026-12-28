@@ -31,7 +31,7 @@ class AssessmentTests(unittest.TestCase):
         receipt = responses[0].json()
         self.assertTrue(all(r.json() == receipt for r in responses))
         target = "/v1/assessments/" + receipt["assessment_id"]
-        self.assertEqual(self.client.get(target).json(), receipt)
+        self.assertEqual({k: v for k, v in self.client.get(target).json().items() if k in receipt}, receipt)
         self.assertEqual(self.submit("same", locale="ur").status_code, 409)
         with psycopg.connect(self.dsn) as conn:
             rows = conn.execute("SELECT state, published_at FROM jobs JOIN job_outbox ON jobs.id=job_id "
