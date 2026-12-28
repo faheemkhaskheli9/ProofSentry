@@ -77,6 +77,7 @@ const TEXT = {
   basis: ["Basis", "بنیاد", "Buniyad"],
   observed_fact: ["Seen directly in what you sent", "آپ کے بھیجے ہوئے میں براہ راست دیکھا گیا", "Aap ke bheje hue mein barah-e-raast dekha gaya"],
   heuristic: ["Pattern that often appears in scams", "ایسا انداز جو اکثر دھوکوں میں ہوتا ہے", "Aisa andaaz jo aksar dhokon mein hota hai"],
+  model_inference: ["Estimate from a small wording model", "الفاظ کے ایک چھوٹے ماڈل کا اندازہ", "Alfaaz ke aik chhote model ka andaza"],
   position: ["Position", "مقام", "Maqaam"],
   characters: ["characters", "حروف", "huroof"],
   limits: ["Limits (English)", "حدود (انگریزی میں)", "Hudood (English mein)"],

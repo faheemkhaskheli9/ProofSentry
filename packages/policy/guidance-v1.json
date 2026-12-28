@@ -1,5 +1,5 @@
 {
-  "version": "guidance-2",
+  "version": "guidance-3",
   "review": {
     "en": "author_reviewed",
     "ur": "pending_human_review",
@@ -166,6 +166,11 @@
       "en": "Asks you to keep it secret",
       "ur": "راز رکھنے کو کہتا ہے",
       "ur-Latn": "Raaz rakhne ko kehta hai"
+    },
+    "SCAM_LIKE_WORDING": {
+      "en": "Overall wording resembles known kinds of scam",
+      "ur": "مجموعی انداز دھوکے والے پیغامات سے ملتا جلتا ہے",
+      "ur-Latn": "Majmooi andaaz dhoke wale paighamaat se milta julta hai"
     },
     "AVOIDS_CHECKS": {
       "en": "Discourages you from checking, calling or meeting",

@@ -8,9 +8,9 @@ from datetime import date
 
 from PIL import Image
 
-from packages.detectors import language, text, url
+from packages.detectors import language, text, url, wording
 from packages.detectors.redact import redact
-from packages.detectors.types import Check
+from packages.detectors.types import Check, Finding
 from packages.media.sandbox import extract
 from packages.media.validation import MAX_BYTES, MediaError, inspect
 from packages.policy import engine, guidance
@@ -79,6 +79,36 @@ class TextTests(unittest.TestCase):
         hidden = redact("Mail sana@example.com or call +92 300 1234567, card 4111 1111 1111 1111, code 482913")
         for secret in ("sana@", "1234567", "4111 1111", "482913"):
             self.assertNotIn(secret, hidden)
+
+
+class WordingModelTests(unittest.TestCase):
+    MESSAGE = "Sir your parcel is stuck at our office, kindly clear the small charges on the link so rider can come again"
+
+    def test_catches_scam_wording_the_rules_miss_and_explains_itself(self):
+        decision, codes = judge(self.MESSAGE)
+        self.assertIn(wording.CODE, codes)
+        finding = next(f for f in decision.findings if f.code == wording.CODE)
+        self.assertEqual((finding.evidence_kind, finding.detector_version), ("model_inference", "wording-1"))
+        self.assertIn("not proof", finding.limitations)
+        start, end = finding.span
+        self.assertTrue(self.MESSAGE[start:end].strip())
+
+    def test_model_alone_never_gives_high_concern_or_corroborates(self):
+        done = [Check("text_patterns", "completed", "t")]
+        model = Finding(wording.CODE, "medium", "model_inference", "x", "text", "w", "l", None, wording.CODE)
+        strong = Finding("REMOTE_ACCESS", "high", "heuristic", "x", "text", "t", "l", None, "REMOTE_ACCESS")
+        self.assertEqual(engine.decide([model], done).concern, "elevated")
+        self.assertEqual(engine.decide([model, strong], done).concern, "elevated")
+
+    def test_silent_on_short_or_unsupported_text(self):
+        self.assertIsNone(wording.model().find("send money now"))
+        self.assertNotIn(wording.CODE, judge("Bitte senden Sie sofort das Geld an dieses Konto und bestätigen Sie die Nummer")[1])
+
+    def test_hostile_lengths_stay_fast(self):
+        for text_ in ("a-" * 10000, "ab. " * 5000, "x" * 20000, "ab cd " * 3300):
+            started = time.perf_counter()
+            wording.model().find(text_)
+            self.assertLess(time.perf_counter() - started, 1)
 
 
 class LinkTests(unittest.TestCase):

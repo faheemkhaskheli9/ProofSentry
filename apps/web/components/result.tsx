@@ -11,7 +11,7 @@ const TONE = {
   limited: "border-s-limited text-limited", inconclusive: "border-s-inconclusive text-inconclusive",
 };
 const RATINGS = ["helpful", "unclear", "false_alarm", "missed_risk"] as const;
-const BASIS: Record<string, Key> = { observed_fact: "observed_fact", heuristic: "heuristic" };
+const BASIS: Record<string, Key> = { observed_fact: "observed_fact", heuristic: "heuristic", model_inference: "model_inference" };
 const STATES: Record<string, Key> = {
   completed: "completed", unavailable: "unavailable", unsupported: "unsupported", skipped: "skipped", failed: "failedState",
 };
