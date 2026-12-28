@@ -43,6 +43,14 @@ Run `python -m evaluation.run` for every measure, or add `--cases` to list the e
 
 ## Speed
 
-The full load check has not been recorded yet.
+One check a second for 15 minutes (900 checks) on a single development machine, without containers:
+
+| Kind | Checks | 95% finished within | Target |
+|---|---|---|---|
+| Text | 528 | 0.33 s | 5 s |
+| Link | 230 | 0.33 s | 15 s |
+| Screenshot | 142 | 0.89 s | 15 s |
+
+All of them finished. Link checks always end as partial, because no reputation service is connected. Hosted speed has not been measured.
 
 Repeat it with `python -m evaluation.load` against a running API.
