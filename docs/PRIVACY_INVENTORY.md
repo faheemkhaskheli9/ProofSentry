@@ -1,6 +1,8 @@
 # Privacy inventory
 
-This scaffold processes synthetic examples locally during tests. The API also issues opaque guest cookies, stores their SHA-256 digests with random principal IDs and 24-hour expiries, and rejects expired credentials. Session issuance prunes expired rows in bounded batches. Opt-in development intake stores the validated JSON separately from jobs. Session pruning cascades to assessments, private input and job references. Time-driven physical purge and erasure remain pilot gates. Proposed retention below follows the TRD and requires approval before collecting submissions. The product owner is responsible for confirming the legal controller, hosting region, subprocessors and deletion evidence before pilot intake.
+The local stack applies the retention below: private input is erased when a check ends, guest results expire within 24 hours, and a deletion removes the check, its corrections and its picture. A screenshot's extracted text stays with its result so that people can correct it. The API stores only a SHA-256 digest of the guest cookie. The edge uses the network address in memory to limit request rates and writes no access log.
+
+Before collecting real submissions, the product owner must approve this table and confirm the legal controller, hosting region, subprocessors, encryption at rest and deletion evidence.
 
 | Fields | Purpose / recipient | Proposed retention and deletion |
 |---|---|---|

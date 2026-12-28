@@ -163,5 +163,8 @@ tests/                    integration, security, E2E, load
 | 004 | Short retention, no training by default | Legal review or consented use case |
 | 005 | CPU-first and vendor-neutral adapters | Measured quality/latency gap |
 | 006 | Private assessment; moderated public signals deferred | Abuse, dispute and legal controls validated |
+| 007 | Job queue is plain Redis lists plus database leases, in place of Celery. PostgreSQL stays authoritative, so losing Redis loses no work. | Scheduling or routing needs beyond two pools |
+| 008 | Screenshots wait in a private local volume in place of S3 | More than one host, or any hosted deployment (needs encryption at rest) |
+| 009 | Address-based rate limits live at the edge only, so the application never sees or stores an address | Abuse that rotates addresses |
 
-Implementation must verify contract compatibility, state transitions and races, tenant isolation, no arbitrary egress, malicious file handling, multilingual evaluation, deletion/restore, load and cost. The architecture is a proposal, not a running system. Unresolved: hosting region and runtime, provider contracts, benchmark results, legal review and approved budget.
+Implementation must verify contract compatibility, state transitions and races, tenant isolation, no arbitrary egress, malicious file handling, multilingual evaluation, deletion/restore, load and cost. The MVP path (text, link and screenshot checks) runs locally; hosted parts remain a proposal. Unresolved: hosting region and runtime, provider contracts, benchmark results, legal review and approved budget.

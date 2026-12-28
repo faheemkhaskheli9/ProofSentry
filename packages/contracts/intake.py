@@ -1,4 +1,4 @@
-"""Draft v1 JSON intake. Multipart media gets its own contract at quarantine rollout."""
+"""Submission contracts. `Intake` is the published v1 JSON contract; pictures arrive as multipart."""
 
 from typing import Annotated, Literal
 from urllib.parse import urlsplit
@@ -49,6 +49,17 @@ class URLSubmission(Submission):
         # Accessing port also checks its syntax and range.
         _ = parts.port
         return value
+
+
+class ImageSubmission(Submission):
+    """Form fields that accompany an uploaded picture."""
+
+
+class Correction(Submission):
+    """Text the person fixed after character recognition."""
+    text: str = Field(min_length=1, max_length=20_000)
+
+    _require_content = field_validator("text")(TextSubmission.require_content.__func__)
 
 
 Intake = Annotated[TextSubmission | URLSubmission, Field(discriminator="kind")]

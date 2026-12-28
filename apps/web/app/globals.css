@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f7f6;
+  --color-card: #ffffff;
+  --color-ink: #14262b;
+  --color-soft: #465a5f;
+  --color-line: #758a8f;
+  --color-accent: #0b5a63;
+  --color-high: #9d1c1c;
+  --color-elevated: #8a4a00;
+  --color-limited: #225f86;
+  --color-inconclusive: #4b5257;
+  --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Atkinson Hyperlegible", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: #0f1a1d;
+    --color-card: #17262a;
+    --color-ink: #eaf1f1;
+    --color-soft: #b3c3c5;
+    --color-line: #7f9598;
+    --color-accent: #7fd3d8;
+    --color-high: #ff9c94;
+    --color-elevated: #f5b76a;
+    --color-limited: #91c8ee;
+    --color-inconclusive: #c3ccd0;
+  }
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); }
+  html { font-family: var(--font-sans); }
+  html[lang="ur"] {
+    font-family: var(--font-urdu);
+    line-height: 2.2;
+    /* Nastaliq stacks letters diagonally and needs far more room between lines. */
+    --text-sm--line-height: 2.2;
+    --text-base--line-height: 2.2;
+    --text-lg--line-height: 2.1;
+    --text-xl--line-height: 2;
+    --text-2xl--line-height: 2;
+    --text-3xl--line-height: 1.9;
+    --text-4xl--line-height: 1.8;
+  }
+  :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+@layer components {
+  .card { @apply rounded-lg border border-line/50 bg-card p-5 sm:p-6; }
+  .field { @apply w-full rounded-md border border-line bg-card px-3 py-2.5 text-base; }
+  .primary { @apply min-h-12 rounded-md bg-accent px-6 py-2 font-bold text-card hover:opacity-90; }
+  .quiet { @apply min-h-11 rounded-md border border-line px-4 py-1.5 font-bold hover:border-accent hover:text-accent; }
+  .hint { @apply text-sm text-soft; }
+  .evidence { @apply rounded bg-paper px-2 py-1 font-mono text-sm break-all; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

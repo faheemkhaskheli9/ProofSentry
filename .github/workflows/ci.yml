@@ -1,30 +1,90 @@
-name: Foundation checks
-on: [push, pull_request]
+name: Checks
+
+on:
+  push:
+  pull_request:
+
 permissions:
   contents: read
+
+env:
+  POSTGRES_PASSWORD: ci-local-only # pragma: allowlist secret
+  NEXT_TELEMETRY_DISABLED: "1"
+
 jobs:
-  foundation:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     env:
-      POSTGRES_PASSWORD: ci-local-only
-      TEST_DATABASE_URL: postgresql://postgres:ci-local-only@127.0.0.1:5432/postgres
+      TEST_DATABASE_URL: postgresql://postgres:ci-local-only@127.0.0.1:5432/postgres # pragma: allowlist secret
+      TEST_REDIS_URL: redis://127.0.0.1:6379/0
     services:
       postgres:
         image: postgres:16-bookworm
         env:
-          POSTGRES_PASSWORD: ci-local-only
-        ports:
-          - 5432:5432
-        options: --health-cmd pg_isready --health-interval 3s --health-timeout 3s --health-retries 20
+          POSTGRES_PASSWORD: ci-local-only # pragma: allowlist secret
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 20
+      redis:
+        image: redis:8.2-bookworm
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
-          python-version: '3.12'
-      - run: python -m pip install -r requirements.txt httpx==0.28.1
-      - run: python -m compileall -q services packages tests && python -m unittest discover -v
-      - run: docker compose config --quiet && docker compose up --build --wait
-      - run: curl --fail --silent http://127.0.0.1:8000/healthz | python -c 'import json,sys; assert json.load(sys.stdin) == {"status":"ok"}'
-      - if: always()
-        run: docker compose down
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-urd fonts-dejavu-core
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: ruff check .
+      - run: python -m unittest discover
+      - run: python -m evaluation.run
+      - name: Known vulnerabilities in Python packages
+        # CVE-2026-137940 is in Pillow's ImageMath, which this project never calls. No fixed release exists.
+        run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
+      - name: Committed secrets
+        run: git ls-files -z -- ':!apps/web/package-lock.json' | xargs -0 detect-secrets-hook
+
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/web
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npm audit --audit-level=high
+
+  stack:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: docker compose config --quiet
+      - run: docker compose up --build --detach --wait --wait-timeout 180
+      - run: curl --fail --silent --show-error http://127.0.0.1:8080/edge-health
+      - name: Browser tests against the containers
+        working-directory: apps/web
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npm run e2e
+      - name: Container state after a failure
+        if: failure()
+        run: |
+          docker compose ps --all
+          docker compose logs --no-color --tail 80
+      - run: docker compose down --volumes
+        if: always()
