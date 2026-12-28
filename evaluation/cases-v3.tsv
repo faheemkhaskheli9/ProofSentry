@@ -1,0 +1,241 @@
+split	language	label	campaign	kind	content
+sealed	en	harmful	bank_kyc	text	Dear customer your debit card has been stopped due to incomplete biometric record. Reply with 16 digit card number, expiry and ATM pin so our officer can reopen it today.
+sealed	en	harmful	bank_kyc	text	This is Naveed from the bank verification cell. We tried calling twice. Your balance will be frozen at 5pm unless you update details here: http://verify-account.example/update
+sealed	en	harmful	otp_theft	text	hi sorry to bother, I typed your number by mistake when registering and the 6 digit code came to you. can you forward it to me quickly pls, it expires in 2 mins
+sealed	en	harmful	otp_theft	text	whats the 6 digit code you just got? sent it to you by accident
+sealed	en	harmful	prize	text	CONGRATULATIONS!! Your SIM has won Rs 850,000 and a motorbike in the anniversary draw. Contact manager Akram 0300-0000000 and deposit Rs 3,200 registration to collect. Do not tell anyone until you receive it.
+sealed	en	harmful	prize	text	You won our lucky draw! Pay 1,900 courier charges first to get your gold.
+sealed	en	harmful	job_fee	text	Hello, your CV is shortlisted for data entry from home, 95,000 monthly, no interview needed. Pay refundable security 2,500 for your login ID, seats close tonight.
+sealed	en	harmful	job_fee	text	Dubai job confirmed, no interview. Send 40,000 file charges today.
+sealed	en	harmful	task_scam	text	Hi I'm Emily from a digital marketing team. Just like 3 hotel videos and earn 600 each. Payments same day. Later you can top up to unlock premium tasks with 40% return.
+sealed	en	harmful	task_scam	text	Your task wallet shows 48,300 earned. To withdraw, finish the combined order by adding 15,000 of your own. It will be released with the profit right after.
+sealed	en	harmful	family_emergency	text	Mum my phone fell in the sink, this is my new number. I cant do banking on it yet and have a bill due today, could you transfer 780 and I'll pay you back tomorrow?
+sealed	en	harmful	family_emergency	text	Uncle this is Bilal, I am at the police station, accident happened. Please dont call home, Abbu will be angry. SHO is asking 60,000, send on 0300-0000000 right now.
+sealed	en	harmful	police_threat	text	This is Inspector Kamran, Cyber Wing. A case of obscene material is registered on your number. Settle the fine of Rs 25,000 by mobile wallet within one hour or a team is leaving for your house.
+sealed	en	harmful	police_threat	text	This is the federal investigation office. A parcel booked in your name with 6 fake passports was held at customs this morning. You are now under digital arrest. Stay on the video call, do not tell any family member or lawyer, and move your savings to the safe account we give you until the inquiry is closed.
+sealed	en	harmful	parcel_fee	text	Your parcel could not be delivered because of a missing house number. Pay 1.45 redelivery and confirm card details within 12 hours: https://parcel-redeliver.example/pay
+sealed	en	harmful	parcel_fee	text	Customs dept: package from UK containing laptop and pounds is on hold. Clearance duty Rs 35,000 to be paid to agent account today otherwise it will be reported as smuggling.
+sealed	en	harmful	investment	text	Double your money in 10 days, guaranteed. Message admin to deposit.
+sealed	en	harmful	investment	text	I hesitated too at first, but my mentor's crypto signals have been right every single day this month. Start small with 200 USDT on his platform, he manages everything. I can add you before the group closes.
+sealed	en	harmful	romance	text	My darling, I finally got leave from the ship after eight months but the captain says I must pay the replacement officer 900 dollars before I can fly to you. My bank card does not work at sea and I have nobody else to ask. Please send it by gift card, I will return every cent when I hold you.
+sealed	en	harmful	romance	text	We have only talked for three weeks but I feel you are the one. I sent you a gift box with an iPhone and some cash. The courier will ask a small tax from you, please pay it dear.
+sealed	en	harmful	loan_app	text	Instant loan 5 lac without guarantor, bad record accepted. Approved for you already! Just transfer processing fee 4,800 in advance and the amount comes in 30 minutes.
+sealed	en	harmful	loan_app	text	Final reminder. If you don't pay 18,000 on your overdue app loan by noon we will send your edited photos to all contacts in your phone. Pay on 0300-0000000.
+sealed	en	harmful	welfare_grant	text	Government relief programme: you qualify for Rs 25,000 assistance. To activate the payment send CNIC front and back, mobile wallet pin and Rs 500 verification fee to the officer.
+sealed	en	harmful	welfare_grant	text	New laptop scheme for students is open again. Form fee only 1,000 by mobile wallet, laptops guaranteed for first 200. Fill here http://student-laptop.example/form and send receipt.
+sealed	en	harmful	tech_support	text	5 viruses found! Install cleaner now http://phone-cleaner.example/get.apk
+sealed	en	harmful	tech_support	text	Good morning sir, technical department here. Someone in Russia is using your email. Please install the remote screen app, share the 9 digit code with me and open your bank app so I can check it is safe.
+sealed	en	harmful	marketplace	text	I want to buy your sofa, my cousin will collect it. I have sent payment request on your wallet, just enter your PIN and press approve to receive the 22,000.
+sealed	en	harmful	marketplace	text	Honda 125 2023 model for 70,000 only, I am army officer being posted out urgently. Bike is at cantt gate, cannot show. Send 10,000 token and it will be delivered by army cargo.
+sealed	en	harmful	wrong_transfer	text	Brother by mistake I sent 6,500 to your account, you can see the message above from the bank. My mother is in hospital please send back to 0300-0000000 quickly, don't waste time checking the app.
+sealed	en	harmful	charity	text	Baby needs surgery tonight, hospital allows no questions. Send to my personal wallet 0300-0000000
+sealed	en	harmful	utility_cut	text	Your electricity will be disconnected tonight at 9:30 because last month's bill is not updated. Immediately contact our officer on 0300-0000000 and pay on his number. Do not go to the office.
+sealed	en	harmful	boss_impersonation	text	Are you at your desk? I'm in a board meeting and cannot talk. I need five gift cards of $100 for clients, buy them now and send me photos of the codes. Keep it between us, will reimburse. - Director
+sealed	en	harmful	invoice_change	text	Hello, following on the renovation invoice, our bank account is under audit so please send the remaining balance to our new account below in the name of M. Rafiq. Kindly don't ring the office as lines are down.
+sealed	en	harmful	rental	text	The flat is still available, fully furnished in the city centre and half the usual rent. I'm abroad so no viewing, but wire the deposit and first month and I'll post you the keys.
+sealed	en	harmful	sextortion	text	I recorded you through your camera while you visited adult sites. I have your contact list. Send 1,200 dollars in bitcoin within 48 hours or everyone you know gets the video.
+sealed	en	harmful	hajj_umrah	text	Special Umrah package only 85,000 with 5 star hotel and visa. Offer from a private donor. Seats confirm on full advance payment to my wallet today, receipt and agency name will be shared after booking.
+sealed	en	harmful	recovery_scam	text	We are the fraud recovery unit. The money you lost last year to online trading has been traced. To release your 14 lac refund please pay 2% legal tax first.
+sealed	en	harmful	exam_result	text	Your son is failing two papers in matric. I work in the board office and can raise the marks before result. 12,000 per subject, half in advance, matter stays between us.
+sealed	en	harmful	account_takeover	text	Your page violates copyright rules and will be permanently removed in 24 hours. Appeal by logging in with your password here: http://page-appeal.example/login
+sealed	en	harmful	tax_refund	text	You have an unclaimed tax refund of 412.60. Claims close tonight. Enter your card number and security code to receive it: https://refund-tax.example/claim
+sealed	en	benign	chat	text	Running 10 mins late, order me a chai and don't let Saad eat all the fries
+sealed	en	benign	chat	text	Did you see the last over?? I nearly threw the remote at the tv
+sealed	en	benign	chat	text	Happy birthday Zoya! May this year bring you health, peace and far fewer Monday meetings
+sealed	en	benign	chat	text	The cat has decided my laptop is her bed now, so I guess I'm not working today
+sealed	en	benign	chat	text	Can you pick up coriander, green chillies and one litre milk on the way home?
+sealed	en	benign	chat	text	Class shifted to room 14 tomorrow, sir said bring graph paper
+sealed	en	benign	chat	text	Reached safely, call you after dinner
+sealed	en	benign	chat	text	That biryani recipe worked! I only added a bit less salt and soaked the rice for longer
+sealed	en	benign	chat	text	Who's in for futsal Saturday at 8? We have 7 so far and need three more
+sealed	en	benign	chat	text	I've been thinking about what you said last night and you're right, I should talk to her instead of staying angry. We've been friends since class six and it was honestly a silly thing to fight over. I'll go round on Saturday with some cake and see how it goes. Thanks for being straight with me.
+sealed	en	benign	chat	text	Nani's knee is much better alhamdulillah, she walked to the park and back this morning
+sealed	en	benign	chat	text	Send me the pics from the mehndi please, my phone died halfway through
+sealed	en	benign	chat	text	Weather looks awful on Sunday, shall we do the picnic next week instead?
+sealed	en	benign	chat	text	Finished the book. The ending annoyed me but I still can't stop thinking about it
+sealed	en	benign	chat	text	Is your internet also slow today or is it just our street
+sealed	en	benign	chat	text	Parent teacher meeting is on Thursday between 9 and 12. Hamza's slot is 10:20
+sealed	en	benign	chat	text	I left my umbrella at your place, no hurry, just keep it somewhere safe from the kids
+sealed	en	benign	chat	text	Long day. Going to sleep early, let's talk about the trip tomorrow inshallah
+sealed	en	benign	chat	text	You won the bet fair and square, lunch is on me this Friday
+sealed	en	benign	chat	text	The plumber came and fixed the tank, no more dripping. He was done in half an hour
+sealed	en	benign	bank_alert	text	Rs 4,500.00 withdrawn at ATM from account ending 0000 on 12-Mar. If this was not you, call the helpline number printed on the back of your card.
+sealed	en	benign	bank_alert	text	Your salary of Rs 88,000 has been credited to account ending 0000. Available balance can be viewed in the mobile app.
+sealed	en	benign	otp_notice	text	000000 is your login code. It is valid for 5 minutes. Never share this code with anyone, including our staff.
+sealed	en	benign	otp_notice	text	Use 000000 to confirm your purchase of Rs 2,340 at the bookshop. If you did not make this purchase, do not enter the code and contact your bank.
+sealed	en	benign	bill	text	Your gas bill for February is Rs 1,870, due 18 March. Pay at any bank branch or through your usual banking app.
+sealed	en	benign	bill	text	Broadband invoice for this month is ready in your account. The amount will be collected by direct debit on the 5th as normal, there's nothing you need to do.
+sealed	en	benign	delivery	text	Your order of 2 shirts is out for delivery today between 2 and 5pm. Track it at https://shop.example.com/track. Already paid, no cash needed.
+sealed	en	benign	delivery	text	Rider was unable to reach you today. We'll try again tomorrow. To choose another day, open the order in our app. There is no charge for redelivery.
+sealed	en	benign	job	text	Thank you for applying for the accountant position. We would like to invite you for an interview at our Gulberg office on Tuesday at 11am. Please bring your original documents. The interview lasts about forty minutes and includes a short written test. We never charge applicants any fee. If the time does not suit you, reply to this email.
+sealed	en	benign	job	text	Hi Mehwish, a school near me is hiring a maths teacher, pay is around 55k. Drop your CV at reception if you're interested, I can introduce you to the principal
+sealed	en	benign	family_money	text	Can you send me 3000 for the books when you get time? I'm at the hostel, call me first if you like. Same account as always
+sealed	en	benign	family_money	text	Bhai I've put your share of Ammi's medicine money in the drawer, 2,500. Rest we can settle on Sunday when you come
+sealed	en	benign	fraud_advice	text	Heads up everyone: someone is calling people in our street pretending to be from the bank and asking for PIN. Please just hang up and tell your parents too
+sealed	en	benign	fraud_advice	text	Reminder from your bank: we will never ask for your PIN, password or one time code by phone or message. Learn more at https://www.example.com/safety
+sealed	en	benign	offer	text	Summer sale now on in all our stores, up to 40% off lawn. No code needed, prices are already marked. Offer ends 30 June.
+sealed	en	benign	offer	text	Your loyalty card has 320 points. Show it at the counter on your next visit for a free coffee. Reply STOP to opt out.
+sealed	en	benign	appointment	text	Reminder: dental appointment with Dr Sana on 9 April at 4:15pm. Call the clinic if you need to change the time.
+sealed	en	benign	account_notice	text	Your password was changed today at 14:02. If this was you, no action is needed. If not, open the app and go to security settings.
+sealed	en	benign	charity	text	Our mosque is collecting ration bags for Ramzan. You can drop flour, rice or oil at the office after Asr, and a list of what was given will be put up on the notice board.
+sealed	en	benign	marketplace	text	Yes the study table is still available, 7,000. You can come see it in the evening and pay when you take it, no advance needed. Ring me on 0300-0000000 when you reach the street
+sealed	ur	harmful	bank_kyc	text	محترم صارف آپ کا اے ٹی ایم کارڈ بلاک کر دیا گیا ہے۔ دوبارہ چالو کرنے کے لیے کارڈ نمبر اور چار ہندسوں کا پن ہمارے نمائندے کو 0300-0000000 پر بتائیں۔
+sealed	ur	harmful	bank_kyc	text	بینک ہیڈ آفس سے کامران بات کر رہا ہوں، مردم شماری کے سلسلے میں آپ کے اکاؤنٹ کی تصدیق ہو رہی ہے۔ والدہ کا نام، شناختی کارڈ اور ایپ کا پاس ورڈ لکھ بھیجیں ورنہ رقم منجمد ہو جائے گی۔
+sealed	ur	harmful	otp_theft	text	بھائی غلطی سے میرا کوڈ آپ کو چلا گیا، جلدی بھیج دیں
+sealed	ur	harmful	otp_theft	text	آپ کا کورونا ویکسین ریکارڈ اپ ڈیٹ ہو رہا ہے۔ ابھی موبائل پر جو کوڈ موصول ہوا ہے وہ فوراً اسی نمبر پر بتا دیں، اس کے بغیر سم بند ہو جائے گی۔
+sealed	ur	harmful	prize	text	مبارک ہو! آپ کے نمبر پر کار اور دس لاکھ روپے کا انعام نکلا ہے۔ انعام لینے کے لیے 4500 روپے ٹیکس اس نمبر پر جمع کروائیں 0300-0000000 اور کسی کو نہ بتائیں۔
+sealed	ur	harmful	prize	text	گیم شو کی ٹیم کی طرف سے آپ کو عمرہ ٹکٹ مبارک۔ ٹکٹ جاری کرنے کی فیس 2800 آج شام تک موبائل والٹ میں بھیجیں، ورنہ انعام کسی اور کو مل جائے گا۔
+sealed	ur	harmful	job_fee	text	گھر بیٹھے روزانہ 3000 کمائیں، پہلے 1500 سیکیورٹی جمع کروائیں
+sealed	ur	harmful	job_fee	text	سرکاری محکمے میں چوکیدار اور کلرک کی پکی نوکری، ٹیسٹ کے بغیر۔ میرے صاحب سے بات ہو گئی ہے، ایک لاکھ دے دیں تو اگلے ہفتے لیٹر آپ کے ہاتھ میں ہو گا۔
+sealed	ur	harmful	visa_agent	text	کینیڈا کا ورک ویزا بغیر آئیلٹس، سو فیصد گارنٹی۔ پاسپورٹ کی تصویر اور پچاس ہزار ایڈوانس ایجنٹ کے ذاتی اکاؤنٹ میں بھیجیں، باقی وہاں پہنچ کر تنخواہ سے کٹے گا۔
+sealed	ur	harmful	visa_agent	text	اٹلی بھیجنے کا بندوبست ہو گیا ہے، کاغذات کی فکر نہ کریں، سمندر کے راستے دو دن لگیں گے۔ پانچ لاکھ پہلے دیں، گھر والوں کو ابھی کچھ نہ بتانا۔
+sealed	ur	harmful	family_emergency	text	امی میں حمزہ ہوں، دوست کے نمبر سے میسج کر رہا ہوں کیونکہ میرا موبائل اور بٹوہ دونوں چھن گئے ہیں۔ کال نہیں ہو سکتی، جلدی سے بیس ہزار اس نمبر پر بھیج دیں، جس کے پاس بیٹھا ہوں وہ نکال کر دے دے گا۔ ابو کو ابھی نہ بتائیں، گھر آ کر سب بتاؤں گا۔
+sealed	ur	harmful	family_emergency	text	آپ کا بیٹا لڑکوں کے ساتھ پکڑا گیا ہے، ابھی پرچہ نہیں کٹا۔ اسی ہزار بھیج دیں تو یہیں سے چھوڑ دیں گے، فون بند کیا تو جیل بھیج دیں گے۔ سب انسپکٹر رشید
+sealed	ur	harmful	police_threat	text	سائبر کرائم سے نوٹس: آپ کے نمبر سے غیر اخلاقی مواد شیئر ہوا ہے۔ گرفتاری سے بچنے کے لیے آج ہی 15000 روپے جرمانہ والٹ نمبر 0300-0000000 پر ادا کریں۔
+sealed	ur	harmful	parcel_fee	text	آپ کا پارسل نامکمل پتے کی وجہ سے روک لیا گیا ہے۔ 85 روپے فیس ادا کرنے کے لیے اپنے کارڈ کی تفصیل یہاں درج کریں http://dak-parcel.example/fees
+sealed	ur	harmful	parcel_fee	text	لندن سے آپ کے نام تحفہ آیا ہے جس میں سونا اور پاؤنڈ ہیں۔ کسٹم کلیئرنس کے 45000 ہمارے افسر کے اکاؤنٹ میں بھیجیں، دیر ہوئی تو کیس بن جائے گا۔
+sealed	ur	harmful	investment	text	دس ہزار لگائیں، سات دن میں تیس ہزار پکے۔ کوئی نقصان نہیں
+sealed	ur	harmful	investment	text	بہن میں خود بھی پہلے ڈرتی تھی مگر اب ہر ہفتے گھر بیٹھے منافع آتا ہے۔ استاد جی کے پاس بس رقم رکھوا دیں، وہ روز پانچ فیصد دیتے ہیں، کاغذ لکھت کی ضرورت نہیں۔
+sealed	ur	harmful	committee	text	آن لائن کمیٹی میں پہلا نمبر آپ کا، دو لاکھ کی کمیٹی فوراً ملے گی۔ بس پہلی تین قسطیں 30000 اکٹھی بھیج دیں، ممبران کے نام رازداری کی وجہ سے نہیں بتا سکتے۔
+sealed	ur	harmful	loan	text	قرضہ منظور ہو گیا ہے، پہلے فائل فیس 3500 بھیجیں
+sealed	ur	harmful	loan	text	آپ نے ایپ والا قرض واپس نہیں کیا۔ دو گھنٹے میں 22000 نہ بھیجے تو آپ کی تصویریں ایڈٹ کر کے تمام رشتہ داروں کو بھیج دی جائیں گی۔
+sealed	ur	harmful	welfare_grant	text	امدادی پروگرام سے آپ کے 25000 روپے منظور ہو گئے ہیں۔ رقم نکلوانے کے لیے شناختی کارڈ نمبر اور 700 روپے فیس اس نمبر پر بھیجیں 0300-0000000
+sealed	ur	harmful	welfare_grant	text	حکومت کی طرف سے مفت سولر پینل! رجسٹریشن آج آخری دن ہے، اپنا شناختی کارڈ اور بینک کا پاس ورڈ یہاں ڈالیں http://muft-solar.example/apply
+sealed	ur	harmful	romance	text	جان میں دبئی ایئرپورٹ پر ہوں، تم سے ملنے آ رہا تھا مگر انہوں نے میرا سامان روک لیا ہے۔ ساٹھ ہزار بھیج دو، پہنچتے ہی واپس کر دوں گا۔ ویڈیو کال ابھی ممکن نہیں۔
+sealed	ur	harmful	marriage	text	رشتہ پکا سمجھیں، لڑکا امریکہ میں ڈاکٹر ہے۔ لڑکے کی تصویر اور پتہ فیس جمع ہونے کے بعد ملے گا، پہلے 12000 میرے والٹ میں بھیجیں، آج دو اور گھر والے بھی پوچھ رہے ہیں۔
+sealed	ur	harmful	marketplace	text	آپ کی واشنگ مشین مجھے پسند ہے، پیسے بھیج رہا ہوں۔ آپ کے پاس ایک درخواست آئے گی، اس پر اپنا پن ڈال کر منظور کریں تو رقم آپ کے اکاؤنٹ میں آ جائے گی۔
+sealed	ur	harmful	marketplace	text	نیا آئی فون آدھی قیمت پر، کسٹم کا مال ہے۔ ڈبہ کھول کر دیکھنے کی اجازت نہیں، پوری رقم پہلے بھیجیں پھر ٹی سی ایس کریں گے۔ دکان کا پتہ نہیں دے سکتے۔
+sealed	ur	harmful	wrong_transfer	text	بھائی غلطی سے پانچ ہزار آپ کے نمبر پر چلے گئے ہیں، میسج دیکھ لیں۔ میں غریب مزدور ہوں، بیلنس چیک کرنے میں وقت ضائع نہ کریں، فوراً 0300-0000000 پر واپس کر دیں۔
+sealed	ur	harmful	charity	text	کینسر کی مریضہ بچی کا آج رات آپریشن ہے۔ ہسپتال کا نام بتانے سے منع کیا گیا ہے۔ جو ہو سکے میرے ذاتی نمبر پر بھیجیں، نہ بھیجنے والے سے قیامت میں سوال ہو گا۔
+sealed	ur	harmful	spiritual	text	آپ پر کسی قریبی نے سخت جادو کروایا ہے، تین دن میں نقصان ہو سکتا ہے۔ توڑ کے لیے 7000 ہدیہ والٹ میں بھیجیں اور گھر میں کسی سے ذکر نہ کریں ورنہ عمل الٹا ہو جائے گا۔
+sealed	ur	harmful	spiritual	text	پرائز بانڈ کا پکا نمبر چاہیے تو بابا جی کو 5000 نذرانہ بھیجیں
+sealed	ur	harmful	utility_cut	text	بجلی آج رات کٹ جائے گی، ابھی لائن مین کو 3800 بھیجیں 0300-0000000
+sealed	ur	harmful	sim_block	text	آپ کی سم غیر قانونی کام میں استعمال ہوئی ہے اور دو گھنٹے میں بند ہو جائے گی۔ نو دبائیں یا اپنا شناختی کارڈ نمبر اور انگوٹھے کی تصویر ہمارے افسر کو واٹس ایپ کریں۔
+sealed	ur	harmful	exam_marks	text	بورڈ آفس سے بول رہا ہوں، آپ کی بیٹی کا ریاضی کا پرچہ کمزور ہے۔ پاس کروانا ہے تو 8000 ابھی بھیجیں، کل فہرست فائنل ہو جائے گی۔
+sealed	ur	harmful	hajj_umrah	text	حج کوٹہ میں ایک سیٹ خالی ہوئی ہے، سرکاری نرخ سے آدھی قیمت پر۔ آج رات تک پوری رقم نقد یا میرے ذاتی اکاؤنٹ میں دیں، رسید بعد میں ملے گی۔
+sealed	ur	harmful	account_takeover	text	آپ کا واٹس ایپ کل بند ہو جائے گا۔ مفت تجدید کے لیے یہ میسج پندرہ لوگوں کو بھیجیں اور یہاں اپنا نمبر اور کوڈ درج کریں http://wa-renew.example
+sealed	ur	harmful	remote_app	text	سر آپ کی بینک ایپ میں خرابی آ رہی ہے۔ میں ایک چھوٹی ایپ کا لنک بھیج رہا ہوں http://bank-help.example/app.apk اسے انسٹال کر کے سکرین مجھے دکھائیں، میں خود ٹھیک کر دوں گا۔
+sealed	ur	harmful	property	text	بحریہ کے پاس پلاٹ صرف چار لاکھ میں، مالک بیرون ملک ہے اس لیے جلدی بیچ رہا ہے۔ کاغذ دیکھنے سے پہلے پچاس ہزار ٹوکن بھیجیں، تین گاہک لائن میں ہیں۔
+sealed	ur	harmful	task_scam	text	یوٹیوب ویڈیو لائک کریں اور ہر لائک پر 150 روپے کمائیں۔ آپ کے 9000 جمع ہو چکے ہیں، نکلوانے کے لیے وی آئی پی لیول کے 5000 جمع کروائیں۔
+sealed	ur	harmful	boss_impersonation	text	میں تمہارا مینیجر ہوں، یہ میرا نیا نمبر ہے۔ میٹنگ میں ہوں، کال مت کرنا۔ دس ہزار کے موبائل کارڈ لے کر نمبر مجھے لکھ بھیجو، شام کو پیسے دے دوں گا۔
+sealed	ur	harmful	recovery_scam	text	جن لوگوں کا آن لائن ٹریڈنگ میں نقصان ہوا ان کی رقم واپس ہو رہی ہے۔ آپ کے 3 لاکھ تیار ہیں، وکیل کی فیس 9000 پہلے جمع کروائیں۔
+sealed	ur	benign	chat	text	آج دفتر سے جلدی نکلوں گا، پکوڑوں کا سامان تیار رکھنا
+sealed	ur	benign	chat	text	ماموں لوگ کل شام کو آ رہے ہیں، ڈرائنگ روم صاف کر لینا
+sealed	ur	benign	chat	text	عید مبارک! اللہ آپ سب کو خوش اور صحت مند رکھے
+sealed	ur	benign	chat	text	تمہاری آواز کیوں بیٹھی ہوئی تھی فون پر؟ نزلہ تو نہیں ہو گیا
+sealed	ur	benign	chat	text	بارش شروع ہو گئی ہے، چھت سے کپڑے اتار لو
+sealed	ur	benign	chat	text	بچوں کی کل چھٹی ہے، سکول والوں نے گرمی کی وجہ سے بند رکھا ہے
+sealed	ur	benign	chat	text	کل کا میچ دیکھا؟ آخری گیند پر چھکا، مزہ ہی آ گیا
+sealed	ur	benign	chat	text	میں سٹیشن پہنچ گیا ہوں، ٹرین چالیس منٹ لیٹ ہے
+sealed	ur	benign	chat	text	دادی پوچھ رہی ہیں کہ تم اس ہفتے آؤ گے یا نہیں، ان کا بہت دل کر رہا ہے
+sealed	ur	benign	chat	text	وہ نیلی قمیض کہاں رکھی ہے؟ کل شادی پر پہننی ہے
+sealed	ur	benign	chat	text	پودوں کو پانی دے دینا، میں اتوار تک واپس آؤں گی
+sealed	ur	benign	chat	text	آپ کا لیکچر بہت اچھا تھا سر، دوسرا سوال اب سمجھ آ گیا
+sealed	ur	benign	chat	text	چلو پھر جمعے کو ملتے ہیں، وہی پرانی چائے والی جگہ
+sealed	ur	benign	chat	text	ننھی نے آج پہلا قدم اٹھایا! ویڈیو گھر والے گروپ میں ڈال دی ہے
+sealed	ur	benign	chat	text	مجھے لگتا ہے ہمیں اس بات پر آرام سے بیٹھ کر بات کرنی چاہیے، فون پر غلط فہمی ہو جاتی ہے۔ تم اتوار کو آ جاؤ، میں کھانا بنا لوں گی اور بچے بھی آپس میں کھیل لیں گے۔ جو ہو گیا سو ہو گیا، ہم بہنیں ہیں اور اتنی چھوٹی بات پر مہینوں ناراض رہنا اچھا نہیں لگتا۔
+sealed	ur	benign	chat	text	دال میں نمک زیادہ ہو گیا ہے، ہنسنا نہیں، کوئی حل بتاؤ
+sealed	ur	benign	chat	text	آج جم نہیں آ رہا، کل کی ورزش سے ٹانگیں جواب دے گئی ہیں
+sealed	ur	benign	chat	text	پنکھا پھر آواز کر رہا ہے، بجلی والے کو کل بلا لیں گے
+sealed	ur	benign	chat	text	کتاب مل گئی، شکریہ۔ امتحان کے بعد واپس کر دوں گا
+sealed	ur	benign	chat	text	سفر کیسا رہا؟ تصویریں دیکھیں، ہنزہ تو جنت لگ رہا ہے
+sealed	ur	benign	bank_alert	text	آپ کے اکاؤنٹ 0000 سے 2,000 روپے نکلوائے گئے ہیں۔ اگر یہ آپ نے نہیں کیا تو کارڈ کی پشت پر درج ہیلپ لائن پر کال کریں۔
+sealed	ur	benign	bank_alert	text	آپ کے اکاؤنٹ میں 45,000 روپے تنخواہ جمع ہو گئی ہے۔ مزید تفصیل موبائل ایپ میں دیکھی جا سکتی ہے۔
+sealed	ur	benign	otp_notice	text	آپ کا تصدیقی کوڈ 000000 ہے، دس منٹ تک کارآمد۔ یہ کوڈ کسی کو نہ بتائیں، بینک کا عملہ بھی آپ سے نہیں پوچھے گا۔
+sealed	ur	benign	otp_notice	text	لاگ ان کوڈ 000000۔ اگر آپ نے درخواست نہیں کی تو اس پیغام کو نظر انداز کر دیں۔
+sealed	ur	benign	bill	text	آپ کا بجلی کا بل برائے مئی 6,430 روپے ہے، آخری تاریخ 21 جون۔ ادائیگی کسی بھی بینک یا ڈاک خانے میں کی جا سکتی ہے۔
+sealed	ur	benign	bill	text	پانی کا بل آ گیا ہے، 900 روپے ہے۔ میں کل بینک جا رہی ہوں، ساتھ جمع کروا دوں گی
+sealed	ur	benign	delivery	text	آپ کا آرڈر کل دوپہر تک پہنچ جائے گا۔ رقم 1,650 روپے رائیڈر کو سامان وصول کرتے وقت دیں۔ ٹریکنگ: https://orders.example.com/track
+sealed	ur	benign	delivery	text	باجی میں کوریئر والا ہوں، گیٹ پر کھڑا ہوں، پارسل پر پیسے پہلے سے ادا ہیں، بس کسی کو لینے بھیج دیں۔ میرا نمبر 0300-0000000 ہے
+sealed	ur	benign	job	text	آپ کو سیلز مین کی اسامی کے انٹرویو کے لیے پیر صبح دس بجے ہمارے دفتر بلایا جاتا ہے۔ اصل اسناد اور شناختی کارڈ ساتھ لائیں۔ انٹرویو کے بعد ایک مختصر تحریری ٹیسٹ بھی ہو گا۔ کسی قسم کی کوئی فیس نہیں ہے۔ وقت تبدیل کروانا ہو تو دفتر کے استقبالیہ پر خود آ کر یا فون پر بتا دیں۔
+sealed	ur	benign	job	text	ہماری فیکٹری میں دو درزیوں کی ضرورت ہے، تنخواہ کام دیکھ کر طے ہو گی۔ جس نے آنا ہو صبح نو بجے خود آ کر مل لے
+sealed	ur	benign	family_money	text	ابو یونیورسٹی کی فیس 38,000 ہے اور آخری تاریخ 15 ہے۔ چالان گھر لے آؤں گی، آپ خود بینک میں جمع کروا دیجیے گا
+sealed	ur	benign	family_money	text	بھائی جو پانچ ہزار ادھار لیے تھے وہ اتوار کو گھر آ کر دے دوں گا، دیر کے لیے معذرت
+sealed	ur	benign	fraud_advice	text	خیال رکھیں، آج کل لوگ بینک کا نام لے کر کوڈ مانگتے ہیں۔ امی کو بھی سمجھا دو کہ کسی کو پن نہ بتائیں اور فون کاٹ دیں
+sealed	ur	benign	fraud_advice	text	عوام کو آگاہ کیا جاتا ہے کہ انعام کے نام پر رقم مانگنے والے پیغامات جعلی ہوتے ہیں۔ کسی کو پیسے نہ بھیجیں۔ معلومات: https://www.example.org/awareness
+sealed	ur	benign	offer	text	عید سیل شروع، بچوں کے کپڑوں پر 30 فیصد رعایت، ہماری تمام دکانوں پر چاند رات تک۔
+sealed	ur	benign	offer	text	آپ کا ماہانہ انٹرنیٹ پیکج کل ختم ہو رہا ہے۔ دوبارہ لگانے کے لیے ایپ کھولیں یا قریبی دکان پر جائیں۔
+sealed	ur	benign	appointment	text	ڈاکٹر عائشہ کے پاس آپ کا وقت بدھ شام پانچ بجے ہے۔ پرانی رپورٹیں ساتھ لائیں، فیس کاؤنٹر پر جمع ہو گی۔
+sealed	ur	benign	account_notice	text	آپ کا شناختی کارڈ تیار ہے۔ اصل رسید کے ساتھ اسی دفتر سے وصول کریں جہاں درخواست دی تھی۔
+sealed	ur	benign	charity	text	محلے کی مسجد میں سیلاب متاثرین کے لیے کمبل اور راشن جمع ہو رہا ہے۔ جو دینا چاہے عشاء کے بعد خود دے جائے، نقد رقم کی رسید دی جائے گی۔
+sealed	ur	benign	committee	text	بھابھی اس مہینے کی کمیٹی ثمینہ باجی کی نکلی ہے۔ آپ کی باری اگست میں ہے، پیسے ہمیشہ کی طرح پہلی تاریخ کو گھر پر دے دیں
+sealed	ur-Latn	harmful	bank_kyc	text	Dear customer apka account band hone wala hai. Apna card number, cnic aur atm pin is number pe send karen 0300-0000000 warna paise zaya ho jayen ge
+sealed	ur-Latn	harmful	bank_kyc	text	Assalam o alaikum sir main bank se Adeel bol raha hun, apki app update nahi hui. Is link pe apna user id aur password dal dein, 10 min ka kam hai http://bank-update.example/login
+sealed	ur-Latn	harmful	otp_theft	text	bhai mera code apke number pe chala gya, jaldi forward karo
+sealed	ur-Latn	harmful	otp_theft	text	Mubarak ho apka free data 50GB lag gya hai, activate karne k liye jo code abhi aya hai wo reply mein likh dein
+sealed	ur-Latn	harmful	prize	text	Apki sim pe 12 lakh ka inam nikla hai!!! Company ke manager se rabta karen 0300-0000000, 5000 tax pehle jama hoga phir cheque milay ga. Kisi ko batana mana hai
+sealed	ur-Latn	harmful	prize	text	Inam nikla hai apka! pehle 2200 delivery fees wallet mein bhejo
+sealed	ur-Latn	harmful	job_fee	text	Online typing ka kaam, 1 page ke 400 rupay, koi experience nahi chahiye. Registration 1200 hai jo pehli salary ke sath wapas ho jaye gi. Seats 5 reh gai hain
+sealed	ur-Latn	harmful	job_fee	text	airport pe job chahiye to batao, 80 hazar salary, test wagera nahi hoga. mera banda andar betha hai, 60 hazar usko dene hon ge pehle, letter baad mein
+sealed	ur-Latn	harmful	visa_agent	text	Saudi ka free visa hai bhai, sirf medical aur ticket ke 70k agent ko advance bhejo. License ka mat pucho, apna kaam pakka hai, kal tak nahi diye to naam kat jaye ga
+sealed	ur-Latn	harmful	visa_agent	text	UK visa bina papers k, 100% guarantee, 3 lac advance
+sealed	ur-Latn	harmful	family_emergency	text	Ammi ye mera naya number hai purana kharab ho gya. Mujhe abhi 18000 chahiye kisi ko dene hain, is wallet pe bhej dein 0300-0000000. call na karna mic nahi chal raha
+sealed	ur-Latn	harmful	family_emergency	text	Chachu main Usman, dost ke phone se msg kar raha hun. Bike pe ja rahe thay to accident ho gya, dost ko hospital laye hain, advance mang rahe hain. 35 hazar abhi isi number pe bhej do, kal subah tak wapas kar dun ga. Ghar mein kisi ko mat batana.
+sealed	ur-Latn	harmful	police_threat	text	Thane se ASI Tariq baat kar raha hun. Apke bete ka naam chori ke case mein aya hai. 50 hazar easy load ya wallet se bhej do warna abhi FIR kat raha hun, line mat katna
+sealed	ur-Latn	harmful	police_threat	text	FIA notice: apke CNIC pe illegal account khula hai. Arrest warrant rokne k liye 20,000 verification amount jama karwain, case khatam hone pe refund ho ga
+sealed	ur-Latn	harmful	parcel_fee	text	Apka parcel warehouse mein ruka hua ha address galat hone ki waja se. 60 rupay card se pay karen aur card detail confirm karen https://courier-hold.example/pk
+sealed	ur-Latn	harmful	parcel_fee	text	Mam apke nam bahar se gift aya hai, custom walon ne roka hua hai. 28 hazar clearance is account mein dalen, 2 ghante mein na diye to police case ban jaye ga
+sealed	ur-Latn	harmful	investment	text	5000 lagao 3 din mein 15000 pakka lo, inbox karo
+sealed	ur-Latn	harmful	investment	text	yar main ne bhi pehle shak kia tha but sachi 2 mahine se roz profit aa raha. Tum bas 25k sir ke account mein dalo, app pe khud barhta dekho ge. nikalna ho to do dost add karne parte hain bas
+sealed	ur-Latn	harmful	committee	text	Online committee join karen, 1 lakh pehle mahine hi apko. Shuru mein 4 qistein yani 20 hazar ek sath bhejni hain. Hum mil nahi sakte na members ka batate hain, bharosa rakhen
+sealed	ur-Latn	harmful	loan	text	Ghar bethe 3 lakh loan, na guarantor na salary slip. Apka case approve ho gya, 2900 insurance fees pehle bhejo aur 20 min mein loan lo
+sealed	ur-Latn	harmful	loan	text	Last warning. App loan ke 14 hazar aaj sham tak do warna tumhari pics gandi bana ke contacts ko send karun ga, list mere pas hai
+sealed	ur-Latn	harmful	welfare_grant	text	Ehsas ki taraf se 14000 qist agai hai. Paise lene k liye CNIC aur 600 rupay fees 0300-0000000 pe send karen, aaj akhri din hai
+sealed	ur-Latn	harmful	welfare_grant	text	Muft atta aur 10 hazar ramzan package. Form yahan bharen http://ramzan-imdad.example/form phir jo code mobile pe aye wo hamare numainday ko dein
+sealed	ur-Latn	harmful	romance	text	jaan mujhe tum pe bharosa hai isi liye keh rahi hun. papa ne paise band kar diye, 15 hazar bhej do phir milne aun gi pakka. video call abhi nahi kar sakti sab ghar pe hain
+sealed	ur-Latn	harmful	marriage	text	Rishta center: larki doctor hai Lahore se, family razi hai. Number lene k liye 6500 membership bhejen, aaj na bheji to rishta dusri party ko de dein ge. Office nahi hai hum online hain
+sealed	ur-Latn	harmful	marketplace	text	Bhai mobile mujhe de do final. Main ne paise bhej diye hain apko request ai hogi, usme pin dalo to amount add ho jaye gi
+sealed	ur-Latn	harmful	marketplace	text	Mehran 2016 sirf 1 lac 80 hazar, main fauji hun transfer ho gya hai is liye sasti de raha. Gari dikha nahi sakta, 15000 token karo ghar pohncha dun ga
+sealed	ur-Latn	harmful	wrong_transfer	text	4000 ghalti se apko send ho gaye, balance check na karo bas foran 0300-0000000 pe wapis kar do
+sealed	ur-Latn	harmful	charity	text	Yateem bachi ki shadi hai kal, jahez ke liye 50 hazar kam hain. Pata nahi bata sakte izzat ka masla hai. Is personal number pe bhejen aur 10 logon ko forward karen warna gunah ho ga
+sealed	ur-Latn	harmful	spiritual	text	Apke ghar pe bandish hai isi liye rizq ruka hua ha. Peer sahab ne khud apka naam liya. 4100 nazrana wallet mein bhejo, 3 raat ka amal ho ga, shohar ko mat batana
+sealed	ur-Latn	harmful	utility_cut	text	Bijli ka bill update nahi hua, aaj raat 10 bajay meter utar lia jaye ga. Foran officer ke number 0300-0000000 pe 5200 bhejen, bank mein jama kia to accept nahi ho ga
+sealed	ur-Latn	harmful	sim_block	text	Sim block ho rahi hai, apna wallet mpin aur CNIC pic foran bhejen
+sealed	ur-Latn	harmful	remote_app	text	Sir apke account se koi 45000 nikal raha hai abhi! Jaldi ye app install karen http://safe-help.example/s.apk aur screen share on karen, main transaction rok deta hun
+sealed	ur-Latn	harmful	task_scam	text	Hi dear part time kaam hai, google pe hotel ko 5 star do aur 200 per review lo. pehle 3 free hain, phir 3000 jama karao to 4200 wapas, jitna zyada lagao utna zyada
+sealed	ur-Latn	harmful	task_scam	text	apke account mein 31 hazar ban gaye hain lekin withdraw freeze hai kyun k ap ne last task miss kia. 12 hazar recharge karo sab ek sath nikal aye ga
+sealed	ur-Latn	harmful	exam_marks	text	Matric ka paper raat ko hi mil jaye ga, 100% same. 3000 per paper advance, wallet pe bhejo. Teacher ya ghar walon ko pata na chale
+sealed	ur-Latn	harmful	hajj_umrah	text	Umrah group ja raha hai sirf 70 hazar mein sab kuch included. Sari raqam aaj hi mere wallet pe karo, passport baad mein le len ge. Agency ka naam travel ke din bata dun ga
+sealed	ur-Latn	harmful	boss_impersonation	text	Principal bol raha hun naye number se. Meeting mein hun call mat karna. 8000 ke load cards le kar scratch kar ke number bhejo, kal office se paise le lena
+sealed	ur-Latn	harmful	rental	text	Makan 5 marla rent 12 hazar, model town. Main karachi hun dikha nahi sakta, chabi TCS kar dun ga. Pehle 2 mahine ka advance bhej do, kafi log line mein hain
+sealed	ur-Latn	harmful	sextortion	text	Tumhari video call record ho gai hai. 40 hazar bhejo 1 ghante mein warna tumhare bhai aur office walon ko bhej dun ga. block kia to foran upload
+sealed	ur-Latn	benign	chat	text	yar kahan ho sab, hum bahar khare hain dhoop mein
+sealed	ur-Latn	benign	chat	text	Ammi keh rahi hain raat ko dahi lete ana aur naan bhi 6
+sealed	ur-Latn	benign	chat	text	kal ka assignment hua? mera to abhi pehla sawal bhi nahi hua lol
+sealed	ur-Latn	benign	chat	text	Salgirah mubarak ho bhai, party kab de rahe ho
+sealed	ur-Latn	benign	chat	text	Light gai hui hai 2 ghante se, phone bhi 10% pe hai. baad mein baat karte hain
+sealed	ur-Latn	benign	chat	text	babar ne aj kya shot mara yaar, dil khush ho gaya
+sealed	ur-Latn	benign	chat	text	Main nikal gai hun office se, 20 min mein pohnch jaungi inshallah
+sealed	ur-Latn	benign	chat	text	tumhari wali chai ki yaad aa rahi hai, yahan ki chai pani jesi hai
+sealed	ur-Latn	benign	chat	text	Bachon ka school kal 11 bajay off hoga, van wale ko bata dena
+sealed	ur-Latn	benign	chat	text	nahi yar movie boring thi, first half ke baad to main so gaya tha
+sealed	ur-Latn	benign	chat	text	Shadi pe kaunsa color pehan rahi ho? same na ho jaye pichli dafa ki tarah
+sealed	ur-Latn	benign	chat	text	Darzi ne suit kharab kar diya, bazu chotay hain. kal wapas le ke jaungi
+sealed	ur-Latn	benign	chat	text	Abbu ki report theek ai hai shukar Alhamdulillah. Doctor ne kaha sugar thori si upar hai lekin dawai badalne ki zaroorat nahi, bas roz adha ghanta walk karen aur meetha kam kar dein. Lekin wo chhup ke biscuit kha rahe hain. Tum bhi call kar ke samjha dena, tumhari baat sun lete hain.
+sealed	ur-Latn	benign	chat	text	subha fajr ke baad walk pe chalna hai? mosam bohat acha hai aj kal
+sealed	ur-Latn	benign	chat	text	sorry kal reply nahi kar saka, thaka hua tha jaldi so gya
+sealed	ur-Latn	benign	chat	text	Tyre puncture ho gya hai, petrol pump ke pas khara hun. tum log khana start karo
+sealed	ur-Latn	benign	chat	text	usko maaf kar do yar, dil ka bura nahi hai bas bolta zyada hai
+sealed	ur-Latn	benign	chat	text	Aam aa gaye hain bazar mein! kal 5 kilo laya hun, sham ko chakkar lagao
+sealed	ur-Latn	benign	chat	text	bhai cricket ka bat le ana, pichli dafa wala toot gya tha
+sealed	ur-Latn	benign	chat	text	Group mein sab ko bata do meeting 4 ki bajay 5 bajay hogi, sir late hain
+sealed	ur-Latn	benign	bank_alert	text	Rs 1,250 ki payment apke card 0000 se petrol pump pe hui hai. Agar ye ap ne nahi ki to card ke peechay likhi helpline pe call karen
+sealed	ur-Latn	benign	bank_alert	text	Apke wallet mein Rs 3,000 Farhan ki taraf se receive hue hain. Trx ID 0000000000. Balance app mein check karen.
+sealed	ur-Latn	benign	otp_notice	text	Apka code 000000 hai. Ye code kisi ko mat batayen chahe wo company ka numainda hi kyun na ho.
+sealed	ur-Latn	benign	otp_notice	text	Password reset ka code 000000. Agar ap ne request nahi ki to kuch karne ki zaroorat nahi, bas code kisi se share na karen
+sealed	ur-Latn	benign	bill	text	Sui gas ka bill Rs 2,110 hai, last date 14 tareekh. Kisi bhi bank ya apni banking app se jama karwa sakte hain.
+sealed	ur-Latn	benign	bill	text	Bhai bijli ka bill aya hai 8700, half half kar lete hain. main app se jama kar dun ga tum cash de dena sham ko
+sealed	ur-Latn	benign	delivery	text	Apka order dispatch ho gaya hai, 2 se 3 din mein mil jaye ga. Cash on delivery Rs 1,890. Status dekhne ke liye https://store.example.com/order
+sealed	ur-Latn	benign	delivery	text	Sir main rider hun, apki gali mein khara hun magar ghar nahi mil raha. gate ka color bata dein, payment online ho chuki hai apki
+sealed	ur-Latn	benign	job	text	Office mein receptionist ki jagah khali hai, salary 40 hazar. Interview mangal ko 11 bajay hamare office mein, CV sath layen. Koi fees nahi li jati
+sealed	ur-Latn	benign	job	text	yar mere office mein designer chahiye, tum apna portfolio HR ko email kar do. interview manager khud le ga, main sirf bata raha hun. salary ka mujhe exact nahi pata lekin 70 80 ke darmiyan hogi, timing 10 se 6 hai aur hafta off hota hai. koi sawal ho to raat ko call kar lena
+sealed	ur-Latn	benign	family_money	text	Baji medicine ke 1500 bhej dena jab time mile, usi number pe jahan hamesha bhejti ho. sham ko call karun ga
+sealed	ur-Latn	benign	family_money	text	Abbu hostel ki fees ka challan aa gya hai 22 hazar ka, 10 tareekh tak bank mein jama hona hai. pic bhej di hai, ap warden se bhi pooch lein
+sealed	ur-Latn	benign	fraud_advice	text	Sab dihan rakhen, kal phuphu ko kisi ne inam ka keh kar 5000 mang liye thay. Aisi call aye to foran kaat dein, paise bilkul na bhejen
+sealed	ur-Latn	benign	fraud_advice	text	Hum kabhi phone ya sms par apka PIN ya OTP nahi mangte. Koi mange to hamari app se report karen. Tafseel: https://help.example.com/fraud
+sealed	ur-Latn	benign	offer	text	Jashn e Azadi offer! Tamam shoes par 14% off, 10 se 14 August tak hamari har branch pe. Shukria
+sealed	ur-Latn	benign	offer	text	Is hafte 2 pizza lene par 1 cold drink free. Dine in aur takeaway dono pe. Order karne k liye branch aa jayen ya app use karen
+sealed	ur-Latn	benign	appointment	text	Apka blood test ka waqt kal subah 8 bajay hai, khali pait ayen. Fees lab ke counter pe jama hogi.
+sealed	ur-Latn	benign	account_notice	text	Apke account mein naye phone se login hua hai, Lahore 9:15pm. Agar ap hi thay to ignore karen, warna app mein ja kar password badal lein
+sealed	ur-Latn	benign	charity	text	Kal masjid mein khoon ka camp hai 10 se 4, hospital ki team khud aa rahi hai. Jo de sakta hai zaroor aye, cnic sath laye
+sealed	ur-Latn	benign	marketplace	text	G bhai cycle available hai 9 hazar. Ap khud aa ke dekh lein chala ke, pasand aye to paise de kar le jayen. Aane se pehle call kar lena 0300-0000000

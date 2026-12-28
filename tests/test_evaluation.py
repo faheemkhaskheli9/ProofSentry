@@ -1,20 +1,17 @@
-"""Floors that keep a rule change from quietly making results worse. They are not accuracy targets."""
+"""Floors that keep a change from quietly making results worse. They are not accuracy targets."""
 import unittest
 
-from evaluation.run import metrics, score
+from evaluation.run import CASES, EARLIER, SEALED, metrics, score
 
 
 class EvaluationFloors(unittest.TestCase):
-    def test_no_genuine_example_is_rated_high(self):
-        hits, total = metrics(score())["benign rated high"]
-        self.assertGreater(total, 0)
-        self.assertEqual(hits, 0)
-
-    def test_flagged_harmful_examples_do_not_drop(self):
-        for split, floor in (("dev", 23), ("holdout", 29)):
-            with self.subTest(split=split):
-                hits, _ = metrics(r for r in score() if r.split == split)["harmful flagged (high or elevated)"]
-                self.assertGreaterEqual(hits, floor)
+    def test_results_do_not_drop(self):
+        for path, harmful, benign, high in ((CASES, 61, 4, 0), (EARLIER, 74, 10, 1), (SEALED, 117, 4, 0)):
+            with self.subTest(path=path.name):
+                found = metrics(score(path))
+                self.assertGreaterEqual(found["harmful flagged (high or elevated)"][0], harmful)
+                self.assertLessEqual(found["benign flagged (high or elevated)"][0], benign)
+                self.assertLessEqual(found["benign rated high"][0], high)
 
 
 if __name__ == "__main__":

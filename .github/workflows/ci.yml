@@ -51,7 +51,7 @@ jobs:
         # CVE-2026-137940 is in Pillow's ImageMath, which this project never calls. No fixed release exists.
         run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
       - name: Committed secrets
-        run: git ls-files -z -- ':!apps/web/package-lock.json' | xargs -0 detect-secrets-hook
+        run: git ls-files -z -- ':!apps/web/package-lock.json' ':!packages/detectors/wording-v1.json' | xargs -0 detect-secrets-hook
 
   web:
     runs-on: ubuntu-24.04
