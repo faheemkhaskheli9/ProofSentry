@@ -78,3 +78,7 @@ npm run e2e
 The last command needs the stack running at <http://localhost:8080>.
 
 After changing the intake models, regenerate the schema with `python -m packages.contracts.schema > packages/contracts/intake-v1.schema.json`.
+
+## License
+
+[MIT](LICENSE)
